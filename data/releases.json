@@ -2467,23 +2467,30 @@
       "current": "rc1",
       "versions": {
         "rc1": {
-          "current_revision": 1,
+          "current_revision": 2,
           "date": "2026-11-28",
           "files": {
             "kit": {
-              "archive": "archive/57830dc4d6c23d6cc0a306a66cf88f214af2abb4ed231db03365184a6151a620/sfa3-double-upper-cps2-rc1-kit.zip",
+              "archive": "archive/36abba5751c27e1ba8298837388fcde20de3ff45e7a5ef700c0828385f8cebbc/sfa3-double-upper-cps2-rc1-kit.zip",
               "name": "sfa3-double-upper-cps2-rc1-kit.zip",
-              "sha256": "57830dc4d6c23d6cc0a306a66cf88f214af2abb4ed231db03365184a6151a620",
-              "size": 9342957
+              "sha256": "36abba5751c27e1ba8298837388fcde20de3ff45e7a5ef700c0828385f8cebbc",
+              "size": 9226623
             }
           },
+          "game_contract_sha256": "0051c0627a74ae2cd191e6c5f4c6cdaf5f541c19b4df4e553612755353892c19",
           "kind": "kit",
           "promotions": [
             {
               "reason": "migration",
               "revision": 1
+            },
+            {
+              "date": "2026-11-28",
+              "reason": "tooling update",
+              "revision": 2
             }
           ],
+          "removed_output": "peer",
           "revisions": {
             "1": {
               "date": "2026-11-28",
@@ -2496,6 +2503,20 @@
                 }
               },
               "kind": "kit"
+            },
+            "2": {
+              "date": "2026-11-28",
+              "files": {
+                "kit": {
+                  "archive": "archive/36abba5751c27e1ba8298837388fcde20de3ff45e7a5ef700c0828385f8cebbc/sfa3-double-upper-cps2-rc1-kit.zip",
+                  "name": "sfa3-double-upper-cps2-rc1-kit.zip",
+                  "sha256": "36abba5751c27e1ba8298837388fcde20de3ff45e7a5ef700c0828385f8cebbc",
+                  "size": 9226623
+                }
+              },
+              "game_contract_sha256": "0051c0627a74ae2cd191e6c5f4c6cdaf5f541c19b4df4e553612755353892c19",
+              "kind": "kit",
+              "removed_output": "peer"
             }
           }
         }
