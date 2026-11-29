@@ -85,15 +85,20 @@
       "size": 1454662,
       "url": "https://arcadepatches.com/downloads/archive/d9861af77468248d2d153a15ef96a5aaf6b11e76f485194db32ee9d8f683fd9e/sfa2-restoration-rc2-ips.zip"
     },
+    "sfa3-double-upper-cps2-kit": {
+      "sha256": "57830dc4d6c23d6cc0a306a66cf88f214af2abb4ed231db03365184a6151a620",
+      "size": 9342957,
+      "url": "https://arcadepatches.com/downloads/archive/57830dc4d6c23d6cc0a306a66cf88f214af2abb4ed231db03365184a6151a620/sfa3-double-upper-cps2-rc1-kit.zip"
+    },
     "sfa3-restoration-kit": {
-      "sha256": "53733ba86df5ca3870213fcc7b682d482f0c0527b7d12dc90fe4c3b9048cdfc9",
-      "size": 667426,
-      "url": "https://arcadepatches.com/downloads/archive/53733ba86df5ca3870213fcc7b682d482f0c0527b7d12dc90fe4c3b9048cdfc9/sfa3-restoration-rc6-ips.zip"
+      "sha256": "53a11234235e0708618bf967033972f83209f3ea6348c297d6dc6a7aefec1b40",
+      "size": 669606,
+      "url": "https://arcadepatches.com/downloads/archive/53a11234235e0708618bf967033972f83209f3ea6348c297d6dc6a7aefec1b40/sfa3-restoration-rc7-ips.zip"
     },
     "sfa3-upper-cps2-kit": {
-      "sha256": "c9a8b8b3615b222c66d6dc6843bbd98d1ec070287200dc3adb6e1189f92997d0",
-      "size": 5280310,
-      "url": "https://arcadepatches.com/downloads/archive/c9a8b8b3615b222c66d6dc6843bbd98d1ec070287200dc3adb6e1189f92997d0/sfa3-upper-cps2-rc3-kit.zip"
+      "sha256": "fc461b289ae950fa1187bcd44886b014687a518a45922c2d97422065333e5b66",
+      "size": 5423092,
+      "url": "https://arcadepatches.com/downloads/archive/fc461b289ae950fa1187bcd44886b014687a518a45922c2d97422065333e5b66/sfa3-upper-cps2-rc4-kit.zip"
     },
     "sfz2al-restoration-kit": {
       "sha256": "8d6c81765daf7722b9e55474c5cef8823b471c165a719bebef36ad9be518e507",
@@ -270,7 +275,7 @@
       "url": "https://arcadepatches.com/downloads/archive/110f342cc4a2e6f33fd9ef696a8aea4a7bcf6ed12325d36d61728e817f42e678/xmvsf-restoration-rc1-ips.zip"
     }
   },
-  "generation": 225,
+  "generation": 228,
   "launcher": {
     "url": "https://arcadepatches.com/arcadepatches/",
     "version": "0.1.9"
@@ -345,12 +350,16 @@
       "current": "sfa2-restoration-rc2-r9",
       "title": "Street Fighter Alpha 2"
     },
+    "sfa3-double-upper-cps2": {
+      "current": "sfa3-double-upper-cps2-rc1-r1",
+      "title": "Street Fighter Alpha 3 MAX (CPS-2)"
+    },
     "sfa3-restoration": {
-      "current": "sfa3-restoration-rc6-r1",
+      "current": "sfa3-restoration-rc7-r1",
       "title": "Street Fighter Alpha 3"
     },
     "sfa3-upper-cps2": {
-      "current": "sfa3-upper-cps2-rc3-r1",
+      "current": "sfa3-upper-cps2-rc4-r1",
       "title": "Street Fighter Alpha 3 Upper (CPS-2)"
     },
     "sfz2al-restoration": {
@@ -598,25 +607,36 @@
       "kit": "sfa2-restoration-kit",
       "kit_revision": 9
     },
-    "sfa3-restoration-rc6-r1": {
+    "sfa3-double-upper-cps2-rc1-r1": {
       "definition": {
         "kind": "native-kit-v1",
-        "sha256": "aeeba4b13617e3b2e20f7fe040710a9b946210a17308aef0afa30339fd491055",
-        "size": 63654,
-        "url": "https://arcadepatches.com/catalog/v1/definitions/aeeba4b13617e3b2e20f7fe040710a9b946210a17308aef0afa30339fd491055.json"
+        "sha256": "d08136d09e421b35c5105c2e4485489a88711bd1c91f938686e0c0b0aebfe88f",
+        "size": 248294,
+        "url": "https://arcadepatches.com/catalog/v1/definitions/d08136d09e421b35c5105c2e4485489a88711bd1c91f938686e0c0b0aebfe88f.json"
       },
-      "game_version": "rc6",
+      "game_version": "rc1",
+      "kit": "sfa3-double-upper-cps2-kit",
+      "kit_revision": 1
+    },
+    "sfa3-restoration-rc7-r1": {
+      "definition": {
+        "kind": "native-kit-v1",
+        "sha256": "47f3124bfbef619d5d5cc24d2286ef094e891475c3653a9bb6f93fc31fec655c",
+        "size": 63654,
+        "url": "https://arcadepatches.com/catalog/v1/definitions/47f3124bfbef619d5d5cc24d2286ef094e891475c3653a9bb6f93fc31fec655c.json"
+      },
+      "game_version": "rc7",
       "kit": "sfa3-restoration-kit",
       "kit_revision": 1
     },
-    "sfa3-upper-cps2-rc3-r1": {
+    "sfa3-upper-cps2-rc4-r1": {
       "definition": {
         "kind": "native-kit-v1",
-        "sha256": "7095e79465845d9bb4909874577d86a0f85cafedca44d78a6bda42a303d5ac7b",
-        "size": 116033,
-        "url": "https://arcadepatches.com/catalog/v1/definitions/7095e79465845d9bb4909874577d86a0f85cafedca44d78a6bda42a303d5ac7b.json"
+        "sha256": "a0ce77e941f8012ef00af7a18d0f0e67485d6089b0f6a7d02484fc03aba993d5",
+        "size": 114217,
+        "url": "https://arcadepatches.com/catalog/v1/definitions/a0ce77e941f8012ef00af7a18d0f0e67485d6089b0f6a7d02484fc03aba993d5.json"
       },
-      "game_version": "rc3",
+      "game_version": "rc4",
       "kit": "sfa3-upper-cps2-kit",
       "kit_revision": 1
     },

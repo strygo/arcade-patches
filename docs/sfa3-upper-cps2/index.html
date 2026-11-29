@@ -49,8 +49,8 @@
 <a class="back" href="../">&larr; All patches</a>
 <h1>Street Fighter Alpha 3 Upper (CPS-2)</h1>
 <p class="subtitle">Arcade backport</p>
-<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc3</span><span class="badge plain">Capcom CPS-2 with the CPS+ core</span></div>
-<dl class="meta"><dt>Game</dt><dd>Street Fighter Alpha / Zero 3 Upper</dd><dt>Hardware</dt><dd>Capcom CPS-2 with the CPS+ core</dd><dt>MAME set</dt><dd>sfa3up / sfz3up</dd><dt>Version</dt><dd>rc3</dd><dt>Updated</dt><dd>2026-11-18</dd></dl>
+<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc4</span><span class="badge plain">Capcom CPS-2 with the CPS+ core</span></div>
+<dl class="meta"><dt>Game</dt><dd>Street Fighter Alpha / Zero 3 Upper</dd><dt>Hardware</dt><dd>Capcom CPS-2 with the CPS+ core</dd><dt>MAME set</dt><dd>sfa3up / sfz3up</dd><dt>Version</dt><dd>rc4</dd><dt>Updated</dt><dd>2026-11-28</dd></dl>
 <h2>Screenshots</h2>
 <figure class="shot"><div class="pair"><div><p class="label">Japan</p><img src="../img/sfa3-upper-cps2/00_before.png?v=17b2838b3c" alt="Japan: The Japanese and USA title screens."></div><div><p class="label">USA</p><img src="../img/sfa3-upper-cps2/00_after.png?v=27e52e9a04" alt="USA: The Japanese and USA title screens."></div></div><figcaption>The Japanese and USA title screens.</figcaption></figure>
 <figure class="shot single"><img src="../img/sfa3-upper-cps2/01_single.png?v=1df8513514" alt="Choose from the expanded Upper roster."><figcaption>Choose from the expanded Upper roster.</figcaption></figure>
@@ -59,7 +59,7 @@
 <div class="requirements"><p>Reconstruction requires your own Alpha 3 / Zero 3 arcade ROMs, the USA Alpha Anthology and Japanese Zero Fighter’s Generation PS2 disc images, and the Zero 3 Upper NAOMI GD-ROM and PIC. MiSTer play requires the CPS+ core and 128 MB SDRAM.</p></div>
 <p>Street Fighter Alpha 3 Upper comes to CPS-2 with Guile, Fei Long, Dee Jay, T. Hawk, Evil Ryu and Shin Akuma. The boxer, Juli and Juni have their own cells on the select screen.</p>
 <p>Guile, Fei Long, Dee Jay and T. Hawk bring their stages, music and arcade endings. The USA build includes the Street Fighter Alpha 3 English restoration; the Japan build keeps Japanese text and names.</p>
-<p>This version includes Arcade mode and its two-player challenge. World Tour, Dramatic Battle and the other console modes are not included.</p>
+<p>This version includes Arcade mode, its two-player challenge and the arcade’s hidden Dramatic Battle and Survival modes. World Tour and the other console modes are not included.</p>
 <p>On MiSTer, it requires the included CPS+ core and 128 MB SDRAM. Computer play requires an HBMAME or FBNeo build that includes the Upper sets. This is a release candidate.</p>
 <h2>What's changed</h2><ul>
 <li>Guile, Fei Long, Dee Jay, T. Hawk, Evil Ryu and Shin Akuma join the playable roster</li>
@@ -73,14 +73,14 @@
 
 <div class="download">
   <div class="kind">Reconstruction kit, rebuilds from your own disc + romset</div>
-  <div class="file"><a href="../downloads/sfa3-upper-cps2-rc3-kit.zip?v=c9a8b8b361">sfa3-upper-cps2-rc3-kit.zip</a>
-  (5.0 MB)</div>
-  <div class="hash">SHA-256: c9a8b8b3615b222c66d6dc6843bbd98d1ec070287200dc3adb6e1189f92997d0</div>
+  <div class="file"><a href="../downloads/sfa3-upper-cps2-rc4-kit.zip?v=fc461b289a">sfa3-upper-cps2-rc4-kit.zip</a>
+  (5.2 MB)</div>
+  <div class="hash">SHA-256: fc461b289ae950fa1187bcd44886b014687a518a45922c2d97422065333e5b66</div>
 </div>
 <p>The kit is our reconstruction code and a short list of byte patches.
 Everything else is rebuilt on your machine from files you already own.</p>
 <h3>What you supply</h3>
-<ul><li>Your own arcade ROM sets sfa3, sfa3u, sfz3j and qsound in canonical MAME format.</li><li>Your own USA Street Fighter Alpha Anthology and Japanese Street Fighter Zero: Fighter’s Generation PS2 disc images.</li><li>Your own Street Fighter Zero 3 Upper NAOMI GD-ROM CHD and sfz3ugd.zip PIC archive.</li><li>The Arcade Patches builder app prepares Python and its dependencies. To build by hand: Python 3.12 or newer, NumPy 2.2.6, SciPy 1.18.0 and chdman.</li></ul>
+<ul><li>Your own arcade ROM sets sfa3, sfa3u, sfz3j and qsound in canonical MAME format.</li><li>Your own USA Street Fighter Alpha Anthology and Japanese Street Fighter Zero: Fighter’s Generation PS2 disc images.</li><li>Your own Street Fighter Zero 3 Upper NAOMI GD-ROM CHD and sfz3ugd.zip PIC archive.</li><li>The Arcade Patches builder app prepares Python and its dependencies. To build by hand: Python 3.12 or newer, NumPy 2.2.6 and chdman.</li></ul>
 <h2>Build or update</h2>
 <p>Extract the kit, open a terminal in its folder, and run:</p>
 <pre><code>python3 apply.py</code></pre>
@@ -90,12 +90,27 @@ The kit remembers your choices and prepares required helpers and Python packages
 privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
 for the files to copy. Run the same command again to update.</p>
 <details><summary>Advanced command-line reference</summary><h2>How to build</h2>
-<pre><code>unzip sfa3-upper-cps2-rc3-kit.zip -d sfa3-upper-cps2
+<pre><code>unzip sfa3-upper-cps2-rc4-kit.zip -d sfa3-upper-cps2
 cd sfa3-upper-cps2
 python3 apply.py --rompath /path/to/roms --ps2-us /path/to/us.chd --ps2-jp /path/to/jp.chd --naomi-chd /path/to/gdl-0002.chd --naomi-pic /path/to/sfz3ugd.zip --chdman /path/to/chdman --work /external/fresh-work --out-dir /external/fresh-output</code></pre>
 </details>
 
 <h2 id="history">Release history</h2>
+<h3>rc4 (2026-11-28)</h3><ul>
+<li>The hidden Dramatic Battle and Survival modes work with the added fighters: each gets the right partner, face and name, the partner’s name no longer flickers, and finishing no longer freezes or resets the game.</li>
+<li>Guile’s, Fei Long’s, Dee Jay’s and T. Hawk’s stage themes are newly arranged from the NAOMI music and sound closer to the original.</li>
+<li>Fixed a winner screen appearing after some story fights instead of going straight on, including Dee Jay’s fights with Adon and Sagat and the last fight before the boss for Juli, Juni, Evil Ryu and Balrog.</li>
+<li>Fixed garbled text and credits in Dee Jay’s, Fei Long’s, Guile’s, Juli’s and Juni’s endings.</li>
+<li>Long lines of English story dialogue no longer run into the right edge of the screen: all story text now sits slightly further left.</li>
+<li>Fixed Dee Jay being pushed far across the stage when his Machinegun Upper is blocked in the corner.</li>
+<li>Shin M. Bison (hold Start and press punch or kick on M. Bison) now fights with his boss ISM and skips the ISM screen, as in the NAOMI original.</li>
+<li>Fixed stage scenery splitting apart when the game slows down, such as the truck on Sakura’s shopping street and the seated man on the hangar stage.</li>
+<li>Fixed the fighter shown on the random select cell sometimes appearing in another fighter’s colors.</li>
+<li>The four “?” select cells now have the same grey box as the other fighters’ cells.</li>
+<li>Fixed stray graphics beside Guile’s, Dee Jay’s and T. Hawk’s faces on the life bars in the Japan version.</li>
+<li>Endings now open cleanly from black, without a flash of wrong colors or a garbled frame. T. Hawk’s mushroom cloud has its trees and ground, Blanka walks onto Dan’s stage, the background behind M. Bison moves in R. Mika’s ending, Juni’s ending has its white flash, and the musical notes in Dee Jay’s ending are green like the text.</li>
+<li>Dee Jay’s slide dust stays on the floor, E. Honda’s stage no longer shows a black line at the top right, and Sodom’s eye is blue in the score ranking.</li>
+</ul>
 <h3>rc3 (2026-11-18)</h3><ul>
 <li>Fixed the computer-controlled Fei Long sometimes flying across the stage and out of bounds during his Rekka.</li>
 <li>Fixed the slowdown on the Las Vegas stage.</li>
