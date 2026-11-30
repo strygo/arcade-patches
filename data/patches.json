@@ -259,20 +259,36 @@
         "Choose from four colors for every fighter, including two extra colors.",
         "Play the full English Restoration in the USA edition, including retranslated victory quotes, continue prompts, Automode tips and endings. The Japan edition retains the original Japanese text.",
         "Practice without a time limit and adjust the dummy's behavior, guard, gauges, speed and Gems.",
-        "Choose Thanos's ending after clearing Arcade as Thanos."
+        "Choose Thanos's ending after clearing Arcade as Thanos.",
+        "Watch Anita's own ending after clearing Arcade as Anita."
       ],
       "collection_api": 1,
-      "date": "2026-11-25",
+      "date": "2026-11-29",
       "description": [
         "Marvel Super Heroes EX adds a free-play Console mode alongside the original Arcade mode. Choose from 13 fighters in both editions. The USA edition includes the full English Restoration."
       ],
       "game": "Marvel Super Heroes",
       "hardware": "CPS-2",
       "notes": [
-        "The RC1 kit supports MAME, HBMAME, FBNeo and MiSTer for both Japan and USA.",
+        "The kit supports MAME, HBMAME, FBNeo and MiSTer for both Japan and USA.",
         "On MiSTer, find the USA edition under Arcade Patches / Enhanced Versions and the Japan edition in its Japan subfolder."
       ],
       "release_history": [
+        {
+          "date": "2026-11-29",
+          "items": [
+            "Start now works in the demo after you quit Versus or Training. Before, it did nothing there until a restart, even after a later Arcade game ended.",
+            "Thanos no longer stands frozen and unhittable when you play him on his own arena in Versus or Training.",
+            "Anita has her own ending after clearing Arcade: three scenes from Night Warriors, ending with Donovan taking her home. It is in English in the USA edition and Japanese in the Japan edition.",
+            "Console mode's Normal speed now matches the arcade. It ran slightly slow before.",
+            "Doctor Doom and Thanos keep their chosen colors through their attacks, victory poses and effects, and Thanos's effects no longer tint the windows on Spider-Man's stage.",
+            "Player Select and victory portraits now show the color each fighter actually uses, including the two extra colors and Kick colors. In a Versus mirror match, the player who picks first keeps their color.",
+            "Against the computer in Versus, only you choose Normal or Turbo.",
+            "Training's Gem Setup now gives the Power and Time Gems you choose. The two were swapped.",
+            "The EX logo no longer stays on screen during a fight after choosing a random stage, and Anita's sword no longer lingers after the final ending. In the Japan edition, ending speaker names sit in a tab as in the USA edition."
+          ],
+          "version": "rc2"
+        },
         {
           "date": "2026-11-25",
           "items": [
@@ -293,7 +309,7 @@
       "subtitle": "Enhanced version",
       "summary": "Choose from 13 fighters and play Arcade, Versus or Training in Japan and USA editions.",
       "title": "Marvel Super Heroes EX",
-      "version": "rc1"
+      "version": "rc2"
     },
     {
       "artifact": {
@@ -385,7 +401,7 @@
         "Japan build with the original Japanese text, a Japanese Apocalypse conversation and ending, and Japanese service menus",
         "Hold Start on Chun-Li for about two seconds to preview her alternate outfit; eight Turbo levels plus Normal"
       ],
-      "date": "2026-11-18",
+      "date": "2026-11-29",
       "description": [
         "X-Men vs. Street Fighter EX keeps the arcade tag-team game and adds a home-style Console mode. Start opens a title menu with Arcade, Versus, Training and Options. Versus supports a friend or the computer, with handicap and stage choices and win totals that carry through rematches. Training offers dummy, guard, gauge, speed and stage controls.",
         "Apocalypse is fully playable: he fights alone in his own arena with his six native commands, has a seven-fight Arcade route with Magneto and M. Bison as the final opponents, and gets his own ending. Akuma and Apocalypse have visible places on character select. The other fighters get the Saturn version's two extra colors, carried through portraits and effects, and mirror matches keep both sides' colors distinct. Holding Start on Chun-Li previews her alternate outfit.",
@@ -409,6 +425,19 @@
       "patch_noun": "patch",
       "release_history": [
         {
+          "date": "2026-11-29",
+          "items": [
+            "In Training, a fighter knocked down with life left now falls and gets up normally. Before, some hits left them frozen until hit again.",
+            "MODE SELECT and GAME SPEED show their original colors again.",
+            "Apocalypse's select space is now on the left and Akuma's on the right, each on his own series' side.",
+            "The EX logo appears on the title after you insert coins, and the PRESS START and credit text stay in front of it.",
+            "Rogue's and Wolverine's Heavy Kick colors now match their portraits.",
+            "The RANDOM stage preview in Versus and Training changes much faster.",
+            "Light Kick on the Console title returns to the demo, and the GAME MODE service setting shows its saved and changed colors like the other settings."
+          ],
+          "version": "rc2"
+        },
+        {
           "date": "2026-11-18",
           "items": [
             "Adds fully playable Apocalypse with a solo Arcade route and ending, plus visible Akuma and Apocalypse select spaces.",
@@ -426,7 +455,7 @@
       "subtitle": "Enhanced version",
       "summary": "The tag-team arcade game with fully playable Apocalypse, extra colors, home-style modes and the Japanese stories in English. USA and Japan builds.",
       "title": "X-Men vs. Street Fighter EX",
-      "version": "rc1"
+      "version": "rc2"
     },
     {
       "artifact": {},

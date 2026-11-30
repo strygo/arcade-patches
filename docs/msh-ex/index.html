@@ -49,8 +49,8 @@
 <a class="back" href="../">&larr; All patches</a>
 <h1>Marvel Super Heroes EX</h1>
 <p class="subtitle">Enhanced version</p>
-<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc1</span><span class="badge plain">CPS-2</span></div>
-<dl class="meta"><dt>Game</dt><dd>Marvel Super Heroes</dd><dt>Hardware</dt><dd>CPS-2</dd><dt>MAME set</dt><dd>mshj</dd><dt>Version</dt><dd>rc1</dd><dt>Updated</dt><dd>2026-11-25</dd></dl>
+<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc2</span><span class="badge plain">CPS-2</span></div>
+<dl class="meta"><dt>Game</dt><dd>Marvel Super Heroes</dd><dt>Hardware</dt><dd>CPS-2</dd><dt>MAME set</dt><dd>mshj</dd><dt>Version</dt><dd>rc2</dd><dt>Updated</dt><dd>2026-11-29</dd></dl>
 <h2>Screenshots</h2>
 <figure class="shot single"><img src="../img/msh-ex/00_single.png?v=274804b1eb" alt="The EX title screen in Console mode."><figcaption>The EX title screen in Console mode.</figcaption></figure>
 <figure class="shot single"><img src="../img/msh-ex/01_single.png?v=422402716f" alt="Anita faces Wolverine."><figcaption>Anita faces Wolverine.</figcaption></figure>
@@ -68,16 +68,17 @@
 <li>Play the full English Restoration in the USA edition, including retranslated victory quotes, continue prompts, Automode tips and endings. The Japan edition retains the original Japanese text.</li>
 <li>Practice without a time limit and adjust the dummy&#x27;s behavior, guard, gauges, speed and Gems.</li>
 <li>Choose Thanos&#x27;s ending after clearing Arcade as Thanos.</li>
+<li>Watch Anita&#x27;s own ending after clearing Arcade as Anita.</li>
 </ul>
 <h2>Download</h2>
-<p>Tools updated 2026-11-25. Game version unchanged.</p>
+
 
 
 <div class="download">
   <div class="kind">Reconstruction kit, rebuilds from your own disc + romset</div>
-  <div class="file"><a href="../downloads/msh-ex-rc1-kit.zip?v=75cbe1101d">msh-ex-rc1-kit.zip</a>
-  (841 KB)</div>
-  <div class="hash">SHA-256: 75cbe1101d3f4b2d506d42897aced9970272cc462125b996c3af43f7e75901b1</div>
+  <div class="file"><a href="../downloads/msh-ex-rc2-kit.zip?v=71c237ab3f">msh-ex-rc2-kit.zip</a>
+  (963 KB)</div>
+  <div class="hash">SHA-256: 71c237ab3ffadc084bba7f8f0b6464536bca7090613e4236f1e23ca2683ca561</div>
 </div>
 <p>The kit is our reconstruction code and a short list of byte patches.
 Everything else is rebuilt on your machine from files you already own.</p>
@@ -92,12 +93,23 @@ The kit remembers your choices and prepares required helpers and Python packages
 privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
 for the files to copy. Run the same command again to update.</p>
 <details><summary>Advanced command-line reference</summary><h2>How to build</h2>
-<pre><code>unzip msh-ex-rc1-kit.zip -d msh-ex
+<pre><code>unzip msh-ex-rc2-kit.zip -d msh-ex
 cd msh-ex
 python3 apply.py --help</code></pre>
 </details>
 
 <h2 id="history">Release history</h2>
+<h3>rc2 (2026-11-29)</h3><ul>
+<li>Start now works in the demo after you quit Versus or Training. Before, it did nothing there until a restart, even after a later Arcade game ended.</li>
+<li>Thanos no longer stands frozen and unhittable when you play him on his own arena in Versus or Training.</li>
+<li>Anita has her own ending after clearing Arcade: three scenes from Night Warriors, ending with Donovan taking her home. It is in English in the USA edition and Japanese in the Japan edition.</li>
+<li>Console mode&#x27;s Normal speed now matches the arcade. It ran slightly slow before.</li>
+<li>Doctor Doom and Thanos keep their chosen colors through their attacks, victory poses and effects, and Thanos&#x27;s effects no longer tint the windows on Spider-Man&#x27;s stage.</li>
+<li>Player Select and victory portraits now show the color each fighter actually uses, including the two extra colors and Kick colors. In a Versus mirror match, the player who picks first keeps their color.</li>
+<li>Against the computer in Versus, only you choose Normal or Turbo.</li>
+<li>Training&#x27;s Gem Setup now gives the Power and Time Gems you choose. The two were swapped.</li>
+<li>The EX logo no longer stays on screen during a fight after choosing a random stage, and Anita&#x27;s sword no longer lingers after the final ending. In the Japan edition, ending speaker names sit in a tab as in the USA edition.</li>
+</ul>
 <h3>rc1 (2026-11-25)</h3><ul>
 <li>Play Versus, Training and Options in Console mode. Versus supports two players or a computer opponent, with handicap and stage selection.</li>
 <li>Pick any of the 13 fighters from Player Select, including Doctor Doom, Thanos and Anita.</li>
@@ -108,7 +120,7 @@ python3 apply.py --help</code></pre>
 </ul>
 
 <h2>Notes</h2><ul class="notes">
-<li>The RC1 kit supports MAME, HBMAME, FBNeo and MiSTer for both Japan and USA.</li>
+<li>The kit supports MAME, HBMAME, FBNeo and MiSTer for both Japan and USA.</li>
 <li>On MiSTer, find the USA edition under Arcade Patches / Enhanced Versions and the Japan edition in its Japan subfolder.</li>
 </ul>
 </main>

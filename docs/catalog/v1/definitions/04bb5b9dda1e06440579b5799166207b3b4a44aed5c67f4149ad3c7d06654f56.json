@@ -1,0 +1,1174 @@
+{
+  "api": 1,
+  "game_version": "rc2",
+  "kit_revision": 1,
+  "manifest_sha256": "fb6ace8e44222d009b4b0890120e090215cb5ca1326895428f62ad6da35f6b85",
+  "native_outputs": {
+    "fbneo/xmvsfex.zip": {
+      "members": {
+        "xmvsfj.key": "3b078489ef4127f5cf881ec5057cd0b3b8e97074d0249446ab9ab4ec3bb1dd4b",
+        "xvs.02": "465c0d0ed84f61a74349bd9d4b5c0d2ec0b424a24703459d86a4a2e557bfc892",
+        "xvs.08": "2374df97b2478f057a8049c6bb5f8453dbfe284471dee58015db1b9fd9bc2223",
+        "xvs.11m": "b77bf8254043f8fbfd2aa1c3321056a0cdf2413c87e4a6c15f38a8dfc32e576f",
+        "xvs.12m": "8158cabdf8c3045f08adfdbd35cbd9138bf91adb63455d5160a0c8897d6e7b17",
+        "xvs.14m": "f78262b13acc0194f293e8e0fa7c32e4055f54c4cbbe1f01fcc7cf6ceb505330",
+        "xvs.16m": "b5fe7499152ab1211fea2606a3ea746ff27b3f118efa34ca9223d6c68d563faf",
+        "xvs.18m": "ab3afb5cf3066996224e34ce429281e5f9fa0fb59f913b576c05ed0829cf7dff",
+        "xvs.20m": "6304e5e28142309b3243ff194c601bdc2ad485f1d0beb311f288b45358fad3e8",
+        "xvsex.01": "ccc750dc1a7c956253fe4a1f0cb1e60142f0d0e470ea766866cf2a92031babc2",
+        "xvsex.03m": "2142dbcb41d1ee1f2f901811c22c736fde1b959c7ff3996029e081c4edb79886",
+        "xvsex.04m": "453e86ee625d2a3a4b7d1206edc48b6ffcb25e883adb1a27256f287491fee40d",
+        "xvsex.05a": "dd965cd6fec8999041c88707eafaa3a3d6b87a81945b82985fb44c478bf53ff7",
+        "xvsex.06a": "3901414efd6706325a7819663a8bab36b3d1f452d32e7406e031614226faa8cc",
+        "xvsex.07": "02187bbfc709313e3607182174b78095114263fb43e39e774cc0e2e66bc0dba4",
+        "xvsex.09": "056eabacef209790aea4ded192813930dbf22fdcb41a24d33405628eed6482e4",
+        "xvsex.13m": "0bcd62f76e057ee0b57bc8144ff633ed6eeb1260f323ef4578ddc1163324bfab",
+        "xvsex.15m": "c4fec62dbd7e094d4d5cfa30dff1c90bb3a80c1a5d682f7e395d2babff14990e",
+        "xvsex.17m": "10c40da531d87d3354eecaa92e7f80f07c5928b88ccb77aeab6bd1747a7ee68b",
+        "xvsex.19m": "6d76c0d61cd54c45e3831cdf460a35aa420489f6a544df405ce2e082eda127f9"
+      }
+    },
+    "fbneo/xmvsfexj.zip": {
+      "members": {
+        "xmvsfj.key": "3b078489ef4127f5cf881ec5057cd0b3b8e97074d0249446ab9ab4ec3bb1dd4b",
+        "xvs.02": "465c0d0ed84f61a74349bd9d4b5c0d2ec0b424a24703459d86a4a2e557bfc892",
+        "xvs.06a": "66f70aa2cdf3e091388876b5633e069111cf7ee51fec1b01d5fc30342e9d718e",
+        "xvs.08": "2374df97b2478f057a8049c6bb5f8453dbfe284471dee58015db1b9fd9bc2223",
+        "xvs.11m": "b77bf8254043f8fbfd2aa1c3321056a0cdf2413c87e4a6c15f38a8dfc32e576f",
+        "xvs.12m": "8158cabdf8c3045f08adfdbd35cbd9138bf91adb63455d5160a0c8897d6e7b17",
+        "xvs.14m": "f78262b13acc0194f293e8e0fa7c32e4055f54c4cbbe1f01fcc7cf6ceb505330",
+        "xvs.16m": "b5fe7499152ab1211fea2606a3ea746ff27b3f118efa34ca9223d6c68d563faf",
+        "xvs.18m": "ab3afb5cf3066996224e34ce429281e5f9fa0fb59f913b576c05ed0829cf7dff",
+        "xvs.20m": "6304e5e28142309b3243ff194c601bdc2ad485f1d0beb311f288b45358fad3e8",
+        "xvsex.01": "ccc750dc1a7c956253fe4a1f0cb1e60142f0d0e470ea766866cf2a92031babc2",
+        "xvsex.09": "056eabacef209790aea4ded192813930dbf22fdcb41a24d33405628eed6482e4",
+        "xvsex.13m": "0bcd62f76e057ee0b57bc8144ff633ed6eeb1260f323ef4578ddc1163324bfab",
+        "xvsex.15m": "c4fec62dbd7e094d4d5cfa30dff1c90bb3a80c1a5d682f7e395d2babff14990e",
+        "xvsex.17m": "10c40da531d87d3354eecaa92e7f80f07c5928b88ccb77aeab6bd1747a7ee68b",
+        "xvsex.19m": "6d76c0d61cd54c45e3831cdf460a35aa420489f6a544df405ce2e082eda127f9",
+        "xvsexj.03m": "3446473652adb768dccef96261ff6f88803a518a4d6fadd1915146b13d16109c",
+        "xvsexj.04m": "9b3c81434512edcffadacf882c1a7904b485a0d09775daa6cf96dfd8aa2e20c2",
+        "xvsexj.05a": "e5c01a33dfd256b833371388aec0e407c24ca4bc9e37156b540d8579ba2280f0",
+        "xvsexj.07": "993a30124099f0af2d37083be22728bc9e9224d10c4dd206e67d03235ce047df"
+      }
+    },
+    "hbmame/xmvsfex.zip": {
+      "members": {
+        "xmvsfj.key": "3b078489ef4127f5cf881ec5057cd0b3b8e97074d0249446ab9ab4ec3bb1dd4b",
+        "xvs.02": "465c0d0ed84f61a74349bd9d4b5c0d2ec0b424a24703459d86a4a2e557bfc892",
+        "xvs.08": "2374df97b2478f057a8049c6bb5f8453dbfe284471dee58015db1b9fd9bc2223",
+        "xvs.11m": "b77bf8254043f8fbfd2aa1c3321056a0cdf2413c87e4a6c15f38a8dfc32e576f",
+        "xvs.12m": "8158cabdf8c3045f08adfdbd35cbd9138bf91adb63455d5160a0c8897d6e7b17",
+        "xvs.14m": "f78262b13acc0194f293e8e0fa7c32e4055f54c4cbbe1f01fcc7cf6ceb505330",
+        "xvs.16m": "b5fe7499152ab1211fea2606a3ea746ff27b3f118efa34ca9223d6c68d563faf",
+        "xvs.18m": "ab3afb5cf3066996224e34ce429281e5f9fa0fb59f913b576c05ed0829cf7dff",
+        "xvs.20m": "6304e5e28142309b3243ff194c601bdc2ad485f1d0beb311f288b45358fad3e8",
+        "xvsex.01": "ccc750dc1a7c956253fe4a1f0cb1e60142f0d0e470ea766866cf2a92031babc2",
+        "xvsex.03m": "2142dbcb41d1ee1f2f901811c22c736fde1b959c7ff3996029e081c4edb79886",
+        "xvsex.04m": "453e86ee625d2a3a4b7d1206edc48b6ffcb25e883adb1a27256f287491fee40d",
+        "xvsex.05a": "dd965cd6fec8999041c88707eafaa3a3d6b87a81945b82985fb44c478bf53ff7",
+        "xvsex.06a": "3901414efd6706325a7819663a8bab36b3d1f452d32e7406e031614226faa8cc",
+        "xvsex.07": "02187bbfc709313e3607182174b78095114263fb43e39e774cc0e2e66bc0dba4",
+        "xvsex.09": "056eabacef209790aea4ded192813930dbf22fdcb41a24d33405628eed6482e4",
+        "xvsex.13m": "0bcd62f76e057ee0b57bc8144ff633ed6eeb1260f323ef4578ddc1163324bfab",
+        "xvsex.15m": "c4fec62dbd7e094d4d5cfa30dff1c90bb3a80c1a5d682f7e395d2babff14990e",
+        "xvsex.17m": "10c40da531d87d3354eecaa92e7f80f07c5928b88ccb77aeab6bd1747a7ee68b",
+        "xvsex.19m": "6d76c0d61cd54c45e3831cdf460a35aa420489f6a544df405ce2e082eda127f9"
+      }
+    },
+    "hbmame/xmvsfexj.zip": {
+      "members": {
+        "xmvsfj.key": "3b078489ef4127f5cf881ec5057cd0b3b8e97074d0249446ab9ab4ec3bb1dd4b",
+        "xvs.02": "465c0d0ed84f61a74349bd9d4b5c0d2ec0b424a24703459d86a4a2e557bfc892",
+        "xvs.06a": "66f70aa2cdf3e091388876b5633e069111cf7ee51fec1b01d5fc30342e9d718e",
+        "xvs.08": "2374df97b2478f057a8049c6bb5f8453dbfe284471dee58015db1b9fd9bc2223",
+        "xvs.11m": "b77bf8254043f8fbfd2aa1c3321056a0cdf2413c87e4a6c15f38a8dfc32e576f",
+        "xvs.12m": "8158cabdf8c3045f08adfdbd35cbd9138bf91adb63455d5160a0c8897d6e7b17",
+        "xvs.14m": "f78262b13acc0194f293e8e0fa7c32e4055f54c4cbbe1f01fcc7cf6ceb505330",
+        "xvs.16m": "b5fe7499152ab1211fea2606a3ea746ff27b3f118efa34ca9223d6c68d563faf",
+        "xvs.18m": "ab3afb5cf3066996224e34ce429281e5f9fa0fb59f913b576c05ed0829cf7dff",
+        "xvs.20m": "6304e5e28142309b3243ff194c601bdc2ad485f1d0beb311f288b45358fad3e8",
+        "xvsex.01": "ccc750dc1a7c956253fe4a1f0cb1e60142f0d0e470ea766866cf2a92031babc2",
+        "xvsex.09": "056eabacef209790aea4ded192813930dbf22fdcb41a24d33405628eed6482e4",
+        "xvsex.13m": "0bcd62f76e057ee0b57bc8144ff633ed6eeb1260f323ef4578ddc1163324bfab",
+        "xvsex.15m": "c4fec62dbd7e094d4d5cfa30dff1c90bb3a80c1a5d682f7e395d2babff14990e",
+        "xvsex.17m": "10c40da531d87d3354eecaa92e7f80f07c5928b88ccb77aeab6bd1747a7ee68b",
+        "xvsex.19m": "6d76c0d61cd54c45e3831cdf460a35aa420489f6a544df405ce2e082eda127f9",
+        "xvsexj.03m": "3446473652adb768dccef96261ff6f88803a518a4d6fadd1915146b13d16109c",
+        "xvsexj.04m": "9b3c81434512edcffadacf882c1a7904b485a0d09775daa6cf96dfd8aa2e20c2",
+        "xvsexj.05a": "e5c01a33dfd256b833371388aec0e407c24ca4bc9e37156b540d8579ba2280f0",
+        "xvsexj.07": "993a30124099f0af2d37083be22728bc9e9224d10c4dd206e67d03235ce047df"
+      }
+    },
+    "mame/japan/xmvsfj.zip": {
+      "members": {
+        "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+        "xmvsfj.key": "3b078489ef4127f5cf881ec5057cd0b3b8e97074d0249446ab9ab4ec3bb1dd4b",
+        "xvs.01": "ccc750dc1a7c956253fe4a1f0cb1e60142f0d0e470ea766866cf2a92031babc2",
+        "xvs.02": "465c0d0ed84f61a74349bd9d4b5c0d2ec0b424a24703459d86a4a2e557bfc892",
+        "xvs.05a": "e5c01a33dfd256b833371388aec0e407c24ca4bc9e37156b540d8579ba2280f0",
+        "xvs.06a": "66f70aa2cdf3e091388876b5633e069111cf7ee51fec1b01d5fc30342e9d718e",
+        "xvs.07": "993a30124099f0af2d37083be22728bc9e9224d10c4dd206e67d03235ce047df",
+        "xvs.08": "2374df97b2478f057a8049c6bb5f8453dbfe284471dee58015db1b9fd9bc2223",
+        "xvs.09": "056eabacef209790aea4ded192813930dbf22fdcb41a24d33405628eed6482e4",
+        "xvs.11m": "b77bf8254043f8fbfd2aa1c3321056a0cdf2413c87e4a6c15f38a8dfc32e576f",
+        "xvs.12m": "8158cabdf8c3045f08adfdbd35cbd9138bf91adb63455d5160a0c8897d6e7b17",
+        "xvs.13m": "0bcd62f76e057ee0b57bc8144ff633ed6eeb1260f323ef4578ddc1163324bfab",
+        "xvs.14m": "f78262b13acc0194f293e8e0fa7c32e4055f54c4cbbe1f01fcc7cf6ceb505330",
+        "xvs.15m": "c4fec62dbd7e094d4d5cfa30dff1c90bb3a80c1a5d682f7e395d2babff14990e",
+        "xvs.16m": "b5fe7499152ab1211fea2606a3ea746ff27b3f118efa34ca9223d6c68d563faf",
+        "xvs.17m": "10c40da531d87d3354eecaa92e7f80f07c5928b88ccb77aeab6bd1747a7ee68b",
+        "xvs.18m": "ab3afb5cf3066996224e34ce429281e5f9fa0fb59f913b576c05ed0829cf7dff",
+        "xvs.19m": "6d76c0d61cd54c45e3831cdf460a35aa420489f6a544df405ce2e082eda127f9",
+        "xvs.20m": "6304e5e28142309b3243ff194c601bdc2ad485f1d0beb311f288b45358fad3e8",
+        "xvsj.03m": "3446473652adb768dccef96261ff6f88803a518a4d6fadd1915146b13d16109c",
+        "xvsj.04m": "9b3c81434512edcffadacf882c1a7904b485a0d09775daa6cf96dfd8aa2e20c2"
+      }
+    },
+    "mame/usa/xmvsfj.zip": {
+      "members": {
+        "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+        "xmvsfj.key": "3b078489ef4127f5cf881ec5057cd0b3b8e97074d0249446ab9ab4ec3bb1dd4b",
+        "xvs.01": "ccc750dc1a7c956253fe4a1f0cb1e60142f0d0e470ea766866cf2a92031babc2",
+        "xvs.02": "465c0d0ed84f61a74349bd9d4b5c0d2ec0b424a24703459d86a4a2e557bfc892",
+        "xvs.05a": "dd965cd6fec8999041c88707eafaa3a3d6b87a81945b82985fb44c478bf53ff7",
+        "xvs.06a": "3901414efd6706325a7819663a8bab36b3d1f452d32e7406e031614226faa8cc",
+        "xvs.07": "02187bbfc709313e3607182174b78095114263fb43e39e774cc0e2e66bc0dba4",
+        "xvs.08": "2374df97b2478f057a8049c6bb5f8453dbfe284471dee58015db1b9fd9bc2223",
+        "xvs.09": "056eabacef209790aea4ded192813930dbf22fdcb41a24d33405628eed6482e4",
+        "xvs.11m": "b77bf8254043f8fbfd2aa1c3321056a0cdf2413c87e4a6c15f38a8dfc32e576f",
+        "xvs.12m": "8158cabdf8c3045f08adfdbd35cbd9138bf91adb63455d5160a0c8897d6e7b17",
+        "xvs.13m": "0bcd62f76e057ee0b57bc8144ff633ed6eeb1260f323ef4578ddc1163324bfab",
+        "xvs.14m": "f78262b13acc0194f293e8e0fa7c32e4055f54c4cbbe1f01fcc7cf6ceb505330",
+        "xvs.15m": "c4fec62dbd7e094d4d5cfa30dff1c90bb3a80c1a5d682f7e395d2babff14990e",
+        "xvs.16m": "b5fe7499152ab1211fea2606a3ea746ff27b3f118efa34ca9223d6c68d563faf",
+        "xvs.17m": "10c40da531d87d3354eecaa92e7f80f07c5928b88ccb77aeab6bd1747a7ee68b",
+        "xvs.18m": "ab3afb5cf3066996224e34ce429281e5f9fa0fb59f913b576c05ed0829cf7dff",
+        "xvs.19m": "6d76c0d61cd54c45e3831cdf460a35aa420489f6a544df405ce2e082eda127f9",
+        "xvs.20m": "6304e5e28142309b3243ff194c601bdc2ad485f1d0beb311f288b45358fad3e8",
+        "xvsj.03m": "2142dbcb41d1ee1f2f901811c22c736fde1b959c7ff3996029e081c4edb79886",
+        "xvsj.04m": "453e86ee625d2a3a4b7d1206edc48b6ffcb25e883adb1a27256f287491fee40d"
+      }
+    },
+    "mister/_Arcade/_Arcade Patches/_Enhanced Versions/X-Men Vs. Street Fighter EX (Japan).mra": {
+      "sha256": "de118529423b32d6bb76cf215d1d06bf1c3389c892a04014f5261b7a4e5bbaa0"
+    },
+    "mister/_Arcade/_Arcade Patches/_Enhanced Versions/X-Men Vs. Street Fighter EX (USA).mra": {
+      "sha256": "f91006f19356cf1718dbf7879d8d97a421bb4f580a7033541315e70c9a0619d3"
+    }
+  },
+  "prerequisites": {
+    "source-12d0bb076ec24b3e7bbb": {
+      "action": "Add the canonical xmvsfj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "9641f36b",
+          "sha256": "12d0bb076ec24b3e7bbbfcf5ef5be2080abb46147ddce7bf11d6a049c8bf14a9",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "xvs.09",
+        "xmvsfj",
+        "xmvsfj.zip",
+        "xmvsfj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "xvs.09"
+    },
+    "source-2374df97b2478f057a80": {
+      "action": "Add the canonical xmvsfj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "81929675",
+          "sha256": "2374df97b2478f057a8049c6bb5f8453dbfe284471dee58015db1b9fd9bc2223",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "xvs.08",
+        "xmvsfj",
+        "xmvsfj.zip",
+        "xmvsfj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "xvs.08"
+    },
+    "source-3b078489ef4127f5cf88": {
+      "action": "Add the canonical xmvsfj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "87576cda",
+          "sha256": "3b078489ef4127f5cf881ec5057cd0b3b8e97074d0249446ab9ab4ec3bb1dd4b",
+          "size": 20
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "xmvsfj.key",
+        "xmvsfj",
+        "xmvsfj.zip",
+        "xmvsfj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "xmvsfj.key"
+    },
+    "source-3ff3f97d715dc9b8bd1a": {
+      "action": "Add the canonical xmvsfj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "29109221",
+          "sha256": "3ff3f97d715dc9b8bd1a4e37b1a81b80dcf935e46d88a35736661197c666ebfa",
+          "size": 4194304
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "xvs.15m",
+        "xmvsfj",
+        "xmvsfj.zip",
+        "xmvsfj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "xvs.15m"
+    },
+    "source-465c0d0ed84f61a74349": {
+      "action": "Add the canonical xmvsfj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "101bdee9",
+          "sha256": "465c0d0ed84f61a74349bd9d4b5c0d2ec0b424a24703459d86a4a2e557bfc892",
+          "size": 131072
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "xvs.02",
+        "xmvsfj",
+        "xmvsfj.zip",
+        "xmvsfj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "xvs.02"
+    },
+    "source-524a25bcd153be24594d": {
+      "action": "Add the canonical xmvsfj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "d6cf5ef5",
+          "sha256": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+          "size": 24576
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "device",
+      "search_names": [
+        "dl-1425.bin",
+        "xmvsfj",
+        "xmvsfj.zip",
+        "xmvsfj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "dl-1425.bin"
+    },
+    "source-58691feda6dd2febe119": {
+      "action": "Add the canonical xmvsfj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "7db6025d",
+          "sha256": "58691feda6dd2febe119c3cc14e4611e272920b1c8762e5ef9f7cc18a39f5a89",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "xvs.05a",
+        "xmvsfj",
+        "xmvsfj.zip",
+        "xmvsfj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "xvs.05a"
+    },
+    "source-5e17da68c62a237092e0": {
+      "action": "Add the canonical xmvsfj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "3733473c",
+          "sha256": "5e17da68c62a237092e0450a6cef991d2c8f41438f35cfcb6c5f9aa9b4fbc16a",
+          "size": 4194304
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "xvs.19m",
+        "xmvsfj",
+        "xmvsfj.zip",
+        "xmvsfj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "xvs.19m"
+    },
+    "source-5fc6dab88b19f840f76a": {
+      "action": "Add the canonical xmvsfj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "f6684efd",
+          "sha256": "5fc6dab88b19f840f76a7cfc03dbf2a176a6a3b6038116b9926ed7360ece7440",
+          "size": 4194304
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "xvs.13m",
+        "xmvsfj",
+        "xmvsfj.zip",
+        "xmvsfj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "xvs.13m"
+    },
+    "source-5ff49f2906f49a7d5e01": {
+      "action": "Add the canonical xmvsfj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "08f0abed",
+          "sha256": "5ff49f2906f49a7d5e01066e20e5d2d87f1dac5d23a3827891c21a42842163af",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "xvs.07",
+        "xmvsfj",
+        "xmvsfj.zip",
+        "xmvsfj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "xvs.07"
+    },
+    "source-6304e5e28142309b3243": {
+      "action": "Add the canonical xmvsfj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "4b40ff9f",
+          "sha256": "6304e5e28142309b3243ff194c601bdc2ad485f1d0beb311f288b45358fad3e8",
+          "size": 4194304
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "xvs.20m",
+        "xmvsfj",
+        "xmvsfj.zip",
+        "xmvsfj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "xvs.20m"
+    },
+    "source-66f70aa2cdf3e0913888": {
+      "action": "Add the canonical xmvsfj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "e8e2c75c",
+          "sha256": "66f70aa2cdf3e091388876b5633e069111cf7ee51fec1b01d5fc30342e9d718e",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "xvs.06a",
+        "xmvsfj",
+        "xmvsfj.zip",
+        "xmvsfj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "xvs.06a"
+    },
+    "source-674785dda041aed43aaa": {
+      "action": "Add the canonical xmvsfj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "c20b8524",
+          "sha256": "674785dda041aed43aaa76fdc3aec3912ff511a5f6a0ca2c415c97f5c15496c6",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "xvsj.04m",
+        "xmvsfj",
+        "xmvsfj.zip",
+        "xmvsfj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "xvsj.04m"
+    },
+    "source-8158cabdf8c3045f08ad": {
+      "action": "Add the canonical xmvsfj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "7b11e460",
+          "sha256": "8158cabdf8c3045f08adfdbd35cbd9138bf91adb63455d5160a0c8897d6e7b17",
+          "size": 2097152
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "xvs.12m",
+        "xmvsfj",
+        "xmvsfj.zip",
+        "xmvsfj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "xvs.12m"
+    },
+    "source-ab3afb5cf3066996224e": {
+      "action": "Add the canonical xmvsfj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "b0def86a",
+          "sha256": "ab3afb5cf3066996224e34ce429281e5f9fa0fb59f913b576c05ed0829cf7dff",
+          "size": 4194304
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "xvs.18m",
+        "xmvsfj",
+        "xmvsfj.zip",
+        "xmvsfj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "xvs.18m"
+    },
+    "source-ae27bf05aebe89480e11": {
+      "action": "Add the canonical xmvsfj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "92db3474",
+          "sha256": "ae27bf05aebe89480e11186e7aa3505601e0e4510ac9060a1d0825aaf5678009",
+          "size": 4194304
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "xvs.17m",
+        "xmvsfj",
+        "xmvsfj.zip",
+        "xmvsfj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "xvs.17m"
+    },
+    "source-b5fe7499152ab1211fea": {
+      "action": "Add the canonical xmvsfj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "ea04a272",
+          "sha256": "b5fe7499152ab1211fea2606a3ea746ff27b3f118efa34ca9223d6c68d563faf",
+          "size": 4194304
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "xvs.16m",
+        "xmvsfj",
+        "xmvsfj.zip",
+        "xmvsfj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "xvs.16m"
+    },
+    "source-b77bf8254043f8fbfd2a": {
+      "action": "Add the canonical xmvsfj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "9cadcdbc",
+          "sha256": "b77bf8254043f8fbfd2aa1c3321056a0cdf2413c87e4a6c15f38a8dfc32e576f",
+          "size": 2097152
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "xvs.11m",
+        "xmvsfj",
+        "xmvsfj.zip",
+        "xmvsfj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "xvs.11m"
+    },
+    "source-cb4d2704962214beac21": {
+      "action": "Add the canonical xmvsfj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "e2944372",
+          "sha256": "cb4d2704962214beac21c4708be7a1949a5661ae3823330935ecb29abae9c354",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "xvsj.03m",
+        "xmvsfj",
+        "xmvsfj.zip",
+        "xmvsfj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "xvsj.03m"
+    },
+    "source-edb1de2288098df42f6d": {
+      "action": "Add the canonical xmvsfj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "3999e93a",
+          "sha256": "edb1de2288098df42f6dece878c16abeb2504ba54984fdb42e608227ce81bb23",
+          "size": 131072
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "xvs.01",
+        "xmvsfj",
+        "xmvsfj.zip",
+        "xmvsfj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "xvs.01"
+    },
+    "source-f78262b13acc0194f293": {
+      "action": "Add the canonical xmvsfj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "bcac2e41",
+          "sha256": "f78262b13acc0194f293e8e0fa7c32e4055f54c4cbbe1f01fcc7cf6ceb505330",
+          "size": 4194304
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "xvs.14m",
+        "xmvsfj",
+        "xmvsfj.zip",
+        "xmvsfj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "xvs.14m"
+    }
+  },
+  "project": "xmvsf-ex",
+  "targets": {
+    "japan-fbneo": {
+      "destination_requirements": "Use emulator definitions matching this release.",
+      "inputs": [
+        "source-12d0bb076ec24b3e7bbb",
+        "source-2374df97b2478f057a80",
+        "source-3b078489ef4127f5cf88",
+        "source-3ff3f97d715dc9b8bd1a",
+        "source-465c0d0ed84f61a74349",
+        "source-58691feda6dd2febe119",
+        "source-5e17da68c62a237092e0",
+        "source-5fc6dab88b19f840f76a",
+        "source-5ff49f2906f49a7d5e01",
+        "source-6304e5e28142309b3243",
+        "source-66f70aa2cdf3e0913888",
+        "source-674785dda041aed43aaa",
+        "source-8158cabdf8c3045f08ad",
+        "source-ab3afb5cf3066996224e",
+        "source-ae27bf05aebe89480e11",
+        "source-b5fe7499152ab1211fea",
+        "source-b77bf8254043f8fbfd2a",
+        "source-cb4d2704962214beac21",
+        "source-edb1de2288098df42f6d",
+        "source-f78262b13acc0194f293"
+      ],
+      "native_variant": "japan",
+      "outputs": {
+        "roms/xmvsfexj.zip": {
+          "members": {
+            "xmvsfj.key": "3b078489ef4127f5cf881ec5057cd0b3b8e97074d0249446ab9ab4ec3bb1dd4b",
+            "xvs.02": "465c0d0ed84f61a74349bd9d4b5c0d2ec0b424a24703459d86a4a2e557bfc892",
+            "xvs.06a": "66f70aa2cdf3e091388876b5633e069111cf7ee51fec1b01d5fc30342e9d718e",
+            "xvs.08": "2374df97b2478f057a8049c6bb5f8453dbfe284471dee58015db1b9fd9bc2223",
+            "xvs.11m": "b77bf8254043f8fbfd2aa1c3321056a0cdf2413c87e4a6c15f38a8dfc32e576f",
+            "xvs.12m": "8158cabdf8c3045f08adfdbd35cbd9138bf91adb63455d5160a0c8897d6e7b17",
+            "xvs.14m": "f78262b13acc0194f293e8e0fa7c32e4055f54c4cbbe1f01fcc7cf6ceb505330",
+            "xvs.16m": "b5fe7499152ab1211fea2606a3ea746ff27b3f118efa34ca9223d6c68d563faf",
+            "xvs.18m": "ab3afb5cf3066996224e34ce429281e5f9fa0fb59f913b576c05ed0829cf7dff",
+            "xvs.20m": "6304e5e28142309b3243ff194c601bdc2ad485f1d0beb311f288b45358fad3e8",
+            "xvsex.01": "ccc750dc1a7c956253fe4a1f0cb1e60142f0d0e470ea766866cf2a92031babc2",
+            "xvsex.09": "056eabacef209790aea4ded192813930dbf22fdcb41a24d33405628eed6482e4",
+            "xvsex.13m": "0bcd62f76e057ee0b57bc8144ff633ed6eeb1260f323ef4578ddc1163324bfab",
+            "xvsex.15m": "c4fec62dbd7e094d4d5cfa30dff1c90bb3a80c1a5d682f7e395d2babff14990e",
+            "xvsex.17m": "10c40da531d87d3354eecaa92e7f80f07c5928b88ccb77aeab6bd1747a7ee68b",
+            "xvsex.19m": "6d76c0d61cd54c45e3831cdf460a35aa420489f6a544df405ce2e082eda127f9",
+            "xvsexj.03m": "3446473652adb768dccef96261ff6f88803a518a4d6fadd1915146b13d16109c",
+            "xvsexj.04m": "9b3c81434512edcffadacf882c1a7904b485a0d09775daa6cf96dfd8aa2e20c2",
+            "xvsexj.05a": "e5c01a33dfd256b833371388aec0e407c24ca4bc9e37156b540d8579ba2280f0",
+            "xvsexj.07": "993a30124099f0af2d37083be22728bc9e9224d10c4dd206e67d03235ce047df"
+          }
+        }
+      },
+      "platform": "fbneo",
+      "profile": "default",
+      "region": "jp",
+      "variant": "japan"
+    },
+    "japan-hbmame": {
+      "destination_requirements": "Use emulator definitions matching this release.",
+      "inputs": [
+        "source-12d0bb076ec24b3e7bbb",
+        "source-2374df97b2478f057a80",
+        "source-3b078489ef4127f5cf88",
+        "source-3ff3f97d715dc9b8bd1a",
+        "source-465c0d0ed84f61a74349",
+        "source-524a25bcd153be24594d",
+        "source-58691feda6dd2febe119",
+        "source-5e17da68c62a237092e0",
+        "source-5fc6dab88b19f840f76a",
+        "source-5ff49f2906f49a7d5e01",
+        "source-6304e5e28142309b3243",
+        "source-66f70aa2cdf3e0913888",
+        "source-674785dda041aed43aaa",
+        "source-8158cabdf8c3045f08ad",
+        "source-ab3afb5cf3066996224e",
+        "source-ae27bf05aebe89480e11",
+        "source-b5fe7499152ab1211fea",
+        "source-b77bf8254043f8fbfd2a",
+        "source-cb4d2704962214beac21",
+        "source-edb1de2288098df42f6d",
+        "source-f78262b13acc0194f293"
+      ],
+      "native_variant": "japan",
+      "outputs": {
+        "roms/qsound.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+          }
+        },
+        "roms/xmvsfexj.zip": {
+          "members": {
+            "xmvsfj.key": "3b078489ef4127f5cf881ec5057cd0b3b8e97074d0249446ab9ab4ec3bb1dd4b",
+            "xvs.02": "465c0d0ed84f61a74349bd9d4b5c0d2ec0b424a24703459d86a4a2e557bfc892",
+            "xvs.06a": "66f70aa2cdf3e091388876b5633e069111cf7ee51fec1b01d5fc30342e9d718e",
+            "xvs.08": "2374df97b2478f057a8049c6bb5f8453dbfe284471dee58015db1b9fd9bc2223",
+            "xvs.11m": "b77bf8254043f8fbfd2aa1c3321056a0cdf2413c87e4a6c15f38a8dfc32e576f",
+            "xvs.12m": "8158cabdf8c3045f08adfdbd35cbd9138bf91adb63455d5160a0c8897d6e7b17",
+            "xvs.14m": "f78262b13acc0194f293e8e0fa7c32e4055f54c4cbbe1f01fcc7cf6ceb505330",
+            "xvs.16m": "b5fe7499152ab1211fea2606a3ea746ff27b3f118efa34ca9223d6c68d563faf",
+            "xvs.18m": "ab3afb5cf3066996224e34ce429281e5f9fa0fb59f913b576c05ed0829cf7dff",
+            "xvs.20m": "6304e5e28142309b3243ff194c601bdc2ad485f1d0beb311f288b45358fad3e8",
+            "xvsex.01": "ccc750dc1a7c956253fe4a1f0cb1e60142f0d0e470ea766866cf2a92031babc2",
+            "xvsex.09": "056eabacef209790aea4ded192813930dbf22fdcb41a24d33405628eed6482e4",
+            "xvsex.13m": "0bcd62f76e057ee0b57bc8144ff633ed6eeb1260f323ef4578ddc1163324bfab",
+            "xvsex.15m": "c4fec62dbd7e094d4d5cfa30dff1c90bb3a80c1a5d682f7e395d2babff14990e",
+            "xvsex.17m": "10c40da531d87d3354eecaa92e7f80f07c5928b88ccb77aeab6bd1747a7ee68b",
+            "xvsex.19m": "6d76c0d61cd54c45e3831cdf460a35aa420489f6a544df405ce2e082eda127f9",
+            "xvsexj.03m": "3446473652adb768dccef96261ff6f88803a518a4d6fadd1915146b13d16109c",
+            "xvsexj.04m": "9b3c81434512edcffadacf882c1a7904b485a0d09775daa6cf96dfd8aa2e20c2",
+            "xvsexj.05a": "e5c01a33dfd256b833371388aec0e407c24ca4bc9e37156b540d8579ba2280f0",
+            "xvsexj.07": "993a30124099f0af2d37083be22728bc9e9224d10c4dd206e67d03235ce047df"
+          }
+        }
+      },
+      "platform": "hbmame",
+      "profile": "default",
+      "region": "jp",
+      "variant": "japan"
+    },
+    "japan-mame": {
+      "destination_requirements": "Use emulator definitions matching this release.",
+      "inputs": [
+        "source-12d0bb076ec24b3e7bbb",
+        "source-2374df97b2478f057a80",
+        "source-3b078489ef4127f5cf88",
+        "source-3ff3f97d715dc9b8bd1a",
+        "source-465c0d0ed84f61a74349",
+        "source-524a25bcd153be24594d",
+        "source-58691feda6dd2febe119",
+        "source-5e17da68c62a237092e0",
+        "source-5fc6dab88b19f840f76a",
+        "source-5ff49f2906f49a7d5e01",
+        "source-6304e5e28142309b3243",
+        "source-66f70aa2cdf3e0913888",
+        "source-674785dda041aed43aaa",
+        "source-8158cabdf8c3045f08ad",
+        "source-ab3afb5cf3066996224e",
+        "source-ae27bf05aebe89480e11",
+        "source-b5fe7499152ab1211fea",
+        "source-b77bf8254043f8fbfd2a",
+        "source-cb4d2704962214beac21",
+        "source-edb1de2288098df42f6d",
+        "source-f78262b13acc0194f293"
+      ],
+      "native_variant": "japan",
+      "outputs": {
+        "roms/qsound.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+          }
+        },
+        "roms/xmvsfj.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+            "xmvsfj.key": "3b078489ef4127f5cf881ec5057cd0b3b8e97074d0249446ab9ab4ec3bb1dd4b",
+            "xvs.01": "ccc750dc1a7c956253fe4a1f0cb1e60142f0d0e470ea766866cf2a92031babc2",
+            "xvs.02": "465c0d0ed84f61a74349bd9d4b5c0d2ec0b424a24703459d86a4a2e557bfc892",
+            "xvs.05a": "e5c01a33dfd256b833371388aec0e407c24ca4bc9e37156b540d8579ba2280f0",
+            "xvs.06a": "66f70aa2cdf3e091388876b5633e069111cf7ee51fec1b01d5fc30342e9d718e",
+            "xvs.07": "993a30124099f0af2d37083be22728bc9e9224d10c4dd206e67d03235ce047df",
+            "xvs.08": "2374df97b2478f057a8049c6bb5f8453dbfe284471dee58015db1b9fd9bc2223",
+            "xvs.09": "056eabacef209790aea4ded192813930dbf22fdcb41a24d33405628eed6482e4",
+            "xvs.11m": "b77bf8254043f8fbfd2aa1c3321056a0cdf2413c87e4a6c15f38a8dfc32e576f",
+            "xvs.12m": "8158cabdf8c3045f08adfdbd35cbd9138bf91adb63455d5160a0c8897d6e7b17",
+            "xvs.13m": "0bcd62f76e057ee0b57bc8144ff633ed6eeb1260f323ef4578ddc1163324bfab",
+            "xvs.14m": "f78262b13acc0194f293e8e0fa7c32e4055f54c4cbbe1f01fcc7cf6ceb505330",
+            "xvs.15m": "c4fec62dbd7e094d4d5cfa30dff1c90bb3a80c1a5d682f7e395d2babff14990e",
+            "xvs.16m": "b5fe7499152ab1211fea2606a3ea746ff27b3f118efa34ca9223d6c68d563faf",
+            "xvs.17m": "10c40da531d87d3354eecaa92e7f80f07c5928b88ccb77aeab6bd1747a7ee68b",
+            "xvs.18m": "ab3afb5cf3066996224e34ce429281e5f9fa0fb59f913b576c05ed0829cf7dff",
+            "xvs.19m": "6d76c0d61cd54c45e3831cdf460a35aa420489f6a544df405ce2e082eda127f9",
+            "xvs.20m": "6304e5e28142309b3243ff194c601bdc2ad485f1d0beb311f288b45358fad3e8",
+            "xvsj.03m": "3446473652adb768dccef96261ff6f88803a518a4d6fadd1915146b13d16109c",
+            "xvsj.04m": "9b3c81434512edcffadacf882c1a7904b485a0d09775daa6cf96dfd8aa2e20c2"
+          }
+        }
+      },
+      "platform": "mame",
+      "profile": "xmvsf-ex-japan",
+      "region": "jp",
+      "variant": "japan"
+    },
+    "japan-mister": {
+      "destination_requirements": "Use the MiSTer core named by the included MRA.",
+      "inputs": [
+        "source-12d0bb076ec24b3e7bbb",
+        "source-2374df97b2478f057a80",
+        "source-3b078489ef4127f5cf88",
+        "source-3ff3f97d715dc9b8bd1a",
+        "source-465c0d0ed84f61a74349",
+        "source-524a25bcd153be24594d",
+        "source-58691feda6dd2febe119",
+        "source-5e17da68c62a237092e0",
+        "source-5fc6dab88b19f840f76a",
+        "source-5ff49f2906f49a7d5e01",
+        "source-6304e5e28142309b3243",
+        "source-66f70aa2cdf3e0913888",
+        "source-674785dda041aed43aaa",
+        "source-8158cabdf8c3045f08ad",
+        "source-ab3afb5cf3066996224e",
+        "source-ae27bf05aebe89480e11",
+        "source-b5fe7499152ab1211fea",
+        "source-b77bf8254043f8fbfd2a",
+        "source-cb4d2704962214beac21",
+        "source-edb1de2288098df42f6d",
+        "source-f78262b13acc0194f293"
+      ],
+      "native_variant": "japan",
+      "outputs": {
+        "_Arcade/_Arcade Patches/_Enhanced Versions/X-Men Vs. Street Fighter EX (Japan).mra": {
+          "sha256": "de118529423b32d6bb76cf215d1d06bf1c3389c892a04014f5261b7a4e5bbaa0"
+        },
+        "games/mame/xmvsfj.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+            "xmvsfj.key": "3b078489ef4127f5cf881ec5057cd0b3b8e97074d0249446ab9ab4ec3bb1dd4b",
+            "xvs.01": "edb1de2288098df42f6dece878c16abeb2504ba54984fdb42e608227ce81bb23",
+            "xvs.02": "465c0d0ed84f61a74349bd9d4b5c0d2ec0b424a24703459d86a4a2e557bfc892",
+            "xvs.05a": "58691feda6dd2febe119c3cc14e4611e272920b1c8762e5ef9f7cc18a39f5a89",
+            "xvs.06a": "66f70aa2cdf3e091388876b5633e069111cf7ee51fec1b01d5fc30342e9d718e",
+            "xvs.07": "5ff49f2906f49a7d5e01066e20e5d2d87f1dac5d23a3827891c21a42842163af",
+            "xvs.08": "2374df97b2478f057a8049c6bb5f8453dbfe284471dee58015db1b9fd9bc2223",
+            "xvs.09": "12d0bb076ec24b3e7bbbfcf5ef5be2080abb46147ddce7bf11d6a049c8bf14a9",
+            "xvs.11m": "b77bf8254043f8fbfd2aa1c3321056a0cdf2413c87e4a6c15f38a8dfc32e576f",
+            "xvs.12m": "8158cabdf8c3045f08adfdbd35cbd9138bf91adb63455d5160a0c8897d6e7b17",
+            "xvs.13m": "5fc6dab88b19f840f76a7cfc03dbf2a176a6a3b6038116b9926ed7360ece7440",
+            "xvs.14m": "f78262b13acc0194f293e8e0fa7c32e4055f54c4cbbe1f01fcc7cf6ceb505330",
+            "xvs.15m": "3ff3f97d715dc9b8bd1a4e37b1a81b80dcf935e46d88a35736661197c666ebfa",
+            "xvs.16m": "b5fe7499152ab1211fea2606a3ea746ff27b3f118efa34ca9223d6c68d563faf",
+            "xvs.17m": "ae27bf05aebe89480e11186e7aa3505601e0e4510ac9060a1d0825aaf5678009",
+            "xvs.18m": "ab3afb5cf3066996224e34ce429281e5f9fa0fb59f913b576c05ed0829cf7dff",
+            "xvs.19m": "5e17da68c62a237092e0450a6cef991d2c8f41438f35cfcb6c5f9aa9b4fbc16a",
+            "xvs.20m": "6304e5e28142309b3243ff194c601bdc2ad485f1d0beb311f288b45358fad3e8",
+            "xvsj.03m": "cb4d2704962214beac21c4708be7a1949a5661ae3823330935ecb29abae9c354",
+            "xvsj.04m": "674785dda041aed43aaa76fdc3aec3912ff511a5f6a0ca2c415c97f5c15496c6"
+          }
+        }
+      },
+      "platform": "mister",
+      "profile": "default",
+      "region": "jp",
+      "variant": "japan"
+    },
+    "usa-fbneo": {
+      "destination_requirements": "Use emulator definitions matching this release.",
+      "inputs": [
+        "source-12d0bb076ec24b3e7bbb",
+        "source-2374df97b2478f057a80",
+        "source-3b078489ef4127f5cf88",
+        "source-3ff3f97d715dc9b8bd1a",
+        "source-465c0d0ed84f61a74349",
+        "source-58691feda6dd2febe119",
+        "source-5e17da68c62a237092e0",
+        "source-5fc6dab88b19f840f76a",
+        "source-5ff49f2906f49a7d5e01",
+        "source-6304e5e28142309b3243",
+        "source-66f70aa2cdf3e0913888",
+        "source-674785dda041aed43aaa",
+        "source-8158cabdf8c3045f08ad",
+        "source-ab3afb5cf3066996224e",
+        "source-ae27bf05aebe89480e11",
+        "source-b5fe7499152ab1211fea",
+        "source-b77bf8254043f8fbfd2a",
+        "source-cb4d2704962214beac21",
+        "source-edb1de2288098df42f6d",
+        "source-f78262b13acc0194f293"
+      ],
+      "native_variant": "usa",
+      "outputs": {
+        "roms/xmvsfex.zip": {
+          "members": {
+            "xmvsfj.key": "3b078489ef4127f5cf881ec5057cd0b3b8e97074d0249446ab9ab4ec3bb1dd4b",
+            "xvs.02": "465c0d0ed84f61a74349bd9d4b5c0d2ec0b424a24703459d86a4a2e557bfc892",
+            "xvs.08": "2374df97b2478f057a8049c6bb5f8453dbfe284471dee58015db1b9fd9bc2223",
+            "xvs.11m": "b77bf8254043f8fbfd2aa1c3321056a0cdf2413c87e4a6c15f38a8dfc32e576f",
+            "xvs.12m": "8158cabdf8c3045f08adfdbd35cbd9138bf91adb63455d5160a0c8897d6e7b17",
+            "xvs.14m": "f78262b13acc0194f293e8e0fa7c32e4055f54c4cbbe1f01fcc7cf6ceb505330",
+            "xvs.16m": "b5fe7499152ab1211fea2606a3ea746ff27b3f118efa34ca9223d6c68d563faf",
+            "xvs.18m": "ab3afb5cf3066996224e34ce429281e5f9fa0fb59f913b576c05ed0829cf7dff",
+            "xvs.20m": "6304e5e28142309b3243ff194c601bdc2ad485f1d0beb311f288b45358fad3e8",
+            "xvsex.01": "ccc750dc1a7c956253fe4a1f0cb1e60142f0d0e470ea766866cf2a92031babc2",
+            "xvsex.03m": "2142dbcb41d1ee1f2f901811c22c736fde1b959c7ff3996029e081c4edb79886",
+            "xvsex.04m": "453e86ee625d2a3a4b7d1206edc48b6ffcb25e883adb1a27256f287491fee40d",
+            "xvsex.05a": "dd965cd6fec8999041c88707eafaa3a3d6b87a81945b82985fb44c478bf53ff7",
+            "xvsex.06a": "3901414efd6706325a7819663a8bab36b3d1f452d32e7406e031614226faa8cc",
+            "xvsex.07": "02187bbfc709313e3607182174b78095114263fb43e39e774cc0e2e66bc0dba4",
+            "xvsex.09": "056eabacef209790aea4ded192813930dbf22fdcb41a24d33405628eed6482e4",
+            "xvsex.13m": "0bcd62f76e057ee0b57bc8144ff633ed6eeb1260f323ef4578ddc1163324bfab",
+            "xvsex.15m": "c4fec62dbd7e094d4d5cfa30dff1c90bb3a80c1a5d682f7e395d2babff14990e",
+            "xvsex.17m": "10c40da531d87d3354eecaa92e7f80f07c5928b88ccb77aeab6bd1747a7ee68b",
+            "xvsex.19m": "6d76c0d61cd54c45e3831cdf460a35aa420489f6a544df405ce2e082eda127f9"
+          }
+        }
+      },
+      "platform": "fbneo",
+      "profile": "default",
+      "region": "us",
+      "variant": "usa"
+    },
+    "usa-hbmame": {
+      "destination_requirements": "Use emulator definitions matching this release.",
+      "inputs": [
+        "source-12d0bb076ec24b3e7bbb",
+        "source-2374df97b2478f057a80",
+        "source-3b078489ef4127f5cf88",
+        "source-3ff3f97d715dc9b8bd1a",
+        "source-465c0d0ed84f61a74349",
+        "source-524a25bcd153be24594d",
+        "source-58691feda6dd2febe119",
+        "source-5e17da68c62a237092e0",
+        "source-5fc6dab88b19f840f76a",
+        "source-5ff49f2906f49a7d5e01",
+        "source-6304e5e28142309b3243",
+        "source-66f70aa2cdf3e0913888",
+        "source-674785dda041aed43aaa",
+        "source-8158cabdf8c3045f08ad",
+        "source-ab3afb5cf3066996224e",
+        "source-ae27bf05aebe89480e11",
+        "source-b5fe7499152ab1211fea",
+        "source-b77bf8254043f8fbfd2a",
+        "source-cb4d2704962214beac21",
+        "source-edb1de2288098df42f6d",
+        "source-f78262b13acc0194f293"
+      ],
+      "native_variant": "usa",
+      "outputs": {
+        "roms/qsound.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+          }
+        },
+        "roms/xmvsfex.zip": {
+          "members": {
+            "xmvsfj.key": "3b078489ef4127f5cf881ec5057cd0b3b8e97074d0249446ab9ab4ec3bb1dd4b",
+            "xvs.02": "465c0d0ed84f61a74349bd9d4b5c0d2ec0b424a24703459d86a4a2e557bfc892",
+            "xvs.08": "2374df97b2478f057a8049c6bb5f8453dbfe284471dee58015db1b9fd9bc2223",
+            "xvs.11m": "b77bf8254043f8fbfd2aa1c3321056a0cdf2413c87e4a6c15f38a8dfc32e576f",
+            "xvs.12m": "8158cabdf8c3045f08adfdbd35cbd9138bf91adb63455d5160a0c8897d6e7b17",
+            "xvs.14m": "f78262b13acc0194f293e8e0fa7c32e4055f54c4cbbe1f01fcc7cf6ceb505330",
+            "xvs.16m": "b5fe7499152ab1211fea2606a3ea746ff27b3f118efa34ca9223d6c68d563faf",
+            "xvs.18m": "ab3afb5cf3066996224e34ce429281e5f9fa0fb59f913b576c05ed0829cf7dff",
+            "xvs.20m": "6304e5e28142309b3243ff194c601bdc2ad485f1d0beb311f288b45358fad3e8",
+            "xvsex.01": "ccc750dc1a7c956253fe4a1f0cb1e60142f0d0e470ea766866cf2a92031babc2",
+            "xvsex.03m": "2142dbcb41d1ee1f2f901811c22c736fde1b959c7ff3996029e081c4edb79886",
+            "xvsex.04m": "453e86ee625d2a3a4b7d1206edc48b6ffcb25e883adb1a27256f287491fee40d",
+            "xvsex.05a": "dd965cd6fec8999041c88707eafaa3a3d6b87a81945b82985fb44c478bf53ff7",
+            "xvsex.06a": "3901414efd6706325a7819663a8bab36b3d1f452d32e7406e031614226faa8cc",
+            "xvsex.07": "02187bbfc709313e3607182174b78095114263fb43e39e774cc0e2e66bc0dba4",
+            "xvsex.09": "056eabacef209790aea4ded192813930dbf22fdcb41a24d33405628eed6482e4",
+            "xvsex.13m": "0bcd62f76e057ee0b57bc8144ff633ed6eeb1260f323ef4578ddc1163324bfab",
+            "xvsex.15m": "c4fec62dbd7e094d4d5cfa30dff1c90bb3a80c1a5d682f7e395d2babff14990e",
+            "xvsex.17m": "10c40da531d87d3354eecaa92e7f80f07c5928b88ccb77aeab6bd1747a7ee68b",
+            "xvsex.19m": "6d76c0d61cd54c45e3831cdf460a35aa420489f6a544df405ce2e082eda127f9"
+          }
+        }
+      },
+      "platform": "hbmame",
+      "profile": "default",
+      "region": "us",
+      "variant": "usa"
+    },
+    "usa-mame": {
+      "destination_requirements": "Use emulator definitions matching this release.",
+      "inputs": [
+        "source-12d0bb076ec24b3e7bbb",
+        "source-2374df97b2478f057a80",
+        "source-3b078489ef4127f5cf88",
+        "source-3ff3f97d715dc9b8bd1a",
+        "source-465c0d0ed84f61a74349",
+        "source-524a25bcd153be24594d",
+        "source-58691feda6dd2febe119",
+        "source-5e17da68c62a237092e0",
+        "source-5fc6dab88b19f840f76a",
+        "source-5ff49f2906f49a7d5e01",
+        "source-6304e5e28142309b3243",
+        "source-66f70aa2cdf3e0913888",
+        "source-674785dda041aed43aaa",
+        "source-8158cabdf8c3045f08ad",
+        "source-ab3afb5cf3066996224e",
+        "source-ae27bf05aebe89480e11",
+        "source-b5fe7499152ab1211fea",
+        "source-b77bf8254043f8fbfd2a",
+        "source-cb4d2704962214beac21",
+        "source-edb1de2288098df42f6d",
+        "source-f78262b13acc0194f293"
+      ],
+      "native_variant": "usa",
+      "outputs": {
+        "roms/qsound.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+          }
+        },
+        "roms/xmvsfj.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+            "xmvsfj.key": "3b078489ef4127f5cf881ec5057cd0b3b8e97074d0249446ab9ab4ec3bb1dd4b",
+            "xvs.01": "ccc750dc1a7c956253fe4a1f0cb1e60142f0d0e470ea766866cf2a92031babc2",
+            "xvs.02": "465c0d0ed84f61a74349bd9d4b5c0d2ec0b424a24703459d86a4a2e557bfc892",
+            "xvs.05a": "dd965cd6fec8999041c88707eafaa3a3d6b87a81945b82985fb44c478bf53ff7",
+            "xvs.06a": "3901414efd6706325a7819663a8bab36b3d1f452d32e7406e031614226faa8cc",
+            "xvs.07": "02187bbfc709313e3607182174b78095114263fb43e39e774cc0e2e66bc0dba4",
+            "xvs.08": "2374df97b2478f057a8049c6bb5f8453dbfe284471dee58015db1b9fd9bc2223",
+            "xvs.09": "056eabacef209790aea4ded192813930dbf22fdcb41a24d33405628eed6482e4",
+            "xvs.11m": "b77bf8254043f8fbfd2aa1c3321056a0cdf2413c87e4a6c15f38a8dfc32e576f",
+            "xvs.12m": "8158cabdf8c3045f08adfdbd35cbd9138bf91adb63455d5160a0c8897d6e7b17",
+            "xvs.13m": "0bcd62f76e057ee0b57bc8144ff633ed6eeb1260f323ef4578ddc1163324bfab",
+            "xvs.14m": "f78262b13acc0194f293e8e0fa7c32e4055f54c4cbbe1f01fcc7cf6ceb505330",
+            "xvs.15m": "c4fec62dbd7e094d4d5cfa30dff1c90bb3a80c1a5d682f7e395d2babff14990e",
+            "xvs.16m": "b5fe7499152ab1211fea2606a3ea746ff27b3f118efa34ca9223d6c68d563faf",
+            "xvs.17m": "10c40da531d87d3354eecaa92e7f80f07c5928b88ccb77aeab6bd1747a7ee68b",
+            "xvs.18m": "ab3afb5cf3066996224e34ce429281e5f9fa0fb59f913b576c05ed0829cf7dff",
+            "xvs.19m": "6d76c0d61cd54c45e3831cdf460a35aa420489f6a544df405ce2e082eda127f9",
+            "xvs.20m": "6304e5e28142309b3243ff194c601bdc2ad485f1d0beb311f288b45358fad3e8",
+            "xvsj.03m": "2142dbcb41d1ee1f2f901811c22c736fde1b959c7ff3996029e081c4edb79886",
+            "xvsj.04m": "453e86ee625d2a3a4b7d1206edc48b6ffcb25e883adb1a27256f287491fee40d"
+          }
+        }
+      },
+      "platform": "mame",
+      "profile": "xmvsf-ex-usa",
+      "region": "us",
+      "variant": "usa"
+    },
+    "usa-mister": {
+      "destination_requirements": "Use the MiSTer core named by the included MRA.",
+      "inputs": [
+        "source-12d0bb076ec24b3e7bbb",
+        "source-2374df97b2478f057a80",
+        "source-3b078489ef4127f5cf88",
+        "source-3ff3f97d715dc9b8bd1a",
+        "source-465c0d0ed84f61a74349",
+        "source-524a25bcd153be24594d",
+        "source-58691feda6dd2febe119",
+        "source-5e17da68c62a237092e0",
+        "source-5fc6dab88b19f840f76a",
+        "source-5ff49f2906f49a7d5e01",
+        "source-6304e5e28142309b3243",
+        "source-66f70aa2cdf3e0913888",
+        "source-674785dda041aed43aaa",
+        "source-8158cabdf8c3045f08ad",
+        "source-ab3afb5cf3066996224e",
+        "source-ae27bf05aebe89480e11",
+        "source-b5fe7499152ab1211fea",
+        "source-b77bf8254043f8fbfd2a",
+        "source-cb4d2704962214beac21",
+        "source-edb1de2288098df42f6d",
+        "source-f78262b13acc0194f293"
+      ],
+      "native_variant": "usa",
+      "outputs": {
+        "_Arcade/_Arcade Patches/_Enhanced Versions/X-Men Vs. Street Fighter EX (USA).mra": {
+          "sha256": "f91006f19356cf1718dbf7879d8d97a421bb4f580a7033541315e70c9a0619d3"
+        },
+        "games/mame/xmvsfj.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+            "xmvsfj.key": "3b078489ef4127f5cf881ec5057cd0b3b8e97074d0249446ab9ab4ec3bb1dd4b",
+            "xvs.01": "edb1de2288098df42f6dece878c16abeb2504ba54984fdb42e608227ce81bb23",
+            "xvs.02": "465c0d0ed84f61a74349bd9d4b5c0d2ec0b424a24703459d86a4a2e557bfc892",
+            "xvs.05a": "58691feda6dd2febe119c3cc14e4611e272920b1c8762e5ef9f7cc18a39f5a89",
+            "xvs.06a": "66f70aa2cdf3e091388876b5633e069111cf7ee51fec1b01d5fc30342e9d718e",
+            "xvs.07": "5ff49f2906f49a7d5e01066e20e5d2d87f1dac5d23a3827891c21a42842163af",
+            "xvs.08": "2374df97b2478f057a8049c6bb5f8453dbfe284471dee58015db1b9fd9bc2223",
+            "xvs.09": "12d0bb076ec24b3e7bbbfcf5ef5be2080abb46147ddce7bf11d6a049c8bf14a9",
+            "xvs.11m": "b77bf8254043f8fbfd2aa1c3321056a0cdf2413c87e4a6c15f38a8dfc32e576f",
+            "xvs.12m": "8158cabdf8c3045f08adfdbd35cbd9138bf91adb63455d5160a0c8897d6e7b17",
+            "xvs.13m": "5fc6dab88b19f840f76a7cfc03dbf2a176a6a3b6038116b9926ed7360ece7440",
+            "xvs.14m": "f78262b13acc0194f293e8e0fa7c32e4055f54c4cbbe1f01fcc7cf6ceb505330",
+            "xvs.15m": "3ff3f97d715dc9b8bd1a4e37b1a81b80dcf935e46d88a35736661197c666ebfa",
+            "xvs.16m": "b5fe7499152ab1211fea2606a3ea746ff27b3f118efa34ca9223d6c68d563faf",
+            "xvs.17m": "ae27bf05aebe89480e11186e7aa3505601e0e4510ac9060a1d0825aaf5678009",
+            "xvs.18m": "ab3afb5cf3066996224e34ce429281e5f9fa0fb59f913b576c05ed0829cf7dff",
+            "xvs.19m": "5e17da68c62a237092e0450a6cef991d2c8f41438f35cfcb6c5f9aa9b4fbc16a",
+            "xvs.20m": "6304e5e28142309b3243ff194c601bdc2ad485f1d0beb311f288b45358fad3e8",
+            "xvsj.03m": "cb4d2704962214beac21c4708be7a1949a5661ae3823330935ecb29abae9c354",
+            "xvsj.04m": "674785dda041aed43aaa76fdc3aec3912ff511a5f6a0ca2c415c97f5c15496c6"
+          }
+        }
+      },
+      "platform": "mister",
+      "profile": "default",
+      "region": "us",
+      "variant": "usa"
+    }
+  }
+}

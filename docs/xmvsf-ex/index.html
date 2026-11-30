@@ -49,8 +49,8 @@
 <a class="back" href="../">&larr; All patches</a>
 <h1>X-Men vs. Street Fighter EX</h1>
 <p class="subtitle">Enhanced version</p>
-<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc1</span><span class="badge plain">Capcom CPS-2</span></div>
-<dl class="meta"><dt>Game</dt><dd>X-Men vs. Street Fighter (Japan 970113)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>MAME set</dt><dd>xmvsfj</dd><dt>Version</dt><dd>rc1</dd><dt>Updated</dt><dd>2026-11-18</dd></dl>
+<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc2</span><span class="badge plain">Capcom CPS-2</span></div>
+<dl class="meta"><dt>Game</dt><dd>X-Men vs. Street Fighter (Japan 970113)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>MAME set</dt><dd>xmvsfj</dd><dt>Version</dt><dd>rc2</dd><dt>Updated</dt><dd>2026-11-29</dd></dl>
 <h2>Screenshots</h2>
 <figure class="shot single"><img src="../img/xmvsf-ex/00_single.png?v=8b6f70f376" alt="The new title menu: Arcade, Versus, Training and Options."><figcaption>The new title menu: Arcade, Versus, Training and Options.</figcaption></figure>
 <figure class="shot single"><img src="../img/xmvsf-ex/01_single.png?v=b52432a8ed" alt="Two players choosing their teams in Versus."><figcaption>Two players choosing their teams in Versus.</figcaption></figure>
@@ -79,15 +79,15 @@
 
 <div class="download">
   <div class="kind">Patch kit for MAME, HBMAME, FBNeo, MiSTer and original hardware, all 2 builds</div>
-  <div class="file"><a href="../downloads/xmvsf-ex-rc1-ips.zip?v=7532ea0807">xmvsf-ex-rc1-ips.zip</a>
-  (649 KB)</div>
-  <div class="hash">SHA-256: 7532ea0807dbe6d06f78c9b6508bcb2e2a40143bc42488eca97891a9d6a8cee2</div>
+  <div class="file"><a href="../downloads/xmvsf-ex-rc2-ips.zip?v=9e9be6d110">xmvsf-ex-rc2-ips.zip</a>
+  (651 KB)</div>
+  <div class="hash">SHA-256: 9e9be6d1103db982f8d975b970c5a22760bf2954ccfc9c9a93b59c059f08f0d4</div>
 </div>
 <div class="download">
   <div class="kind">MiSTer MRAs only, all 2 builds</div>
-  <div class="file"><a href="../downloads/xmvsf-ex-rc1-mra.zip?v=97cb4310fc">xmvsf-ex-rc1-mra.zip</a>
+  <div class="file"><a href="../downloads/xmvsf-ex-rc2-mra.zip?v=f1d2d45d09">xmvsf-ex-rc2-mra.zip</a>
   (279 KB)</div>
-  <div class="hash">SHA-256: 97cb4310fcb041d350c72e6c6897fa88837369f896bc3917542c3ac75176df35</div>
+  <div class="hash">SHA-256: f1d2d45d092700a6c1fc70ebf180feedccf2a38e5941ad47552e26530441edba</div>
 </div>
 <p>You need your own dump of <strong>X-Men vs. Street Fighter (Japan 970113)</strong> as the MAME
 set <code>xmvsfj.zip</code>. Every build is made from that one set.
@@ -106,7 +106,7 @@ The kit remembers your choices and prepares required helpers and Python packages
 privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
 for the files to copy. Run the same command again to update.</p>
 <p>For MiSTer only, the separate MRA download can be used with your stock ROMs. The guided kit builds complete platform folders.</p><details><summary>Advanced command-line reference</summary><h2>How to apply</h2>
-<pre><code>unzip xmvsf-ex-rc1-ips.zip -d xmvsfj-patch
+<pre><code>unzip xmvsf-ex-rc2-ips.zip -d xmvsfj-patch
 cd xmvsfj-patch
 python3 apply.py /path/to/xmvsfj.zip --out-dir out</code></pre>
 <p>The script checks every file against the checksums below, applies the patches,
@@ -147,16 +147,16 @@ The MiSTer-only download holds the same MRAs, ready to copy.</p>
 <tr><th>File</th><th>Size</th><th>Original CRC32</th><th>Patched CRC32</th></tr>
 <tr><td class="mono">xvs.01</td><td>128 KB</td><td class="mono">3999e93a</td><td class="mono">b28fa987</td></tr>
 <tr><td class="mono">xvs.09</td><td>512 KB</td><td class="mono">9641f36b</td><td class="mono">0940b4c6</td></tr>
-<tr><td class="mono">xvs.13m</td><td>4.0 MB</td><td class="mono">f6684efd</td><td class="mono">cf87c0be</td></tr>
-<tr><td class="mono">xvs.15m</td><td>4.0 MB</td><td class="mono">29109221</td><td class="mono">3a12cda0</td></tr>
-<tr><td class="mono">xvs.17m</td><td>4.0 MB</td><td class="mono">92db3474</td><td class="mono">763cc53a</td></tr>
-<tr><td class="mono">xvs.19m</td><td>4.0 MB</td><td class="mono">3733473c</td><td class="mono">e3c599b0</td></tr>
+<tr><td class="mono">xvs.13m</td><td>4.0 MB</td><td class="mono">f6684efd</td><td class="mono">a8922752</td></tr>
+<tr><td class="mono">xvs.15m</td><td>4.0 MB</td><td class="mono">29109221</td><td class="mono">0e40675f</td></tr>
+<tr><td class="mono">xvs.17m</td><td>4.0 MB</td><td class="mono">92db3474</td><td class="mono">2a0cc9a6</td></tr>
+<tr><td class="mono">xvs.19m</td><td>4.0 MB</td><td class="mono">3733473c</td><td class="mono">ff411a49</td></tr>
 </table>
 <p><code>xvs.05a</code> (512 KB, original CRC32 <code>7db6025d</code>) differs per build:</p>
 <table>
 <tr><th>Build</th><th>Patched CRC32</th></tr>
-<tr><td>USA</td><td class="mono">1f529c46</td></tr>
-<tr><td>Japan</td><td class="mono">b955087d</td></tr>
+<tr><td>USA</td><td class="mono">867efedb</td></tr>
+<tr><td>Japan</td><td class="mono">35cb32c8</td></tr>
 </table>
 <p><code>xvs.06a</code> (512 KB, original CRC32 <code>e8e2c75c</code>) differs per build:</p>
 <table>
@@ -167,23 +167,32 @@ The MiSTer-only download holds the same MRAs, ready to copy.</p>
 <p><code>xvs.07</code> (512 KB, original CRC32 <code>08f0abed</code>) differs per build:</p>
 <table>
 <tr><th>Build</th><th>Patched CRC32</th></tr>
-<tr><td>USA</td><td class="mono">3c5a5031</td></tr>
-<tr><td>Japan</td><td class="mono">ea60b417</td></tr>
+<tr><td>USA</td><td class="mono">0eb9cc31</td></tr>
+<tr><td>Japan</td><td class="mono">bb141130</td></tr>
 </table>
 <p><code>xvsj.03m</code> (512 KB, original CRC32 <code>e2944372</code>) differs per build:</p>
 <table>
 <tr><th>Build</th><th>Patched CRC32</th></tr>
-<tr><td>USA</td><td class="mono">1c84f758</td></tr>
-<tr><td>Japan</td><td class="mono">2e1de732</td></tr>
+<tr><td>USA</td><td class="mono">0faabeb1</td></tr>
+<tr><td>Japan</td><td class="mono">2509afed</td></tr>
 </table>
 <p><code>xvsj.04m</code> (512 KB, original CRC32 <code>c20b8524</code>) differs per build:</p>
 <table>
 <tr><th>Build</th><th>Patched CRC32</th></tr>
-<tr><td>USA</td><td class="mono">29ba42f3</td></tr>
-<tr><td>Japan</td><td class="mono">1841d050</td></tr>
+<tr><td>USA</td><td class="mono">f5852a96</td></tr>
+<tr><td>Japan</td><td class="mono">afd08700</td></tr>
 </table></details>
 
 <h2 id="history">Release history</h2>
+<h3>rc2 (2026-11-29)</h3><ul>
+<li>In Training, a fighter knocked down with life left now falls and gets up normally. Before, some hits left them frozen until hit again.</li>
+<li>MODE SELECT and GAME SPEED show their original colors again.</li>
+<li>Apocalypse&#x27;s select space is now on the left and Akuma&#x27;s on the right, each on his own series&#x27; side.</li>
+<li>The EX logo appears on the title after you insert coins, and the PRESS START and credit text stay in front of it.</li>
+<li>Rogue&#x27;s and Wolverine&#x27;s Heavy Kick colors now match their portraits.</li>
+<li>The RANDOM stage preview in Versus and Training changes much faster.</li>
+<li>Light Kick on the Console title returns to the demo, and the GAME MODE service setting shows its saved and changed colors like the other settings.</li>
+</ul>
 <h3>rc1 (2026-11-18)</h3><ul>
 <li>Adds fully playable Apocalypse with a solo Arcade route and ending, plus visible Akuma and Apocalypse select spaces.</li>
 <li>Adds Console Arcade, Versus, Training and Options, with an updated stage select.</li>

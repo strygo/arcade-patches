@@ -36,9 +36,9 @@
       "url": "https://arcadepatches.com/downloads/archive/2e3e7a5cbc222c42cee40681d5c568b76e1b54f0e4c60cf7c75da4a8c1ebbbc7/msh-english-restoration-rc1-kit.zip"
     },
     "msh-ex-kit": {
-      "sha256": "75cbe1101d3f4b2d506d42897aced9970272cc462125b996c3af43f7e75901b1",
-      "size": 861101,
-      "url": "https://arcadepatches.com/downloads/archive/75cbe1101d3f4b2d506d42897aced9970272cc462125b996c3af43f7e75901b1/msh-ex-rc1-kit.zip"
+      "sha256": "71c237ab3ffadc084bba7f8f0b6464536bca7090613e4236f1e23ca2683ca561",
+      "size": 985679,
+      "url": "https://arcadepatches.com/downloads/archive/71c237ab3ffadc084bba7f8f0b6464536bca7090613e4236f1e23ca2683ca561/msh-ex-rc2-kit.zip"
     },
     "mshvsf-ex-kit": {
       "sha256": "cb145f1ced3ba4542a1a543e751ad98a2f4237d917ad94f477ba519ca0edce54",
@@ -265,9 +265,9 @@
       "url": "https://arcadepatches.com/catalog/v1/artifacts/fd83c01228a688733f1ded5201c678f0c53ecc1006ffbc404db9f7a899ac6249-numpy-2.2.6-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
     },
     "xmvsf-ex-kit": {
-      "sha256": "7532ea0807dbe6d06f78c9b6508bcb2e2a40143bc42488eca97891a9d6a8cee2",
-      "size": 664735,
-      "url": "https://arcadepatches.com/downloads/archive/7532ea0807dbe6d06f78c9b6508bcb2e2a40143bc42488eca97891a9d6a8cee2/xmvsf-ex-rc1-ips.zip"
+      "sha256": "9e9be6d1103db982f8d975b970c5a22760bf2954ccfc9c9a93b59c059f08f0d4",
+      "size": 666196,
+      "url": "https://arcadepatches.com/downloads/archive/9e9be6d1103db982f8d975b970c5a22760bf2954ccfc9c9a93b59c059f08f0d4/xmvsf-ex-rc2-ips.zip"
     },
     "xmvsf-restoration-kit": {
       "sha256": "110f342cc4a2e6f33fd9ef696a8aea4a7bcf6ed12325d36d61728e817f42e678",
@@ -275,7 +275,7 @@
       "url": "https://arcadepatches.com/downloads/archive/110f342cc4a2e6f33fd9ef696a8aea4a7bcf6ed12325d36d61728e817f42e678/xmvsf-restoration-rc1-ips.zip"
     }
   },
-  "generation": 229,
+  "generation": 231,
   "launcher": {
     "url": "https://arcadepatches.com/arcadepatches/",
     "version": "0.1.9"
@@ -311,7 +311,7 @@
       "title": "Marvel Super Heroes"
     },
     "msh-ex": {
-      "current": "msh-ex-rc1-r3",
+      "current": "msh-ex-rc2-r1",
       "title": "Marvel Super Heroes EX"
     },
     "mshvsf-ex": {
@@ -411,7 +411,7 @@
       "title": "Vampire Savior 2"
     },
     "xmvsf-ex": {
-      "current": "xmvsf-ex-rc1-r1",
+      "current": "xmvsf-ex-rc2-r1",
       "title": "X-Men vs. Street Fighter EX \u00b7 Enhanced version"
     },
     "xmvsf-restoration": {
@@ -497,16 +497,16 @@
       "kit": "msh-english-restoration-kit",
       "kit_revision": 2
     },
-    "msh-ex-rc1-r3": {
+    "msh-ex-rc2-r1": {
       "definition": {
         "kind": "native-kit-v1",
-        "sha256": "de3ddd092d4495376d67e0977eb7f6f47c29617eeeb9e9d91486980926d57841",
+        "sha256": "ccd1ac49a78d9b4148c29973b1c4ec38717090ecbcb7020f5af6d3c7df918890",
         "size": 52281,
-        "url": "https://arcadepatches.com/catalog/v1/definitions/de3ddd092d4495376d67e0977eb7f6f47c29617eeeb9e9d91486980926d57841.json"
+        "url": "https://arcadepatches.com/catalog/v1/definitions/ccd1ac49a78d9b4148c29973b1c4ec38717090ecbcb7020f5af6d3c7df918890.json"
       },
-      "game_version": "rc1",
+      "game_version": "rc2",
       "kit": "msh-ex-kit",
-      "kit_revision": 3
+      "kit_revision": 1
     },
     "mshvsf-ex-rc7-r2": {
       "definition": {
@@ -772,14 +772,14 @@
       "kit": "vsav2-english-kit",
       "kit_revision": 9
     },
-    "xmvsf-ex-rc1-r1": {
+    "xmvsf-ex-rc2-r1": {
       "definition": {
         "kind": "native-kit-v1",
-        "sha256": "bbeb6c9ca697b1b3af0b0fe571b1307424da1445f02899cbcc32a1865f0112c8",
+        "sha256": "04bb5b9dda1e06440579b5799166207b3b4a44aed5c67f4149ad3c7d06654f56",
         "size": 50574,
-        "url": "https://arcadepatches.com/catalog/v1/definitions/bbeb6c9ca697b1b3af0b0fe571b1307424da1445f02899cbcc32a1865f0112c8.json"
+        "url": "https://arcadepatches.com/catalog/v1/definitions/04bb5b9dda1e06440579b5799166207b3b4a44aed5c67f4149ad3c7d06654f56.json"
       },
-      "game_version": "rc1",
+      "game_version": "rc2",
       "kit": "xmvsf-ex-kit",
       "kit_revision": 1
     },
