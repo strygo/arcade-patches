@@ -49,8 +49,8 @@
 <a class="back" href="../">&larr; All patches</a>
 <h1>Street Fighter Alpha: Warriors&#x27; Dreams</h1>
 <p class="subtitle">English restoration</p>
-<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc1</span><span class="badge plain">Capcom CPS-2</span></div>
-<dl class="meta"><dt>Game</dt><dd>Street Fighter Zero (Japan 950727)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>MAME set</dt><dd>sfzj</dd><dt>Version</dt><dd>rc1</dd><dt>Updated</dt><dd>2026-10-13</dd></dl>
+<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc2</span><span class="badge plain">Capcom CPS-2</span></div>
+<dl class="meta"><dt>Game</dt><dd>Street Fighter Zero (Japan 950727)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>MAME set</dt><dd>sfzj</dd><dt>Version</dt><dd>rc2</dd><dt>Updated</dt><dd>2026-12-01</dd></dl>
 <h2>Screenshots</h2>
 <figure class="shot single"><img src="../img/sfa-restoration/title.png?v=468364b1f3" alt="Title screen."><figcaption>Title screen.</figcaption></figure>
 <figure class="shot single"><img src="../img/sfa-restoration/00_single.png?v=46e5d2f9cb" alt="Win quotes from the Japanese game, in English, in a wider centered box."><figcaption>Win quotes from the Japanese game, in English, in a wider centered box.</figcaption></figure>
@@ -59,11 +59,12 @@
 <figure class="shot single"><img src="../img/sfa-restoration/03_single.png?v=4070c049a2" alt="The Manual guard panel explains itself."><figcaption>The Manual guard panel explains itself.</figcaption></figure>
 <h2>About this patch</h2>
 
-<p>Street Fighter Alpha&#x27;s English versions have a smaller win-quote pool than Street Fighter Zero in Japan. The English Restoration brings the Japanese pool and its quote choices to the USA and Asia games, along with English rival dialogue, endings and continue advice based on the Japanese script.</p>
+<p>Street Fighter Alpha&#x27;s English versions have a smaller win-quote pool than Street Fighter Zero in Japan. The English Restoration brings the Japanese pool and its quote choices to the USA and Asia games, along with English rival dialogue, endings and continue advice based on the Japanese script. The English lettering uses proportional spacing in all three of those scenes.</p>
 <p>Win quotes are centered in a wider box. The Manual guard panel explains the difference between Manual and Auto. Red blood, the Japanese Auto guard default, Japanese move selection for computer opponents and Dramatic Battle music return, along with Capcom&#x27;s later fixes for guard behavior and Rose&#x27;s crouching heavy kick.</p>
 <p>The USA build keeps Street Fighter Alpha&#x27;s title and character names. Asia keeps Street Fighter Zero&#x27;s title with English text and export character names. Japan keeps its Japanese text and names and receives the shared fixes.</p>
 <p>This is a release candidate.</p>
 <h2>What's changed</h2><ul>
+<li>Variable-width lettering for English win quotes, rival dialogue and endings</li>
 <li>The Japanese win quotes in English, with Japan&#x27;s quote selection and button choices</li>
 <li>Rival dialogue, endings and continue advice translated from the Japanese game</li>
 <li>A wider win-quote box with centered English text</li>
@@ -78,18 +79,18 @@
 something this one still doesn't, whether a line of text, a scene, a screen or a small detail,
 please <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">let us know</a>. Anything you find goes into the next release.</p>
 <h2>Downloads</h2>
-<p>Tools updated 2026-11-10. Game version unchanged.</p>
+
 <div class="download">
   <div class="kind">Patch kit for MAME, HBMAME, FBNeo, MiSTer and original hardware, all 3 builds</div>
-  <div class="file"><a href="../downloads/sfa-restoration-rc1-ips.zip?v=d79a549d90">sfa-restoration-rc1-ips.zip</a>
-  (519 KB)</div>
-  <div class="hash">SHA-256: d79a549d90b5e0aa5dc16bfd75f647c4ea23ba8f297ae55d65f128672b77210c</div>
+  <div class="file"><a href="../downloads/sfa-restoration-rc2-ips.zip?v=144371cb70">sfa-restoration-rc2-ips.zip</a>
+  (506 KB)</div>
+  <div class="hash">SHA-256: 144371cb701f1b0d7a0dcf0cb492f39677083856f5834b79de30341512d8cddf</div>
 </div>
 <div class="download">
   <div class="kind">MiSTer MRAs only, all 3 builds</div>
-  <div class="file"><a href="../downloads/sfa-restoration-rc1-mra.zip?v=ada406123e">sfa-restoration-rc1-mra.zip</a>
+  <div class="file"><a href="../downloads/sfa-restoration-rc2-mra.zip?v=f1fd01d0f5">sfa-restoration-rc2-mra.zip</a>
   (208 KB)</div>
-  <div class="hash">SHA-256: ada406123e1a66b4807eef38b56738d3d313dc10dd7079265607b11a384fc895</div>
+  <div class="hash">SHA-256: f1fd01d0f50f3148eab83978f4e978548712d829e59b3f081d93226a63758e33</div>
 </div>
 <p>You need your own dump of <strong>Street Fighter Zero (Japan 950727)</strong> as the MAME
 set <code>sfzj.zip</code>. Every build is made from that one set.
@@ -108,7 +109,7 @@ The kit remembers your choices and prepares required helpers and Python packages
 privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
 for the files to copy. Run the same command again to update.</p>
 <p>For MiSTer only, the separate MRA download can be used with your stock ROMs. The guided kit builds complete platform folders.</p><details><summary>Advanced command-line reference</summary><h2>How to apply</h2>
-<pre><code>unzip sfa-restoration-rc1-ips.zip -d sfzj-patch
+<pre><code>unzip sfa-restoration-rc2-ips.zip -d sfzj-patch
 cd sfzj-patch
 python3 apply.py /path/to/sfzj.zip --out-dir out</code></pre>
 <p>The script checks every file against the checksums below, applies the patches,
@@ -157,15 +158,15 @@ The MiSTer-only download holds the same MRAs, ready to copy.</p>
 <p><code>sfz.05a</code> (512 KB, original CRC32 <code>0810544d</code>) differs per build:</p>
 <table>
 <tr><th>Build</th><th>Patched CRC32</th></tr>
-<tr><td>USA (English)</td><td class="mono">8cf0a98f</td></tr>
-<tr><td>Asia (English)</td><td class="mono">8cf0a98f</td></tr>
+<tr><td>USA (English)</td><td class="mono">850f4a9e</td></tr>
+<tr><td>Asia (English)</td><td class="mono">850f4a9e</td></tr>
 <tr><td>Japan (Japanese)</td><td class="mono">fa9ceda6</td></tr>
 </table>
 <p><code>sfz.06</code> (512 KB, original CRC32 <code>806e8f38</code>) differs per build:</p>
 <table>
 <tr><th>Build</th><th>Patched CRC32</th></tr>
-<tr><td>USA (English)</td><td class="mono">63b58796</td></tr>
-<tr><td>Asia (English)</td><td class="mono">63b58796</td></tr>
+<tr><td>USA (English)</td><td class="mono">42f6ab7e</td></tr>
+<tr><td>Asia (English)</td><td class="mono">42f6ab7e</td></tr>
 <tr><td>Japan (Japanese)</td><td class="mono">unchanged</td></tr>
 </table>
 <p><code>sfz.14m</code> (2.0 MB, original CRC32 <code>90fefdb3</code>) differs per build:</p>
@@ -199,13 +200,16 @@ The MiSTer-only download holds the same MRAs, ready to copy.</p>
 <p><code>sfzj.03c</code> (512 KB, original CRC32 <code>f5444120</code>) differs per build:</p>
 <table>
 <tr><th>Build</th><th>Patched CRC32</th></tr>
-<tr><td>USA (English)</td><td class="mono">1cc762a9</td></tr>
-<tr><td>Asia (English)</td><td class="mono">c4e79fb7</td></tr>
-<tr><td>Japan (Japanese)</td><td class="mono">2c69cf4c</td></tr>
+<tr><td>USA (English)</td><td class="mono">5aad77ab</td></tr>
+<tr><td>Asia (English)</td><td class="mono">828d8ab5</td></tr>
+<tr><td>Japan (Japanese)</td><td class="mono">6a03da4e</td></tr>
 </table></details>
 <h3>Darksoft CPS-2</h3>
 <p>The kit can build Darksoft CPS-2 flash files. Build them with <code>--platform darksoft --out-dir out</code>, then copy the selected game folder from <code>out/darksoft/games/</code> to the card's <code>games/</code> folder. Keep its flash files, key and NAME together. Follow the kit readme for build choices.</p>
 <h2 id="history">Release history</h2>
+<h3>rc2 (2026-12-01)</h3><ul>
+<li>English win quotes, rival dialogue and endings have variable-width lettering.</li>
+</ul>
 <h3>rc1 (2026-10-13)</h3><ul>
 <li>First release candidate with USA, Asia and Japan builds.</li>
 </ul>

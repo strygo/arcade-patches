@@ -49,13 +49,13 @@
 <a class="back" href="../">&larr; All patches</a>
 <h1>Night Warriors: Darkstalkers&#x27; Revenge</h1>
 <p class="subtitle">English restoration</p>
-<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc1</span><span class="badge plain">Capcom CPS-2</span></div>
-<dl class="meta"><dt>Game</dt><dd>Vampire Hunter: Darkstalkers&#x27; Revenge (Japan 950316)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>MAME set</dt><dd>vhuntj</dd><dt>Version</dt><dd>rc1</dd><dt>Updated</dt><dd>2026-10-06</dd></dl>
+<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc2</span><span class="badge plain">Capcom CPS-2</span></div>
+<dl class="meta"><dt>Game</dt><dd>Vampire Hunter: Darkstalkers&#x27; Revenge (Japan 950316)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>MAME set</dt><dd>vhuntj</dd><dt>Version</dt><dd>rc2</dd><dt>Updated</dt><dd>2026-12-01</dd></dl>
 <h2>Screenshots</h2>
 <figure class="shot single"><img src="../img/nwarr-restoration/title.png?v=b8878b9296" alt="Title screen."><figcaption>Title screen.</figcaption></figure>
 <figure class="shot single"><img src="../img/nwarr-restoration/00_single.png?v=01b37f5aa7" alt="Morrigan&#x27;s epilogue, one of the 14 that every export version skipped."><figcaption>Morrigan&#x27;s epilogue, one of the 14 that every export version skipped.</figcaption></figure>
-<figure class="shot single"><img src="../img/nwarr-restoration/01_single.png?v=c3e676ec5f" alt="Japan&#x27;s win quotes are back, in English."><figcaption>Japan&#x27;s win quotes are back, in English.</figcaption></figure>
-<figure class="shot single"><img src="../img/nwarr-restoration/02_single.png?v=826911a0f5" alt="Every fighter draws from the full Japanese pool again, Donovan included."><figcaption>Every fighter draws from the full Japanese pool again, Donovan included.</figcaption></figure>
+<figure class="shot single"><img src="../img/nwarr-restoration/01_single.png?v=3a97314419" alt="Japan&#x27;s win quotes are back, in English."><figcaption>Japan&#x27;s win quotes are back, in English.</figcaption></figure>
+<figure class="shot single"><img src="../img/nwarr-restoration/02_single.png?v=eb9a63c9b8" alt="The endings as Japan told them, in the large lettering and centered under each picture."><figcaption>The endings as Japan told them, in the large lettering and centered under each picture.</figcaption></figure>
 <h2>About this patch</h2>
 
 <p>Night Warriors left a lot of Vampire Hunter behind. Every export version skips the epilogue that follows each ending. The endings were rewritten, with different page counts on most routes, and each fighter gets a handful of fixed win quotes where the Japanese game picks from a much larger pool.</p>
@@ -75,18 +75,18 @@
 something this one still doesn't, whether a line of text, a scene, a screen or a small detail,
 please <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">let us know</a>. Anything you find goes into the next release.</p>
 <h2>Downloads</h2>
-<p>Tools updated 2026-11-10. Game version unchanged.</p>
+
 <div class="download">
   <div class="kind">Patch kit for MAME, HBMAME, FBNeo, MiSTer and original hardware</div>
-  <div class="file"><a href="../downloads/nwarr-restoration-rc1-ips.zip?v=1dcd6eb225">nwarr-restoration-rc1-ips.zip</a>
-  (238 KB)</div>
-  <div class="hash">SHA-256: 1dcd6eb225da127aad9be06a33dfd4dff7fec7026da28869661344632d700641</div>
+  <div class="file"><a href="../downloads/nwarr-restoration-rc2-ips.zip?v=d9b1b423c2">nwarr-restoration-rc2-ips.zip</a>
+  (236 KB)</div>
+  <div class="hash">SHA-256: d9b1b423c268f5f757ee7b49609c458951bb2330d6f813b30781078cc1d184c5</div>
 </div>
 <div class="download">
   <div class="kind">MiSTer MRA only</div>
-  <div class="file"><a href="../downloads/nwarr-restoration-rc1-mra.zip?v=afd8f14af1">nwarr-restoration-rc1-mra.zip</a>
-  (49 KB)</div>
-  <div class="hash">SHA-256: afd8f14af1ff61a2116ac94d2aff494a28a269169cd2a40fef5e658aea2beb5d</div>
+  <div class="file"><a href="../downloads/nwarr-restoration-rc2-mra.zip?v=4e1cca92fb">nwarr-restoration-rc2-mra.zip</a>
+  (57 KB)</div>
+  <div class="hash">SHA-256: 4e1cca92fb87b6062472270b85dee773eaa857f3a1550c505137e0a101b409d6</div>
 </div>
 <p>You need your own dump of <strong>Vampire Hunter: Darkstalkers&#x27; Revenge (Japan 950316)</strong> as the MAME
 set <code>vhuntj.zip</code>.
@@ -100,7 +100,7 @@ The kit remembers your choices and prepares required helpers and Python packages
 privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
 for the files to copy. Run the same command again to update.</p>
 <p>For MiSTer only, the separate MRA download can be used with your stock ROMs. The guided kit builds complete platform folders.</p><details><summary>Advanced command-line reference</summary><h2>How to apply</h2>
-<pre><code>unzip nwarr-restoration-rc1-ips.zip -d vhuntj-patch
+<pre><code>unzip nwarr-restoration-rc2-ips.zip -d vhuntj-patch
 cd vhuntj-patch
 python3 apply.py /path/to/vhuntj.zip --out-dir out</code></pre>
 <p>The script checks every file against the checksums below, applies the patches,
@@ -133,16 +133,28 @@ The MiSTer-only download holds the same MRAs, ready to copy.</p>
 <table>
 <tr><th>File</th><th>Size</th><th>Original CRC32</th><th>Patched CRC32</th></tr>
 <tr><td class="mono">vph.13m</td><td>4.0 MB</td><td class="mono">c51baf99</td><td class="mono">da6e5f0d</td></tr>
+<tr><td class="mono">vph.14m</td><td>4.0 MB</td><td class="mono">7a0e1add</td><td class="mono">83f8a6a8</td></tr>
 <tr><td class="mono">vph.15m</td><td>4.0 MB</td><td class="mono">3ce83c77</td><td class="mono">82fe8661</td></tr>
+<tr><td class="mono">vph.16m</td><td>4.0 MB</td><td class="mono">2f41ca75</td><td class="mono">42c83054</td></tr>
+<tr><td class="mono">vph.18m</td><td>4.0 MB</td><td class="mono">64498eed</td><td class="mono">0fad6420</td></tr>
 <tr><td class="mono">vph.19m</td><td>4.0 MB</td><td class="mono">9ff60250</td><td class="mono">d3789851</td></tr>
-<tr><td class="mono">vphj.03f</td><td>512 KB</td><td class="mono">3de2e333</td><td class="mono">8bb491f7</td></tr>
-<tr><td class="mono">vphj.04c</td><td>512 KB</td><td class="mono">c95cf304</td><td class="mono">5a592e49</td></tr>
-<tr><td class="mono">vphj.05d</td><td>512 KB</td><td class="mono">50de5ddd</td><td class="mono">832ea9f4</td></tr>
-<tr><td class="mono">vphj.10b</td><td>512 KB</td><td class="mono">32c7d8f0</td><td class="mono">daa98fe2</td></tr>
+<tr><td class="mono">vph.20m</td><td>4.0 MB</td><td class="mono">17f2433f</td><td class="mono">05bd7f57</td></tr>
+<tr><td class="mono">vphj.03f</td><td>512 KB</td><td class="mono">3de2e333</td><td class="mono">6b0dc5c2</td></tr>
+<tr><td class="mono">vphj.04c</td><td>512 KB</td><td class="mono">c95cf304</td><td class="mono">949779aa</td></tr>
+<tr><td class="mono">vphj.05d</td><td>512 KB</td><td class="mono">50de5ddd</td><td class="mono">ca91a84e</td></tr>
+<tr><td class="mono">vphj.09b</td><td>512 KB</td><td class="mono">823d6d99</td><td class="mono">d39f8352</td></tr>
+<tr><td class="mono">vphj.10b</td><td>512 KB</td><td class="mono">32c7d8f0</td><td class="mono">36e38766</td></tr>
 </table></details>
 <h3>Darksoft CPS-2</h3>
 <p>The kit can build Darksoft CPS-2 flash files. Build them with <code>--platform darksoft --out-dir out</code>, then copy the selected game folder from <code>out/darksoft/games/</code> to the card's <code>games/</code> folder. Keep its flash files, key and NAME together. Follow the kit readme for build choices.</p>
 <h2 id="history">Release history</h2>
+<h3>rc2 (2026-12-01)</h3><ul>
+<li>Ending text and win quotes use the large arcade lettering with natural letter spacing. Ending pages need fewer, tidier lines and sit centered under each picture.</li>
+<li>Lei-Lei&#x27;s ending is easier to read: her text moves into the clear space above the artwork, with a shadow where it has to cross the art.</li>
+<li>Ending backgrounds and the backdrops behind the ending pictures are true black instead of dark gray.</li>
+<li>Fixed artwork flaws carried over from the arcade original: the gray border and brown patches around Donovan&#x27;s ending picture, a black box in Bishamon&#x27;s stage sky and a black line on Hsien-Ko&#x27;s stage.</li>
+<li>The startup screen shows RESTORATION and the build date.</li>
+</ul>
 <h3>rc1 (2026-10-06)</h3><ul>
 <li>First public release.</li>
 </ul>

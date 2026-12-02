@@ -49,13 +49,13 @@
 <a class="back" href="../">&larr; All patches</a>
 <h1>Darkstalkers: The Night Warriors</h1>
 <p class="subtitle">English restoration</p>
-<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc1</span><span class="badge plain">Capcom CPS-2</span></div>
-<dl class="meta"><dt>Game</dt><dd>Vampire: The Night Warriors (Japan 940705)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>MAME set</dt><dd>vampj</dd><dt>Version</dt><dd>rc1</dd><dt>Updated</dt><dd>2026-10-06</dd></dl>
+<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc2</span><span class="badge plain">Capcom CPS-2</span></div>
+<dl class="meta"><dt>Game</dt><dd>Vampire: The Night Warriors (Japan 940705)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>MAME set</dt><dd>vampj</dd><dt>Version</dt><dd>rc2</dd><dt>Updated</dt><dd>2026-12-01</dd></dl>
 <h2>Screenshots</h2>
 <figure class="shot single"><img src="../img/dstlk-restoration/title.png?v=b4dd15393f" alt="Title screen."><figcaption>Title screen.</figcaption></figure>
-<figure class="shot single"><img src="../img/dstlk-restoration/00_single.png?v=e5822194ce" alt="Japan&#x27;s win quotes are back, in English, in the bordered result panel."><figcaption>Japan&#x27;s win quotes are back, in English, in the bordered result panel.</figcaption></figure>
-<figure class="shot single"><img src="../img/dstlk-restoration/01_single.png?v=15f7a5fcfe" alt="Every fighter draws from a pool of quotes again, with the Japanese hearts."><figcaption>Every fighter draws from a pool of quotes again, with the Japanese hearts.</figcaption></figure>
-<figure class="shot single"><img src="../img/dstlk-restoration/02_single.png?v=644862b4e9" alt="After a loss, the continue screen offers one of 85 tips, here Morrigan&#x27;s Vector Drain."><figcaption>After a loss, the continue screen offers one of 85 tips, here Morrigan&#x27;s Vector Drain.</figcaption></figure>
+<figure class="shot single"><img src="../img/dstlk-restoration/00_single.png?v=6506840e3e" alt="Japan&#x27;s win quotes are back, in English, in the bordered result panel."><figcaption>Japan&#x27;s win quotes are back, in English, in the bordered result panel.</figcaption></figure>
+<figure class="shot single"><img src="../img/dstlk-restoration/01_single.png?v=1368d6483f" alt="The complete endings, in the large lettering and centered under each picture."><figcaption>The complete endings, in the large lettering and centered under each picture.</figcaption></figure>
+<figure class="shot single"><img src="../img/dstlk-restoration/02_single.png?v=bf9e3509ca" alt="After a loss, the continue screen offers one of 85 tips, here Demitri&#x27;s Demon Cradle."><figcaption>After a loss, the continue screen offers one of 85 tips, here Demitri&#x27;s Demon Cradle.</figcaption></figure>
 <h2>About this patch</h2>
 
 <p>The original Japanese Vampire gives each fighter a pool of win quotes, and offers move advice after a loss. The USA version uses one English win quote per fighter and removes the advice.</p>
@@ -76,18 +76,18 @@
 something this one still doesn't, whether a line of text, a scene, a screen or a small detail,
 please <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">let us know</a>. Anything you find goes into the next release.</p>
 <h2>Downloads</h2>
-<p>Tools updated 2026-11-10. Game version unchanged.</p>
+
 <div class="download">
   <div class="kind">Patch kit for MAME, HBMAME, FBNeo, MiSTer and original hardware</div>
-  <div class="file"><a href="../downloads/dstlk-restoration-rc1-ips.zip?v=082be53429">dstlk-restoration-rc1-ips.zip</a>
-  (211 KB)</div>
-  <div class="hash">SHA-256: 082be53429dcf2c2ec0b53350c22c32d086929797a5cc63f62e51c40ad27d970</div>
+  <div class="file"><a href="../downloads/dstlk-restoration-rc2-ips.zip?v=ea9d99fbf4">dstlk-restoration-rc2-ips.zip</a>
+  (200 KB)</div>
+  <div class="hash">SHA-256: ea9d99fbf4e8a5e795141903b66bfad25aa788d8e494eab6f01727eed93dc4d6</div>
 </div>
 <div class="download">
   <div class="kind">MiSTer MRA only</div>
-  <div class="file"><a href="../downloads/dstlk-restoration-rc1-mra.zip?v=fff34a93e9">dstlk-restoration-rc1-mra.zip</a>
-  (33 KB)</div>
-  <div class="hash">SHA-256: fff34a93e9893bd51d48cad6cae202018320cb87a655903dbdaa302e545a8c49</div>
+  <div class="file"><a href="../downloads/dstlk-restoration-rc2-mra.zip?v=952690b746">dstlk-restoration-rc2-mra.zip</a>
+  (36 KB)</div>
+  <div class="hash">SHA-256: 952690b746dbf73d9f1a652e55246fef3fd9afccffd3f0c6b0eee199ffb5a16d</div>
 </div>
 <p>You need your own dump of <strong>Vampire: The Night Warriors (Japan 940705)</strong> as the MAME
 set <code>vampj.zip</code>.
@@ -101,7 +101,7 @@ The kit remembers your choices and prepares required helpers and Python packages
 privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
 for the files to copy. Run the same command again to update.</p>
 <p>For MiSTer only, the separate MRA download can be used with your stock ROMs. The guided kit builds complete platform folders.</p><details><summary>Advanced command-line reference</summary><h2>How to apply</h2>
-<pre><code>unzip dstlk-restoration-rc1-ips.zip -d vampj-patch
+<pre><code>unzip dstlk-restoration-rc2-ips.zip -d vampj-patch
 cd vampj-patch
 python3 apply.py /path/to/vampj.zip --out-dir out</code></pre>
 <p>The script checks every file against the checksums below, applies the patches,
@@ -137,13 +137,18 @@ The MiSTer-only download holds the same MRAs, ready to copy.</p>
 <tr><td class="mono">vam.15m</td><td>4.0 MB</td><td class="mono">3ce83c77</td><td class="mono">6465e083</td></tr>
 <tr><td class="mono">vam.17m</td><td>4.0 MB</td><td class="mono">4f2408e0</td><td class="mono">c613f6eb</td></tr>
 <tr><td class="mono">vam.19m</td><td>4.0 MB</td><td class="mono">9ff60250</td><td class="mono">29424b8d</td></tr>
-<tr><td class="mono">vamj.03a</td><td>512 KB</td><td class="mono">f55d3722</td><td class="mono">f36d0886</td></tr>
-<tr><td class="mono">vamj.04b</td><td>512 KB</td><td class="mono">4d9c43c4</td><td class="mono">48f49597</td></tr>
-<tr><td class="mono">vamj.09a</td><td>512 KB</td><td class="mono">fc0a4aac</td><td class="mono">744507a9</td></tr>
+<tr><td class="mono">vamj.03a</td><td>512 KB</td><td class="mono">f55d3722</td><td class="mono">4c87deca</td></tr>
+<tr><td class="mono">vamj.04b</td><td>512 KB</td><td class="mono">4d9c43c4</td><td class="mono">632653b6</td></tr>
+<tr><td class="mono">vamj.09a</td><td>512 KB</td><td class="mono">fc0a4aac</td><td class="mono">d43e14af</td></tr>
 </table></details>
 <h3>Darksoft CPS-2</h3>
 <p>The kit can build Darksoft CPS-2 flash files. Build them with <code>--platform darksoft --out-dir out</code>, then copy the selected game folder from <code>out/darksoft/games/</code> to the card's <code>games/</code> folder. Keep its flash files, key and NAME together. Follow the kit readme for build choices.</p>
 <h2 id="history">Release history</h2>
+<h3>rc2 (2026-12-01)</h3><ul>
+<li>Win quotes, continue tips and ending text use the large arcade lettering with natural letter spacing, and each ending page sits centered under its picture.</li>
+<li>The endings and the attract-mode story have true black backgrounds instead of dark gray.</li>
+<li>The startup screen shows RESTORATION and the build date.</li>
+</ul>
 <h3>rc1 (2026-10-06)</h3><ul>
 <li>First public release.</li>
 </ul>
