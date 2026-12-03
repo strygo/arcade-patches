@@ -1,0 +1,964 @@
+{
+  "api": 1,
+  "game_version": "rc2",
+  "kit_revision": 1,
+  "manifest_sha256": "528d26b13656a8d8d235f5c441743109e3827172c51154db9902fa72601c7bf6",
+  "native_outputs": {
+    "fbneo/ssf2re.zip": {
+      "members": {
+        "ssf.01": "be91c2bf1495964515af3cc648d0c17c2015262ef0ba7f915c7acaf254248340",
+        "ssf.q01": "5a8e27d8b7eb98e8fcc84927de55e12a5d5361f7ebeef71240cb7a9a02cce084",
+        "ssf.q02": "34dfdb6be58a6358781cdae7b898bbc814d513f50a795ec2609e64a350e0c10b",
+        "ssf.q03": "f282956f6516ca544f1b55fee5d4d76c2d6e80997072d3b7cb1060ba8dc949c5",
+        "ssf.q04": "47de74f1d3b81ba07c473d73e5fb24b43027627569ab2fa168ce0bfc87e24e71",
+        "ssf.q05": "85506ba91e4b3b85a99431bb4d6f286fa02ec197e1244b20b9666b342b391ef4",
+        "ssf.q06": "70fc8a3da5305fd5e45f64852c87684a9f79e1b021fcdc5e656b86fa85d3d72c",
+        "ssf.q07": "ec55ca6cb0ee39b28db5e3401dc18d4fe6aa8b24314023ae29c1c21c48ab246b",
+        "ssf.q08": "b16269e3c0be759bc2a545b309034357c5f567058a9b6e08afeb6be37a2f5d3c",
+        "ssf2j.key": "af4bec8b47825708070f8105341d044a327e2c6a30b4d5772ef96885d0f4ff78",
+        "ssf2re.03b": "6045c9c371eeb5baf36b9b2cfc41290b153914abae3ae38b99fe763bc133e477",
+        "ssf2re.04a": "5cbad2a4890b7954bbf75924d5aa0120bb9d2d481c908730f5371f1626970cef",
+        "ssf2re.07": "3e739f8dd06f3c39a87af58f76db867795b7125872b6be3d49e8c33096f6faff",
+        "ssf2re.13m": "13859eade42523126075abe12d24711a783694dfefba9ab9b2ac29a9bd071b47",
+        "ssf2re.14m": "f6dccddea774a78d82ec1cbba3b4eecf671d40bfe9979a2dab4713c394eeb82c",
+        "ssf2re.15m": "b4aae8959e4849953480db9c41ede09a4d860b46250f340a5b7bf12becfcb41b",
+        "ssf2re.16m": "00c1c1c0270c13c735eb4586f58fdc48ad63a12b246a9d41e6ecd552992d3d6f",
+        "ssf2re.17m": "ed77cd7f8edfe16004525f65ac89afed921d6c9f454953594ede8735e9d11e4a",
+        "ssf2re.18m": "98ab85a3fa6f1e93f36e998915d7d2cbe78d6176e07be08afa7f47a3e9cd8086",
+        "ssf2re.19m": "da37e18d3467b208b203e8568039358a941cf7beeb6d56a15bc9302a8b484d1f",
+        "ssf2re.20m": "82f4500b4bde7b4ecad05efbbe98a154992f582b5663cae66e1dd77794723489",
+        "ssfj.05": "625b08ac9681f4b8ce30eec773446e27c5382e9cb9f6381778f20b5a35344929",
+        "ssfj.06b": "2a0faa6e3e67a3c64efb27f6e4d66a8d4418a540c527c668f06eaaedd4ee2ba5"
+      }
+    },
+    "hbmame/ssf2re.zip": {
+      "members": {
+        "ssf.01": "be91c2bf1495964515af3cc648d0c17c2015262ef0ba7f915c7acaf254248340",
+        "ssf.q01": "5a8e27d8b7eb98e8fcc84927de55e12a5d5361f7ebeef71240cb7a9a02cce084",
+        "ssf.q02": "34dfdb6be58a6358781cdae7b898bbc814d513f50a795ec2609e64a350e0c10b",
+        "ssf.q03": "f282956f6516ca544f1b55fee5d4d76c2d6e80997072d3b7cb1060ba8dc949c5",
+        "ssf.q04": "47de74f1d3b81ba07c473d73e5fb24b43027627569ab2fa168ce0bfc87e24e71",
+        "ssf.q05": "85506ba91e4b3b85a99431bb4d6f286fa02ec197e1244b20b9666b342b391ef4",
+        "ssf.q06": "70fc8a3da5305fd5e45f64852c87684a9f79e1b021fcdc5e656b86fa85d3d72c",
+        "ssf.q07": "ec55ca6cb0ee39b28db5e3401dc18d4fe6aa8b24314023ae29c1c21c48ab246b",
+        "ssf.q08": "b16269e3c0be759bc2a545b309034357c5f567058a9b6e08afeb6be37a2f5d3c",
+        "ssf2j.key": "af4bec8b47825708070f8105341d044a327e2c6a30b4d5772ef96885d0f4ff78",
+        "ssf2re.03b": "6045c9c371eeb5baf36b9b2cfc41290b153914abae3ae38b99fe763bc133e477",
+        "ssf2re.04a": "5cbad2a4890b7954bbf75924d5aa0120bb9d2d481c908730f5371f1626970cef",
+        "ssf2re.07": "3e739f8dd06f3c39a87af58f76db867795b7125872b6be3d49e8c33096f6faff",
+        "ssf2re.13m": "13859eade42523126075abe12d24711a783694dfefba9ab9b2ac29a9bd071b47",
+        "ssf2re.14m": "f6dccddea774a78d82ec1cbba3b4eecf671d40bfe9979a2dab4713c394eeb82c",
+        "ssf2re.15m": "b4aae8959e4849953480db9c41ede09a4d860b46250f340a5b7bf12becfcb41b",
+        "ssf2re.16m": "00c1c1c0270c13c735eb4586f58fdc48ad63a12b246a9d41e6ecd552992d3d6f",
+        "ssf2re.17m": "ed77cd7f8edfe16004525f65ac89afed921d6c9f454953594ede8735e9d11e4a",
+        "ssf2re.18m": "98ab85a3fa6f1e93f36e998915d7d2cbe78d6176e07be08afa7f47a3e9cd8086",
+        "ssf2re.19m": "da37e18d3467b208b203e8568039358a941cf7beeb6d56a15bc9302a8b484d1f",
+        "ssf2re.20m": "82f4500b4bde7b4ecad05efbbe98a154992f582b5663cae66e1dd77794723489",
+        "ssfj.05": "625b08ac9681f4b8ce30eec773446e27c5382e9cb9f6381778f20b5a35344929",
+        "ssfj.06b": "2a0faa6e3e67a3c64efb27f6e4d66a8d4418a540c527c668f06eaaedd4ee2ba5"
+      }
+    },
+    "mame/ssf2j.zip": {
+      "members": {
+        "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+        "ssf.01": "be91c2bf1495964515af3cc648d0c17c2015262ef0ba7f915c7acaf254248340",
+        "ssf.13m": "13859eade42523126075abe12d24711a783694dfefba9ab9b2ac29a9bd071b47",
+        "ssf.14m": "f6dccddea774a78d82ec1cbba3b4eecf671d40bfe9979a2dab4713c394eeb82c",
+        "ssf.15m": "b4aae8959e4849953480db9c41ede09a4d860b46250f340a5b7bf12becfcb41b",
+        "ssf.16m": "00c1c1c0270c13c735eb4586f58fdc48ad63a12b246a9d41e6ecd552992d3d6f",
+        "ssf.17m": "ed77cd7f8edfe16004525f65ac89afed921d6c9f454953594ede8735e9d11e4a",
+        "ssf.18m": "98ab85a3fa6f1e93f36e998915d7d2cbe78d6176e07be08afa7f47a3e9cd8086",
+        "ssf.19m": "da37e18d3467b208b203e8568039358a941cf7beeb6d56a15bc9302a8b484d1f",
+        "ssf.20m": "82f4500b4bde7b4ecad05efbbe98a154992f582b5663cae66e1dd77794723489",
+        "ssf.q01": "5a8e27d8b7eb98e8fcc84927de55e12a5d5361f7ebeef71240cb7a9a02cce084",
+        "ssf.q02": "34dfdb6be58a6358781cdae7b898bbc814d513f50a795ec2609e64a350e0c10b",
+        "ssf.q03": "f282956f6516ca544f1b55fee5d4d76c2d6e80997072d3b7cb1060ba8dc949c5",
+        "ssf.q04": "47de74f1d3b81ba07c473d73e5fb24b43027627569ab2fa168ce0bfc87e24e71",
+        "ssf.q05": "85506ba91e4b3b85a99431bb4d6f286fa02ec197e1244b20b9666b342b391ef4",
+        "ssf.q06": "70fc8a3da5305fd5e45f64852c87684a9f79e1b021fcdc5e656b86fa85d3d72c",
+        "ssf.q07": "ec55ca6cb0ee39b28db5e3401dc18d4fe6aa8b24314023ae29c1c21c48ab246b",
+        "ssf.q08": "b16269e3c0be759bc2a545b309034357c5f567058a9b6e08afeb6be37a2f5d3c",
+        "ssf2j.key": "af4bec8b47825708070f8105341d044a327e2c6a30b4d5772ef96885d0f4ff78",
+        "ssfj.03b": "6045c9c371eeb5baf36b9b2cfc41290b153914abae3ae38b99fe763bc133e477",
+        "ssfj.04a": "5cbad2a4890b7954bbf75924d5aa0120bb9d2d481c908730f5371f1626970cef",
+        "ssfj.05": "625b08ac9681f4b8ce30eec773446e27c5382e9cb9f6381778f20b5a35344929",
+        "ssfj.06b": "2a0faa6e3e67a3c64efb27f6e4d66a8d4418a540c527c668f06eaaedd4ee2ba5",
+        "ssfj.07": "3e739f8dd06f3c39a87af58f76db867795b7125872b6be3d49e8c33096f6faff"
+      }
+    },
+    "mister/_Arcade/_Arcade Patches/_Restorations/Super Street Fighter II (USA) [Restoration].mra": {
+      "sha256": "13b3650dff3addb30126f019bdc1cc748ce42b25078d5d8ec783f5012df8ef03"
+    }
+  },
+  "prerequisites": {
+    "source-0f045013e1f0d04febe1": {
+      "action": "Add the canonical ssf2j arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "459d5c6b",
+          "sha256": "0f045013e1f0d04febe1819d518516e67d8329ae8a1a5d0127babd283e5edb7b",
+          "size": 1048576
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "ssf.20m",
+        "ssf2j",
+        "ssf2j.zip",
+        "ssf2j.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "ssf.20m"
+    },
+    "source-2a0faa6e3e67a3c64efb": {
+      "action": "Add the canonical ssf2j arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "014e0c6d",
+          "sha256": "2a0faa6e3e67a3c64efb27f6e4d66a8d4418a540c527c668f06eaaedd4ee2ba5",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "ssfj.06b",
+        "ssf2j",
+        "ssf2j.zip",
+        "ssf2j.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "ssfj.06b"
+    },
+    "source-34dfdb6be58a6358781c": {
+      "action": "Add the canonical ssf2j arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "8c66ae26",
+          "sha256": "34dfdb6be58a6358781cdae7b898bbc814d513f50a795ec2609e64a350e0c10b",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "ssf.q02",
+        "ssf2j",
+        "ssf2j.zip",
+        "ssf2j.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "ssf.q02"
+    },
+    "source-40df56cf82388684ad81": {
+      "action": "Add the canonical ssf2j arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "ffa60e0f",
+          "sha256": "40df56cf82388684ad81242f393b8311460aa24f1e05fbb0aaf6a40610079811",
+          "size": 2097152
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "ssf.17m",
+        "ssf2j",
+        "ssf2j.zip",
+        "ssf2j.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "ssf.17m"
+    },
+    "source-44b4a66645a2a982e009": {
+      "action": "Add the canonical ssf2j arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "8376ad18",
+          "sha256": "44b4a66645a2a982e00961c24789bf18c01a8332ad0914940f707b78d9fae475",
+          "size": 1048576
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "ssf.16m",
+        "ssf2j",
+        "ssf2j.zip",
+        "ssf2j.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "ssf.16m"
+    },
+    "source-47de74f1d3b81ba07c47": {
+      "action": "Add the canonical ssf2j arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "9d9ebe32",
+          "sha256": "47de74f1d3b81ba07c473d73e5fb24b43027627569ab2fa168ce0bfc87e24e71",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "ssf.q04",
+        "ssf2j",
+        "ssf2j.zip",
+        "ssf2j.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "ssf.q04"
+    },
+    "source-524a25bcd153be24594d": {
+      "action": "Add the canonical ssf2j arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "d6cf5ef5",
+          "sha256": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+          "size": 24576
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "device",
+      "search_names": [
+        "dl-1425.bin",
+        "ssf2j",
+        "ssf2j.zip",
+        "ssf2j.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "dl-1425.bin"
+    },
+    "source-54a738964d44cbdc1dac": {
+      "action": "Add the canonical ssf2j arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "cf94d275",
+          "sha256": "54a738964d44cbdc1dac3a1cb7dd400a35855bc815cb0fe02fc2db2833defc80",
+          "size": 2097152
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "ssf.13m",
+        "ssf2j",
+        "ssf2j.zip",
+        "ssf2j.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "ssf.13m"
+    },
+    "source-5a8e27d8b7eb98e8fcc8": {
+      "action": "Add the canonical ssf2j arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "a6f9da5c",
+          "sha256": "5a8e27d8b7eb98e8fcc84927de55e12a5d5361f7ebeef71240cb7a9a02cce084",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "ssf.q01",
+        "ssf2j",
+        "ssf2j.zip",
+        "ssf2j.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "ssf.q01"
+    },
+    "source-5db3d68b3088f7596618": {
+      "action": "Add the canonical ssf2j arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "f5b1b336",
+          "sha256": "5db3d68b3088f7596618f6adb9e879067b1a94eae619e340c98696e0a39dd99a",
+          "size": 1048576
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "ssf.18m",
+        "ssf2j",
+        "ssf2j.zip",
+        "ssf2j.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "ssf.18m"
+    },
+    "source-625b08ac9681f4b8ce30": {
+      "action": "Add the canonical ssf2j arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "0918d19a",
+          "sha256": "625b08ac9681f4b8ce30eec773446e27c5382e9cb9f6381778f20b5a35344929",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "ssfj.05",
+        "ssf2j",
+        "ssf2j.zip",
+        "ssf2j.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "ssfj.05"
+    },
+    "source-6500f8613d48f7e880e2": {
+      "action": "Add the canonical ssf2j arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "b7cc32e7",
+          "sha256": "6500f8613d48f7e880e22afdd50d6695d9941cd782085e452d0beece9b2f9200",
+          "size": 1048576
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "ssf.14m",
+        "ssf2j",
+        "ssf2j.zip",
+        "ssf2j.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "ssf.14m"
+    },
+    "source-6666265d84da4a2b8155": {
+      "action": "Add the canonical ssf2j arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "5eb703af",
+          "sha256": "6666265d84da4a2b815545731d068736d1f4dc7fb088c23b167242adf71a48ca",
+          "size": 2097152
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "ssf.15m",
+        "ssf2j",
+        "ssf2j.zip",
+        "ssf2j.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "ssf.15m"
+    },
+    "source-6fb5bf9819d5fcab6d7a": {
+      "action": "Add the canonical ssf2j arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "eb6a9b1b",
+          "sha256": "6fb5bf9819d5fcab6d7a3be3e50459b311f100d753c45ef82e00cd1aa9ecf994",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "ssfj.07",
+        "ssf2j",
+        "ssf2j.zip",
+        "ssf2j.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "ssfj.07"
+    },
+    "source-70fc8a3da5305fd5e45f": {
+      "action": "Add the canonical ssf2j arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "4e79c951",
+          "sha256": "70fc8a3da5305fd5e45f64852c87684a9f79e1b021fcdc5e656b86fa85d3d72c",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "ssf.q06",
+        "ssf2j",
+        "ssf2j.zip",
+        "ssf2j.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "ssf.q06"
+    },
+    "source-85506ba91e4b3b85a994": {
+      "action": "Add the canonical ssf2j arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "4770e7b7",
+          "sha256": "85506ba91e4b3b85a99431bb4d6f286fa02ec197e1244b20b9666b342b391ef4",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "ssf.q05",
+        "ssf2j",
+        "ssf2j.zip",
+        "ssf2j.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "ssf.q05"
+    },
+    "source-a26e2fcb27e096cb3cd3": {
+      "action": "Add the canonical ssf2j arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "5c2e356d",
+          "sha256": "a26e2fcb27e096cb3cd3cded1c5a0f68fa7de9f88d515282ea62856383e95645",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "ssfj.03b",
+        "ssf2j",
+        "ssf2j.zip",
+        "ssf2j.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "ssfj.03b"
+    },
+    "source-af4bec8b47825708070f": {
+      "action": "Add the canonical ssf2j arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "bca45cc2",
+          "sha256": "af4bec8b47825708070f8105341d044a327e2c6a30b4d5772ef96885d0f4ff78",
+          "size": 20
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "ssf2j.key",
+        "ssf2j",
+        "ssf2j.zip",
+        "ssf2j.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "ssf2j.key"
+    },
+    "source-b16269e3c0be759bc2a5": {
+      "action": "Add the canonical ssf2j arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "6f5a088c",
+          "sha256": "b16269e3c0be759bc2a545b309034357c5f567058a9b6e08afeb6be37a2f5d3c",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "ssf.q08",
+        "ssf2j",
+        "ssf2j.zip",
+        "ssf2j.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "ssf.q08"
+    },
+    "source-be91c2bf1495964515af": {
+      "action": "Add the canonical ssf2j arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "eb247e8c",
+          "sha256": "be91c2bf1495964515af3cc648d0c17c2015262ef0ba7f915c7acaf254248340",
+          "size": 131072
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "ssf.01",
+        "ssf2j",
+        "ssf2j.zip",
+        "ssf2j.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "ssf.01"
+    },
+    "source-c90642f04d64409110c5": {
+      "action": "Add the canonical ssf2j arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "34e825c5",
+          "sha256": "c90642f04d64409110c5a69f05db64b8ecddc61c2a41940104bf229ec1d4cdfa",
+          "size": 2097152
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "ssf.19m",
+        "ssf2j",
+        "ssf2j.zip",
+        "ssf2j.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "ssf.19m"
+    },
+    "source-d8c5071be774a43201e7": {
+      "action": "Add the canonical ssf2j arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "013bd55c",
+          "sha256": "d8c5071be774a43201e79fd4b3f9c96ec57203fc60c0555e4b75cc31552b4c03",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "ssfj.04a",
+        "ssf2j",
+        "ssf2j.zip",
+        "ssf2j.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "ssfj.04a"
+    },
+    "source-ec55ca6cb0ee39b28db5": {
+      "action": "Add the canonical ssf2j arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "cdd14313",
+          "sha256": "ec55ca6cb0ee39b28db5e3401dc18d4fe6aa8b24314023ae29c1c21c48ab246b",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "ssf.q07",
+        "ssf2j",
+        "ssf2j.zip",
+        "ssf2j.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "ssf.q07"
+    },
+    "source-f282956f6516ca544f1b": {
+      "action": "Add the canonical ssf2j arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "695cc2ca",
+          "sha256": "f282956f6516ca544f1b55fee5d4d76c2d6e80997072d3b7cb1060ba8dc949c5",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "ssf.q03",
+        "ssf2j",
+        "ssf2j.zip",
+        "ssf2j.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "ssf.q03"
+    }
+  },
+  "project": "ssf2-restoration",
+  "targets": {
+    "default-fbneo": {
+      "destination_requirements": "Use emulator definitions matching this release.",
+      "inputs": [
+        "source-0f045013e1f0d04febe1",
+        "source-2a0faa6e3e67a3c64efb",
+        "source-34dfdb6be58a6358781c",
+        "source-40df56cf82388684ad81",
+        "source-44b4a66645a2a982e009",
+        "source-47de74f1d3b81ba07c47",
+        "source-54a738964d44cbdc1dac",
+        "source-5a8e27d8b7eb98e8fcc8",
+        "source-5db3d68b3088f7596618",
+        "source-625b08ac9681f4b8ce30",
+        "source-6500f8613d48f7e880e2",
+        "source-6666265d84da4a2b8155",
+        "source-6fb5bf9819d5fcab6d7a",
+        "source-70fc8a3da5305fd5e45f",
+        "source-85506ba91e4b3b85a994",
+        "source-a26e2fcb27e096cb3cd3",
+        "source-af4bec8b47825708070f",
+        "source-b16269e3c0be759bc2a5",
+        "source-be91c2bf1495964515af",
+        "source-c90642f04d64409110c5",
+        "source-d8c5071be774a43201e7",
+        "source-ec55ca6cb0ee39b28db5",
+        "source-f282956f6516ca544f1b"
+      ],
+      "native_variant": null,
+      "outputs": {
+        "roms/ssf2re.zip": {
+          "members": {
+            "ssf.01": "be91c2bf1495964515af3cc648d0c17c2015262ef0ba7f915c7acaf254248340",
+            "ssf.q01": "5a8e27d8b7eb98e8fcc84927de55e12a5d5361f7ebeef71240cb7a9a02cce084",
+            "ssf.q02": "34dfdb6be58a6358781cdae7b898bbc814d513f50a795ec2609e64a350e0c10b",
+            "ssf.q03": "f282956f6516ca544f1b55fee5d4d76c2d6e80997072d3b7cb1060ba8dc949c5",
+            "ssf.q04": "47de74f1d3b81ba07c473d73e5fb24b43027627569ab2fa168ce0bfc87e24e71",
+            "ssf.q05": "85506ba91e4b3b85a99431bb4d6f286fa02ec197e1244b20b9666b342b391ef4",
+            "ssf.q06": "70fc8a3da5305fd5e45f64852c87684a9f79e1b021fcdc5e656b86fa85d3d72c",
+            "ssf.q07": "ec55ca6cb0ee39b28db5e3401dc18d4fe6aa8b24314023ae29c1c21c48ab246b",
+            "ssf.q08": "b16269e3c0be759bc2a545b309034357c5f567058a9b6e08afeb6be37a2f5d3c",
+            "ssf2j.key": "af4bec8b47825708070f8105341d044a327e2c6a30b4d5772ef96885d0f4ff78",
+            "ssf2re.03b": "6045c9c371eeb5baf36b9b2cfc41290b153914abae3ae38b99fe763bc133e477",
+            "ssf2re.04a": "5cbad2a4890b7954bbf75924d5aa0120bb9d2d481c908730f5371f1626970cef",
+            "ssf2re.07": "3e739f8dd06f3c39a87af58f76db867795b7125872b6be3d49e8c33096f6faff",
+            "ssf2re.13m": "13859eade42523126075abe12d24711a783694dfefba9ab9b2ac29a9bd071b47",
+            "ssf2re.14m": "f6dccddea774a78d82ec1cbba3b4eecf671d40bfe9979a2dab4713c394eeb82c",
+            "ssf2re.15m": "b4aae8959e4849953480db9c41ede09a4d860b46250f340a5b7bf12becfcb41b",
+            "ssf2re.16m": "00c1c1c0270c13c735eb4586f58fdc48ad63a12b246a9d41e6ecd552992d3d6f",
+            "ssf2re.17m": "ed77cd7f8edfe16004525f65ac89afed921d6c9f454953594ede8735e9d11e4a",
+            "ssf2re.18m": "98ab85a3fa6f1e93f36e998915d7d2cbe78d6176e07be08afa7f47a3e9cd8086",
+            "ssf2re.19m": "da37e18d3467b208b203e8568039358a941cf7beeb6d56a15bc9302a8b484d1f",
+            "ssf2re.20m": "82f4500b4bde7b4ecad05efbbe98a154992f582b5663cae66e1dd77794723489",
+            "ssfj.05": "625b08ac9681f4b8ce30eec773446e27c5382e9cb9f6381778f20b5a35344929",
+            "ssfj.06b": "2a0faa6e3e67a3c64efb27f6e4d66a8d4418a540c527c668f06eaaedd4ee2ba5"
+          }
+        }
+      },
+      "platform": "fbneo",
+      "profile": "default",
+      "region": "us",
+      "variant": "default"
+    },
+    "default-hbmame": {
+      "destination_requirements": "Use emulator definitions matching this release.",
+      "inputs": [
+        "source-0f045013e1f0d04febe1",
+        "source-2a0faa6e3e67a3c64efb",
+        "source-34dfdb6be58a6358781c",
+        "source-40df56cf82388684ad81",
+        "source-44b4a66645a2a982e009",
+        "source-47de74f1d3b81ba07c47",
+        "source-524a25bcd153be24594d",
+        "source-54a738964d44cbdc1dac",
+        "source-5a8e27d8b7eb98e8fcc8",
+        "source-5db3d68b3088f7596618",
+        "source-625b08ac9681f4b8ce30",
+        "source-6500f8613d48f7e880e2",
+        "source-6666265d84da4a2b8155",
+        "source-6fb5bf9819d5fcab6d7a",
+        "source-70fc8a3da5305fd5e45f",
+        "source-85506ba91e4b3b85a994",
+        "source-a26e2fcb27e096cb3cd3",
+        "source-af4bec8b47825708070f",
+        "source-b16269e3c0be759bc2a5",
+        "source-be91c2bf1495964515af",
+        "source-c90642f04d64409110c5",
+        "source-d8c5071be774a43201e7",
+        "source-ec55ca6cb0ee39b28db5",
+        "source-f282956f6516ca544f1b"
+      ],
+      "native_variant": null,
+      "outputs": {
+        "roms/qsound.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+          }
+        },
+        "roms/ssf2re.zip": {
+          "members": {
+            "ssf.01": "be91c2bf1495964515af3cc648d0c17c2015262ef0ba7f915c7acaf254248340",
+            "ssf.q01": "5a8e27d8b7eb98e8fcc84927de55e12a5d5361f7ebeef71240cb7a9a02cce084",
+            "ssf.q02": "34dfdb6be58a6358781cdae7b898bbc814d513f50a795ec2609e64a350e0c10b",
+            "ssf.q03": "f282956f6516ca544f1b55fee5d4d76c2d6e80997072d3b7cb1060ba8dc949c5",
+            "ssf.q04": "47de74f1d3b81ba07c473d73e5fb24b43027627569ab2fa168ce0bfc87e24e71",
+            "ssf.q05": "85506ba91e4b3b85a99431bb4d6f286fa02ec197e1244b20b9666b342b391ef4",
+            "ssf.q06": "70fc8a3da5305fd5e45f64852c87684a9f79e1b021fcdc5e656b86fa85d3d72c",
+            "ssf.q07": "ec55ca6cb0ee39b28db5e3401dc18d4fe6aa8b24314023ae29c1c21c48ab246b",
+            "ssf.q08": "b16269e3c0be759bc2a545b309034357c5f567058a9b6e08afeb6be37a2f5d3c",
+            "ssf2j.key": "af4bec8b47825708070f8105341d044a327e2c6a30b4d5772ef96885d0f4ff78",
+            "ssf2re.03b": "6045c9c371eeb5baf36b9b2cfc41290b153914abae3ae38b99fe763bc133e477",
+            "ssf2re.04a": "5cbad2a4890b7954bbf75924d5aa0120bb9d2d481c908730f5371f1626970cef",
+            "ssf2re.07": "3e739f8dd06f3c39a87af58f76db867795b7125872b6be3d49e8c33096f6faff",
+            "ssf2re.13m": "13859eade42523126075abe12d24711a783694dfefba9ab9b2ac29a9bd071b47",
+            "ssf2re.14m": "f6dccddea774a78d82ec1cbba3b4eecf671d40bfe9979a2dab4713c394eeb82c",
+            "ssf2re.15m": "b4aae8959e4849953480db9c41ede09a4d860b46250f340a5b7bf12becfcb41b",
+            "ssf2re.16m": "00c1c1c0270c13c735eb4586f58fdc48ad63a12b246a9d41e6ecd552992d3d6f",
+            "ssf2re.17m": "ed77cd7f8edfe16004525f65ac89afed921d6c9f454953594ede8735e9d11e4a",
+            "ssf2re.18m": "98ab85a3fa6f1e93f36e998915d7d2cbe78d6176e07be08afa7f47a3e9cd8086",
+            "ssf2re.19m": "da37e18d3467b208b203e8568039358a941cf7beeb6d56a15bc9302a8b484d1f",
+            "ssf2re.20m": "82f4500b4bde7b4ecad05efbbe98a154992f582b5663cae66e1dd77794723489",
+            "ssfj.05": "625b08ac9681f4b8ce30eec773446e27c5382e9cb9f6381778f20b5a35344929",
+            "ssfj.06b": "2a0faa6e3e67a3c64efb27f6e4d66a8d4418a540c527c668f06eaaedd4ee2ba5"
+          }
+        }
+      },
+      "platform": "hbmame",
+      "profile": "default",
+      "region": "us",
+      "variant": "default"
+    },
+    "default-mame": {
+      "destination_requirements": "Use emulator definitions matching this release.",
+      "inputs": [
+        "source-0f045013e1f0d04febe1",
+        "source-2a0faa6e3e67a3c64efb",
+        "source-34dfdb6be58a6358781c",
+        "source-40df56cf82388684ad81",
+        "source-44b4a66645a2a982e009",
+        "source-47de74f1d3b81ba07c47",
+        "source-524a25bcd153be24594d",
+        "source-54a738964d44cbdc1dac",
+        "source-5a8e27d8b7eb98e8fcc8",
+        "source-5db3d68b3088f7596618",
+        "source-625b08ac9681f4b8ce30",
+        "source-6500f8613d48f7e880e2",
+        "source-6666265d84da4a2b8155",
+        "source-6fb5bf9819d5fcab6d7a",
+        "source-70fc8a3da5305fd5e45f",
+        "source-85506ba91e4b3b85a994",
+        "source-a26e2fcb27e096cb3cd3",
+        "source-af4bec8b47825708070f",
+        "source-b16269e3c0be759bc2a5",
+        "source-be91c2bf1495964515af",
+        "source-c90642f04d64409110c5",
+        "source-d8c5071be774a43201e7",
+        "source-ec55ca6cb0ee39b28db5",
+        "source-f282956f6516ca544f1b"
+      ],
+      "native_variant": null,
+      "outputs": {
+        "roms/qsound.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+          }
+        },
+        "roms/ssf2j.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+            "ssf.01": "be91c2bf1495964515af3cc648d0c17c2015262ef0ba7f915c7acaf254248340",
+            "ssf.13m": "13859eade42523126075abe12d24711a783694dfefba9ab9b2ac29a9bd071b47",
+            "ssf.14m": "f6dccddea774a78d82ec1cbba3b4eecf671d40bfe9979a2dab4713c394eeb82c",
+            "ssf.15m": "b4aae8959e4849953480db9c41ede09a4d860b46250f340a5b7bf12becfcb41b",
+            "ssf.16m": "00c1c1c0270c13c735eb4586f58fdc48ad63a12b246a9d41e6ecd552992d3d6f",
+            "ssf.17m": "ed77cd7f8edfe16004525f65ac89afed921d6c9f454953594ede8735e9d11e4a",
+            "ssf.18m": "98ab85a3fa6f1e93f36e998915d7d2cbe78d6176e07be08afa7f47a3e9cd8086",
+            "ssf.19m": "da37e18d3467b208b203e8568039358a941cf7beeb6d56a15bc9302a8b484d1f",
+            "ssf.20m": "82f4500b4bde7b4ecad05efbbe98a154992f582b5663cae66e1dd77794723489",
+            "ssf.q01": "5a8e27d8b7eb98e8fcc84927de55e12a5d5361f7ebeef71240cb7a9a02cce084",
+            "ssf.q02": "34dfdb6be58a6358781cdae7b898bbc814d513f50a795ec2609e64a350e0c10b",
+            "ssf.q03": "f282956f6516ca544f1b55fee5d4d76c2d6e80997072d3b7cb1060ba8dc949c5",
+            "ssf.q04": "47de74f1d3b81ba07c473d73e5fb24b43027627569ab2fa168ce0bfc87e24e71",
+            "ssf.q05": "85506ba91e4b3b85a99431bb4d6f286fa02ec197e1244b20b9666b342b391ef4",
+            "ssf.q06": "70fc8a3da5305fd5e45f64852c87684a9f79e1b021fcdc5e656b86fa85d3d72c",
+            "ssf.q07": "ec55ca6cb0ee39b28db5e3401dc18d4fe6aa8b24314023ae29c1c21c48ab246b",
+            "ssf.q08": "b16269e3c0be759bc2a545b309034357c5f567058a9b6e08afeb6be37a2f5d3c",
+            "ssf2j.key": "af4bec8b47825708070f8105341d044a327e2c6a30b4d5772ef96885d0f4ff78",
+            "ssfj.03b": "6045c9c371eeb5baf36b9b2cfc41290b153914abae3ae38b99fe763bc133e477",
+            "ssfj.04a": "5cbad2a4890b7954bbf75924d5aa0120bb9d2d481c908730f5371f1626970cef",
+            "ssfj.05": "625b08ac9681f4b8ce30eec773446e27c5382e9cb9f6381778f20b5a35344929",
+            "ssfj.06b": "2a0faa6e3e67a3c64efb27f6e4d66a8d4418a540c527c668f06eaaedd4ee2ba5",
+            "ssfj.07": "3e739f8dd06f3c39a87af58f76db867795b7125872b6be3d49e8c33096f6faff"
+          }
+        }
+      },
+      "platform": "mame",
+      "profile": "ssf2-restoration-default",
+      "region": "us",
+      "variant": "default"
+    },
+    "default-mister": {
+      "destination_requirements": "Use the MiSTer core named by the included MRA.",
+      "inputs": [
+        "source-0f045013e1f0d04febe1",
+        "source-2a0faa6e3e67a3c64efb",
+        "source-34dfdb6be58a6358781c",
+        "source-40df56cf82388684ad81",
+        "source-44b4a66645a2a982e009",
+        "source-47de74f1d3b81ba07c47",
+        "source-524a25bcd153be24594d",
+        "source-54a738964d44cbdc1dac",
+        "source-5a8e27d8b7eb98e8fcc8",
+        "source-5db3d68b3088f7596618",
+        "source-625b08ac9681f4b8ce30",
+        "source-6500f8613d48f7e880e2",
+        "source-6666265d84da4a2b8155",
+        "source-6fb5bf9819d5fcab6d7a",
+        "source-70fc8a3da5305fd5e45f",
+        "source-85506ba91e4b3b85a994",
+        "source-a26e2fcb27e096cb3cd3",
+        "source-af4bec8b47825708070f",
+        "source-b16269e3c0be759bc2a5",
+        "source-be91c2bf1495964515af",
+        "source-c90642f04d64409110c5",
+        "source-d8c5071be774a43201e7",
+        "source-ec55ca6cb0ee39b28db5",
+        "source-f282956f6516ca544f1b"
+      ],
+      "native_variant": null,
+      "outputs": {
+        "_Arcade/_Arcade Patches/_Restorations/Super Street Fighter II (USA) [Restoration].mra": {
+          "sha256": "13b3650dff3addb30126f019bdc1cc748ce42b25078d5d8ec783f5012df8ef03"
+        },
+        "games/mame/ssf2j.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+            "ssf.01": "be91c2bf1495964515af3cc648d0c17c2015262ef0ba7f915c7acaf254248340",
+            "ssf.13m": "54a738964d44cbdc1dac3a1cb7dd400a35855bc815cb0fe02fc2db2833defc80",
+            "ssf.14m": "6500f8613d48f7e880e22afdd50d6695d9941cd782085e452d0beece9b2f9200",
+            "ssf.15m": "6666265d84da4a2b815545731d068736d1f4dc7fb088c23b167242adf71a48ca",
+            "ssf.16m": "44b4a66645a2a982e00961c24789bf18c01a8332ad0914940f707b78d9fae475",
+            "ssf.17m": "40df56cf82388684ad81242f393b8311460aa24f1e05fbb0aaf6a40610079811",
+            "ssf.18m": "5db3d68b3088f7596618f6adb9e879067b1a94eae619e340c98696e0a39dd99a",
+            "ssf.19m": "c90642f04d64409110c5a69f05db64b8ecddc61c2a41940104bf229ec1d4cdfa",
+            "ssf.20m": "0f045013e1f0d04febe1819d518516e67d8329ae8a1a5d0127babd283e5edb7b",
+            "ssf.q01": "5a8e27d8b7eb98e8fcc84927de55e12a5d5361f7ebeef71240cb7a9a02cce084",
+            "ssf.q02": "34dfdb6be58a6358781cdae7b898bbc814d513f50a795ec2609e64a350e0c10b",
+            "ssf.q03": "f282956f6516ca544f1b55fee5d4d76c2d6e80997072d3b7cb1060ba8dc949c5",
+            "ssf.q04": "47de74f1d3b81ba07c473d73e5fb24b43027627569ab2fa168ce0bfc87e24e71",
+            "ssf.q05": "85506ba91e4b3b85a99431bb4d6f286fa02ec197e1244b20b9666b342b391ef4",
+            "ssf.q06": "70fc8a3da5305fd5e45f64852c87684a9f79e1b021fcdc5e656b86fa85d3d72c",
+            "ssf.q07": "ec55ca6cb0ee39b28db5e3401dc18d4fe6aa8b24314023ae29c1c21c48ab246b",
+            "ssf.q08": "b16269e3c0be759bc2a545b309034357c5f567058a9b6e08afeb6be37a2f5d3c",
+            "ssf2j.key": "af4bec8b47825708070f8105341d044a327e2c6a30b4d5772ef96885d0f4ff78",
+            "ssfj.03b": "a26e2fcb27e096cb3cd3cded1c5a0f68fa7de9f88d515282ea62856383e95645",
+            "ssfj.04a": "d8c5071be774a43201e79fd4b3f9c96ec57203fc60c0555e4b75cc31552b4c03",
+            "ssfj.05": "625b08ac9681f4b8ce30eec773446e27c5382e9cb9f6381778f20b5a35344929",
+            "ssfj.06b": "2a0faa6e3e67a3c64efb27f6e4d66a8d4418a540c527c668f06eaaedd4ee2ba5",
+            "ssfj.07": "6fb5bf9819d5fcab6d7a3be3e50459b311f100d753c45ef82e00cd1aa9ecf994"
+          }
+        }
+      },
+      "platform": "mister",
+      "profile": "default",
+      "region": "us",
+      "variant": "default"
+    }
+  }
+}

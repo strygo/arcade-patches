@@ -3594,7 +3594,7 @@
       }
     },
     "ssf2-restoration": {
-      "current": "rc1",
+      "current": "rc2",
       "versions": {
         "rc1": {
           "current_revision": 1,
@@ -3635,6 +3635,51 @@
                   "name": "ssf2-restoration-rc1-mra.zip",
                   "sha256": "113d6fb48d867bb08e8a35f89d0247d93deee2605c0068d7ef886dbdc8a0cbdc",
                   "size": 35558
+                }
+              },
+              "kind": "rom"
+            }
+          }
+        },
+        "rc2": {
+          "current_revision": 1,
+          "date": "2026-12-02",
+          "files": {
+            "ips": {
+              "archive": "archive/849e83c73b78ea8901b83d51788a0d58bb094f76d87ce765058f75c3fbfb2b12/ssf2-restoration-rc2-ips.zip",
+              "name": "ssf2-restoration-rc2-ips.zip",
+              "sha256": "849e83c73b78ea8901b83d51788a0d58bb094f76d87ce765058f75c3fbfb2b12",
+              "size": 203179
+            },
+            "mra": {
+              "archive": "archive/a378df9c7d4f0a9dcef49deb53078e4f23ccbc13e93cf4f42c3745825f1c7230/ssf2-restoration-rc2-mra.zip",
+              "name": "ssf2-restoration-rc2-mra.zip",
+              "sha256": "a378df9c7d4f0a9dcef49deb53078e4f23ccbc13e93cf4f42c3745825f1c7230",
+              "size": 35605
+            }
+          },
+          "kind": "rom",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-02",
+              "files": {
+                "ips": {
+                  "archive": "archive/849e83c73b78ea8901b83d51788a0d58bb094f76d87ce765058f75c3fbfb2b12/ssf2-restoration-rc2-ips.zip",
+                  "name": "ssf2-restoration-rc2-ips.zip",
+                  "sha256": "849e83c73b78ea8901b83d51788a0d58bb094f76d87ce765058f75c3fbfb2b12",
+                  "size": 203179
+                },
+                "mra": {
+                  "archive": "archive/a378df9c7d4f0a9dcef49deb53078e4f23ccbc13e93cf4f42c3745825f1c7230/ssf2-restoration-rc2-mra.zip",
+                  "name": "ssf2-restoration-rc2-mra.zip",
+                  "sha256": "a378df9c7d4f0a9dcef49deb53078e4f23ccbc13e93cf4f42c3745825f1c7230",
+                  "size": 35605
                 }
               },
               "kind": "rom"
@@ -3838,7 +3883,7 @@
       }
     },
     "ssf2tb-restoration": {
-      "current": "rc1",
+      "current": "rc2",
       "versions": {
         "rc1": {
           "current_revision": 1,
@@ -3879,6 +3924,51 @@
                   "name": "ssf2tb-restoration-rc1-mra.zip",
                   "sha256": "ece0a296ed430c10ddec43c89b9e5edbeb3c3c5b41b92eefd88bec111f40ba0d",
                   "size": 35562
+                }
+              },
+              "kind": "rom"
+            }
+          }
+        },
+        "rc2": {
+          "current_revision": 1,
+          "date": "2026-12-02",
+          "files": {
+            "ips": {
+              "archive": "archive/826d8eaf3701cd19a1dd3382ea7b4ae186ed31d0d85f998580007a5875499cbb/ssf2tb-restoration-rc2-ips.zip",
+              "name": "ssf2tb-restoration-rc2-ips.zip",
+              "sha256": "826d8eaf3701cd19a1dd3382ea7b4ae186ed31d0d85f998580007a5875499cbb",
+              "size": 203354
+            },
+            "mra": {
+              "archive": "archive/6b2e4efe9068cb9c19419c4d993319fef081189530efbec82c9ea4e7f0fd68af/ssf2tb-restoration-rc2-mra.zip",
+              "name": "ssf2tb-restoration-rc2-mra.zip",
+              "sha256": "6b2e4efe9068cb9c19419c4d993319fef081189530efbec82c9ea4e7f0fd68af",
+              "size": 35607
+            }
+          },
+          "kind": "rom",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-02",
+              "files": {
+                "ips": {
+                  "archive": "archive/826d8eaf3701cd19a1dd3382ea7b4ae186ed31d0d85f998580007a5875499cbb/ssf2tb-restoration-rc2-ips.zip",
+                  "name": "ssf2tb-restoration-rc2-ips.zip",
+                  "sha256": "826d8eaf3701cd19a1dd3382ea7b4ae186ed31d0d85f998580007a5875499cbb",
+                  "size": 203354
+                },
+                "mra": {
+                  "archive": "archive/6b2e4efe9068cb9c19419c4d993319fef081189530efbec82c9ea4e7f0fd68af/ssf2tb-restoration-rc2-mra.zip",
+                  "name": "ssf2tb-restoration-rc2-mra.zip",
+                  "sha256": "6b2e4efe9068cb9c19419c4d993319fef081189530efbec82c9ea4e7f0fd68af",
+                  "size": 35607
                 }
               },
               "kind": "rom"
