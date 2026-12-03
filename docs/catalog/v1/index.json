@@ -5,6 +5,11 @@
       "size": 18050109,
       "url": "https://arcadepatches.com/downloads/archive/252109eed64da79d96c58c92d63dc1046b8faed0fe9e1eb002d834e9bcfe83ff/cps-plus-1.8-kit.zip"
     },
+    "cybots-ex-kit": {
+      "sha256": "87d30acbf79c7f96ed6d2fe34604ab713d2824b8405bb9a043be3f86a100e5f1",
+      "size": 81165831,
+      "url": "https://arcadepatches.com/downloads/archive/87d30acbf79c7f96ed6d2fe34604ab713d2824b8405bb9a043be3f86a100e5f1/cybots-ex-rc1-kit.zip"
+    },
     "cybots-restoration-kit": {
       "sha256": "5c3c387567880f6ccd64918112c13e79c5080d1da1e0267271ba2d20a3acc9c2",
       "size": 263664,
@@ -285,7 +290,7 @@
       "url": "https://arcadepatches.com/downloads/archive/110f342cc4a2e6f33fd9ef696a8aea4a7bcf6ed12325d36d61728e817f42e678/xmvsf-restoration-rc1-ips.zip"
     }
   },
-  "generation": 238,
+  "generation": 239,
   "launcher": {
     "url": "https://arcadepatches.com/arcadepatches/",
     "version": "0.1.9"
@@ -295,6 +300,10 @@
     "cps-plus": {
       "current": "cps-plus-1-8-r5",
       "title": "CPS+"
+    },
+    "cybots-ex": {
+      "current": "cybots-ex-rc1-r1",
+      "title": "Cyberbots EX"
     },
     "cybots-restoration": {
       "current": "cybots-restoration-rc1-r1",
@@ -448,6 +457,17 @@
       "game_version": "1.8",
       "kit": "cps-plus-kit",
       "kit_revision": 5
+    },
+    "cybots-ex-rc1-r1": {
+      "definition": {
+        "kind": "native-kit-v1",
+        "sha256": "2c056409795506941b1551425afca94b92daf418e6b562aa8651f987d811187a",
+        "size": 135796,
+        "url": "https://arcadepatches.com/catalog/v1/definitions/2c056409795506941b1551425afca94b92daf418e6b562aa8651f987d811187a.json"
+      },
+      "game_version": "rc1",
+      "kit": "cybots-ex-kit",
+      "kit_revision": 1
     },
     "cybots-restoration-rc1-r1": {
       "definition": {
