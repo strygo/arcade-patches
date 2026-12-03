@@ -89,7 +89,7 @@
 <h2>How it's distributed</h2>
 <p>Each build is put together on your own machine from files you already own.
 You need:</p>
-<ul><li>your own Final Fight CD disc for each build you make, as its .cue sheet, a CD .chd, or a .zip or .7z holding one: the USA disc for ffex2u, the Japan disc for ffex2j and ffex2r</li><li>your own arcade Final Fight romset: ffight, ffightu and ffightj (MAME 0.260-era, .zip or .7z)</li><li>your own arcade Street Fighter Alpha 3 romset, sfa3u, for the CPS-2 sound (and qsound, if your sfa3u leaves out the QSound firmware)</li></ul>
+<ul><li>your own Final Fight CD disc for each build you make, as its .cue sheet, a CD .chd, or a .zip or .7z holding one: the USA disc for ffex2u, the Japan disc (original or Rev A pressing) for ffex2j and ffex2r</li><li>your own arcade Final Fight romset: ffight, ffightu and ffightj (MAME 0.260-era, .zip or .7z)</li><li>your own arcade Street Fighter Alpha 3 romset, sfa3u, for the CPS-2 sound (and qsound, if your sfa3u leaves out the QSound firmware)</li></ul>
 <p>A small tool reads the cutscenes and soundtrack from your Final Fight CD discs, combines them with your arcade romsets, and writes out the finished MAME and HBMAME sets, the MiSTer files and the music packs. Give it either disc on its own to build just that disc&#x27;s builds.</p>
 <h3>The builds</h3>
 <table>
@@ -97,19 +97,19 @@ You need:</p>
 <tr><td>English restoration</td><td>Final Fight EX</td><td class="mono">ffex2r</td><td class="mono">ffex2r</td></tr><tr><td>USA</td><td>Final Fight EX</td><td class="mono">ffex2u</td><td class="mono">ffex2u</td></tr><tr><td>Japan</td><td>Final Fight EX</td><td class="mono">ffex2j</td><td class="mono">ffex2j</td></tr>
 </table>
 <h2>Download</h2>
-
+<p>Tools updated 2026-12-03. Game version unchanged.</p>
 <p><strong>FBNeo.</strong> The kit also writes the complete sets <code>ffex2j</code>, <code>ffex2r</code>, <code>ffex2u</code> under <code>out/fbneo/</code>, preserving their FBNeo ZIP and ROM filenames. Copy those ZIPs to your FBNeo ROM folder. Use an FBNeo version with definitions matching this game release. To build only these sets, add <code>--platform fbneo</code> to the build command.</p>
 
 <div class="download">
   <div class="kind">Reconstruction kit, rebuilds from your own disc + romset</div>
-  <div class="file"><a href="../downloads/final-fight-ex-cps2-rc4-kit.zip?v=149ca8b4a3">final-fight-ex-cps2-rc4-kit.zip</a>
-  (16.6 MB)</div>
-  <div class="hash">SHA-256: 149ca8b4a3a088a0a5dfb4aeff5466bdb07f73390e2baa771caa3bb3a26c34f8</div>
+  <div class="file"><a href="../downloads/final-fight-ex-cps2-rc4-kit.zip?v=606a731936">final-fight-ex-cps2-rc4-kit.zip</a>
+  (16.8 MB)</div>
+  <div class="hash">SHA-256: 606a73193697051d6f6d29880549e0236979d0dd110d767a1370638a0445a3fd</div>
 </div>
 <p>The kit is our reconstruction code and a short list of byte patches.
 Everything else is rebuilt on your machine from files you already own.</p>
 <h3>What you supply</h3>
-<ul><li>your own Final Fight CD disc for each build you make, as its .cue sheet, a CD .chd, or a .zip or .7z holding one: the USA disc for ffex2u, the Japan disc for ffex2j and ffex2r</li><li>your own arcade Final Fight romset: ffight, ffightu and ffightj (MAME 0.260-era, .zip or .7z)</li><li>your own arcade Street Fighter Alpha 3 romset, sfa3u, for the CPS-2 sound (and qsound, if your sfa3u leaves out the QSound firmware)</li></ul>
+<ul><li>your own Final Fight CD disc for each build you make, as its .cue sheet, a CD .chd, or a .zip or .7z holding one: the USA disc for ffex2u, the Japan disc (original or Rev A pressing) for ffex2j and ffex2r</li><li>your own arcade Final Fight romset: ffight, ffightu and ffightj (MAME 0.260-era, .zip or .7z)</li><li>your own arcade Street Fighter Alpha 3 romset, sfa3u, for the CPS-2 sound (and qsound, if your sfa3u leaves out the QSound firmware)</li></ul>
 <h2>Build or update</h2>
 <p>Extract the kit, open a terminal in its folder, and run:</p>
 <pre><code>python3 apply.py</code></pre>

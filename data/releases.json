@@ -458,14 +458,14 @@
       "current": "rc4",
       "versions": {
         "rc4": {
-          "current_revision": 9,
-          "date": "2026-11-11",
+          "current_revision": 10,
+          "date": "2026-12-03",
           "files": {
             "kit": {
-              "archive": "archive/d71f3789253adc5efa1f820ecbe102c7af4fc6f94e829a99f5f034cdb8e7d898/final-fight-ex-rc4-kit.zip",
+              "archive": "archive/b57c777938b16b879ad89c78c44064d201dde2503c3fa339335c866b911d20ce/final-fight-ex-rc4-kit.zip",
               "name": "final-fight-ex-rc4-kit.zip",
-              "sha256": "d71f3789253adc5efa1f820ecbe102c7af4fc6f94e829a99f5f034cdb8e7d898",
-              "size": 3484371
+              "sha256": "b57c777938b16b879ad89c78c44064d201dde2503c3fa339335c866b911d20ce",
+              "size": 3601866
             }
           },
           "game_contract_sha256": "4cda8fcd38c813071b64c4b5e528742584e86a5f2024ce76203ed063be8677b7",
@@ -495,9 +495,27 @@
               "date": "2026-11-11",
               "reason": "tooling update",
               "revision": 9
+            },
+            {
+              "date": "2026-12-03",
+              "reason": "tooling update",
+              "revision": 10
             }
           ],
           "revisions": {
+            "10": {
+              "date": "2026-12-03",
+              "files": {
+                "kit": {
+                  "archive": "archive/b57c777938b16b879ad89c78c44064d201dde2503c3fa339335c866b911d20ce/final-fight-ex-rc4-kit.zip",
+                  "name": "final-fight-ex-rc4-kit.zip",
+                  "sha256": "b57c777938b16b879ad89c78c44064d201dde2503c3fa339335c866b911d20ce",
+                  "size": 3601866
+                }
+              },
+              "game_contract_sha256": "4cda8fcd38c813071b64c4b5e528742584e86a5f2024ce76203ed063be8677b7",
+              "kind": "kit"
+            },
             "4": {
               "date": "2026-11-08",
               "files": {
@@ -680,21 +698,27 @@
           }
         },
         "rc4": {
-          "current_revision": 1,
-          "date": "2026-11-14",
+          "current_revision": 2,
+          "date": "2026-12-03",
           "files": {
             "kit": {
-              "archive": "archive/149ca8b4a3a088a0a5dfb4aeff5466bdb07f73390e2baa771caa3bb3a26c34f8/final-fight-ex-cps2-rc4-kit.zip",
+              "archive": "archive/606a73193697051d6f6d29880549e0236979d0dd110d767a1370638a0445a3fd/final-fight-ex-cps2-rc4-kit.zip",
               "name": "final-fight-ex-cps2-rc4-kit.zip",
-              "sha256": "149ca8b4a3a088a0a5dfb4aeff5466bdb07f73390e2baa771caa3bb3a26c34f8",
-              "size": 17397853
+              "sha256": "606a73193697051d6f6d29880549e0236979d0dd110d767a1370638a0445a3fd",
+              "size": 17572295
             }
           },
+          "game_contract_sha256": "b072b1d1a57d1ef52a40e02f25ca9b97cf8fa800b333068d228360d45378aec8",
           "kind": "kit",
           "promotions": [
             {
               "reason": "migration",
               "revision": 1
+            },
+            {
+              "date": "2026-12-03",
+              "reason": "tooling update",
+              "revision": 2
             }
           ],
           "revisions": {
@@ -708,6 +732,19 @@
                   "size": 17397853
                 }
               },
+              "kind": "kit"
+            },
+            "2": {
+              "date": "2026-12-03",
+              "files": {
+                "kit": {
+                  "archive": "archive/606a73193697051d6f6d29880549e0236979d0dd110d767a1370638a0445a3fd/final-fight-ex-cps2-rc4-kit.zip",
+                  "name": "final-fight-ex-cps2-rc4-kit.zip",
+                  "sha256": "606a73193697051d6f6d29880549e0236979d0dd110d767a1370638a0445a3fd",
+                  "size": 17572295
+                }
+              },
+              "game_contract_sha256": "b072b1d1a57d1ef52a40e02f25ca9b97cf8fa800b333068d228360d45378aec8",
               "kind": "kit"
             }
           }
