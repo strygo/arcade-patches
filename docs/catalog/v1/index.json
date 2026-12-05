@@ -15,6 +15,11 @@
       "size": 263664,
       "url": "https://arcadepatches.com/downloads/archive/5c3c387567880f6ccd64918112c13e79c5080d1da1e0267271ba2d20a3acc9c2/cybots-restoration-rc1-ips.zip"
     },
+    "dstlk-ex-kit": {
+      "sha256": "68868afba7a8a82cd4f1a21a3c4ebeb6d14bc50c4e2d406a217be9f3b5e89e90",
+      "size": 14288374,
+      "url": "https://arcadepatches.com/downloads/archive/68868afba7a8a82cd4f1a21a3c4ebeb6d14bc50c4e2d406a217be9f3b5e89e90/dstlk-ex-rc1-ips.zip"
+    },
     "dstlk-restoration-kit": {
       "sha256": "ea9d99fbf4e8a5e795141903b66bfad25aa788d8e494eab6f01727eed93dc4d6",
       "size": 204602,
@@ -290,7 +295,7 @@
       "url": "https://arcadepatches.com/downloads/archive/110f342cc4a2e6f33fd9ef696a8aea4a7bcf6ed12325d36d61728e817f42e678/xmvsf-restoration-rc1-ips.zip"
     }
   },
-  "generation": 243,
+  "generation": 244,
   "launcher": {
     "url": "https://arcadepatches.com/arcadepatches/",
     "version": "0.1.9"
@@ -308,6 +313,10 @@
     "cybots-restoration": {
       "current": "cybots-restoration-rc1-r1",
       "title": "Cyberbots: Fullmetal Madness \u00b7 English restoration"
+    },
+    "dstlk-ex": {
+      "current": "dstlk-ex-rc1-r1",
+      "title": "Darkstalkers: The Night Warriors EX \u00b7 Enhanced version"
     },
     "dstlk-restoration": {
       "current": "dstlk-restoration-rc2-r1",
@@ -478,6 +487,17 @@
       },
       "game_version": "rc1",
       "kit": "cybots-restoration-kit",
+      "kit_revision": 1
+    },
+    "dstlk-ex-rc1-r1": {
+      "definition": {
+        "kind": "native-kit-v1",
+        "sha256": "fd925e13b854f44c21a41b3c74e5b86af94e13c533a2772f60878151d2988a4d",
+        "size": 62859,
+        "url": "https://arcadepatches.com/catalog/v1/definitions/fd925e13b854f44c21a41b3c74e5b86af94e13c533a2772f60878151d2988a4d.json"
+      },
+      "game_version": "rc1",
+      "kit": "dstlk-ex-kit",
       "kit_revision": 1
     },
     "dstlk-restoration-rc2-r1": {

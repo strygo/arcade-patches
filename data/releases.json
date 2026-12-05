@@ -221,6 +221,56 @@
         }
       }
     },
+    "dstlk-ex": {
+      "current": "rc1",
+      "versions": {
+        "rc1": {
+          "current_revision": 1,
+          "date": "2026-12-04",
+          "files": {
+            "ips": {
+              "archive": "archive/68868afba7a8a82cd4f1a21a3c4ebeb6d14bc50c4e2d406a217be9f3b5e89e90/dstlk-ex-rc1-ips.zip",
+              "name": "dstlk-ex-rc1-ips.zip",
+              "sha256": "68868afba7a8a82cd4f1a21a3c4ebeb6d14bc50c4e2d406a217be9f3b5e89e90",
+              "size": 14288374
+            },
+            "mra": {
+              "archive": "archive/e452bc96c20a1e3087572dc552501fb5724913170c5d606b69567d1b2d71c3c4/dstlk-ex-rc1-mra.zip",
+              "name": "dstlk-ex-rc1-mra.zip",
+              "sha256": "e452bc96c20a1e3087572dc552501fb5724913170c5d606b69567d1b2d71c3c4",
+              "size": 7953282
+            }
+          },
+          "kind": "rom",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-04",
+              "files": {
+                "ips": {
+                  "archive": "archive/68868afba7a8a82cd4f1a21a3c4ebeb6d14bc50c4e2d406a217be9f3b5e89e90/dstlk-ex-rc1-ips.zip",
+                  "name": "dstlk-ex-rc1-ips.zip",
+                  "sha256": "68868afba7a8a82cd4f1a21a3c4ebeb6d14bc50c4e2d406a217be9f3b5e89e90",
+                  "size": 14288374
+                },
+                "mra": {
+                  "archive": "archive/e452bc96c20a1e3087572dc552501fb5724913170c5d606b69567d1b2d71c3c4/dstlk-ex-rc1-mra.zip",
+                  "name": "dstlk-ex-rc1-mra.zip",
+                  "sha256": "e452bc96c20a1e3087572dc552501fb5724913170c5d606b69567d1b2d71c3c4",
+                  "size": 7953282
+                }
+              },
+              "kind": "rom"
+            }
+          }
+        }
+      }
+    },
     "dstlk-restoration": {
       "current": "rc2",
       "versions": {
