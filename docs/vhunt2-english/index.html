@@ -49,8 +49,8 @@
 <a class="back" href="../">&larr; All patches</a>
 <h1>Night Warriors 2</h1>
 <p class="subtitle">English translation</p>
-<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc3</span><span class="badge plain">Capcom CPS-2</span></div>
-<dl class="meta"><dt>Game</dt><dd>Vampire Hunter 2: Darkstalkers Revenge (Japan 970929)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>MAME set</dt><dd>vhunt2</dd><dt>Version</dt><dd>rc3</dd><dt>Updated</dt><dd>2026-10-11</dd></dl>
+<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc4</span><span class="badge plain">Capcom CPS-2</span></div>
+<dl class="meta"><dt>Game</dt><dd>Vampire Hunter 2: Darkstalkers Revenge (Japan 970929)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>MAME set</dt><dd>vhunt2</dd><dt>Version</dt><dd>rc4</dd><dt>Updated</dt><dd>2026-12-07</dd></dl>
 <h2>Screenshots</h2>
 <figure class="shot"><div class="pair"><div><p class="label">Original</p><img src="../img/vhunt2-english/00_before.png?v=47220f1d02" alt="Original: Title screen. The arcade-native Night Warriors 2 logo, completed from the unused Western title path in the original ROM."></div><div><p class="label">Patched</p><img src="../img/vhunt2-english/00_after.png?v=787780b268" alt="Patched: Title screen. The arcade-native Night Warriors 2 logo, completed from the unused Western title path in the original ROM."></div></div><figcaption>Title screen. The arcade-native Night Warriors 2 logo, completed from the unused Western title path in the original ROM.</figcaption></figure>
 <figure class="shot"><div class="pair"><div><p class="label">Original</p><img src="../img/vhunt2-english/01_before.png?v=98a91a89c5" alt="Original: Character select. Phobos becomes Huitzil, his official Western name."></div><div><p class="label">Patched</p><img src="../img/vhunt2-english/01_after.png?v=d308e7e99e" alt="Patched: Character select. Phobos becomes Huitzil, his official Western name."></div></div><figcaption>Character select. Phobos becomes Huitzil, his official Western name.</figcaption></figure>
@@ -73,18 +73,18 @@
 <li>Oboro Bishamon&#x27;s win plays his own victory music, as intended</li>
 </ul>
 <h2>Downloads</h2>
-<p>Tools updated 2026-11-10. Game version unchanged.</p>
+
 <div class="download">
   <div class="kind">Patch kit for MAME, HBMAME, FBNeo, MiSTer and original hardware</div>
-  <div class="file"><a href="../downloads/vhunt2-english-rc3-ips.zip?v=ad581d594e">vhunt2-english-rc3-ips.zip</a>
-  (189 KB)</div>
-  <div class="hash">SHA-256: ad581d594e928884d0c32071a468c9a7ab8cd7ef784b46e5ba72b5a2a9da4836</div>
+  <div class="file"><a href="../downloads/vhunt2-english-rc4-ips.zip?v=4bc0832197">vhunt2-english-rc4-ips.zip</a>
+  (178 KB)</div>
+  <div class="hash">SHA-256: 4bc0832197aa3867b871d8215987703ad1eba97b6a26b278d7eb6d6f5697be24</div>
 </div>
 <div class="download">
   <div class="kind">MiSTer MRA only</div>
-  <div class="file"><a href="../downloads/vhunt2-english-rc3-mra.zip?v=f60e70bcd3">vhunt2-english-rc3-mra.zip</a>
-  (20 KB)</div>
-  <div class="hash">SHA-256: f60e70bcd3da58eaf43c9c84fd33fe384775dbacfb159d5e49806f9a4ed542fb</div>
+  <div class="file"><a href="../downloads/vhunt2-english-rc4-mra.zip?v=a0d5a66e91">vhunt2-english-rc4-mra.zip</a>
+  (23 KB)</div>
+  <div class="hash">SHA-256: a0d5a66e91a54df23e7d75b778fe6efc4a3f3453af6b6e3017f84770764e1ae0</div>
 </div>
 <p>You need your own dump of <strong>Vampire Hunter 2: Darkstalkers Revenge (Japan 970929)</strong> as the MAME
 set <code>vhunt2.zip</code>.
@@ -98,7 +98,7 @@ The kit remembers your choices and prepares required helpers and Python packages
 privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
 for the files to copy. Run the same command again to update.</p>
 <p>For MiSTer only, the separate MRA download can be used with your stock ROMs. The guided kit builds complete platform folders.</p><details><summary>Advanced command-line reference</summary><h2>How to apply</h2>
-<pre><code>unzip vhunt2-english-rc3-ips.zip -d vhunt2-patch
+<pre><code>unzip vhunt2-english-rc4-ips.zip -d vhunt2-patch
 cd vhunt2-patch
 python3 apply.py /path/to/vhunt2.zip --out-dir out</code></pre>
 <p>The script checks every file against the checksums below, applies the patches,
@@ -134,16 +134,19 @@ The MiSTer-only download holds the same MRAs, ready to copy.</p>
 <tr><td class="mono">vh2.15m</td><td>4.0 MB</td><td class="mono">4e40de66</td><td class="mono">c204240e</td></tr>
 <tr><td class="mono">vh2.17m</td><td>4.0 MB</td><td class="mono">b31d00c9</td><td class="mono">d07037e5</td></tr>
 <tr><td class="mono">vh2.19m</td><td>4.0 MB</td><td class="mono">149be3ab</td><td class="mono">6cc239ff</td></tr>
-<tr><td class="mono">vh2j.03a</td><td>512 KB</td><td class="mono">9ae8f186</td><td class="mono">1d20cdec</td></tr>
-<tr><td class="mono">vh2j.04a</td><td>512 KB</td><td class="mono">e2fabf53</td><td class="mono">15206969</td></tr>
+<tr><td class="mono">vh2j.03a</td><td>512 KB</td><td class="mono">9ae8f186</td><td class="mono">ab14a9a1</td></tr>
+<tr><td class="mono">vh2j.04a</td><td>512 KB</td><td class="mono">e2fabf53</td><td class="mono">767452c0</td></tr>
 <tr><td class="mono">vh2j.08</td><td>512 KB</td><td class="mono">ac873dff</td><td class="mono">be9d8a6c</td></tr>
 </table></details>
 <h3>Darksoft CPS-2</h3>
 <p>The kit can build Darksoft CPS-2 flash files. Build them with <code>--platform darksoft --out-dir out</code>, then copy the selected game folder from <code>out/darksoft/games/</code> to the card's <code>games/</code> folder. Keep its flash files, key and NAME together. Follow the kit readme for build choices.</p>
 <h2 id="history">Release history</h2>
+<h3>rc4 (2026-12-07)</h3><ul>
+<li>Win quotes, ending pages and the final-battle dialogue use natural letter spacing instead of fixed-width cells, so lines are tidier and easier to read.</li>
+<li>The service menu&#x27;s MEMORY CHECK passes: PROGRAM ROM 1 no longer shows NG.</li>
+</ul>
 <h3>rc3 (2026-10-11)</h3><ul>
 <li>Win quotes now break across their two lines at natural points instead of splitting phrases.</li>
-<li>The set has new checksums, so rebuild it with the rc3 kit.</li>
 </ul>
 <h3>rc2 (2026-09-17)</h3><ul>
 <li>The translation now uses Capcom&#x27;s official Darkstalkers 3 English wherever it was accurate to the Japanese, and the rest has been refined to match Capcom&#x27;s style.</li>
