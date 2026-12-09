@@ -49,8 +49,8 @@
 <a class="back" href="../">&larr; All patches</a>
 <h1>Night Warriors 2 Arrange</h1>
 <p class="subtitle">Arcade backport</p>
-<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc5</span><span class="badge plain">Capcom CPS-2 with the CPS+ core</span></div>
-<dl class="meta"><dt>Game</dt><dd>Vampire Hunter 2 Arrange (2005 PlayStation 2 Vampire: Darkstalkers Collection)</dd><dt>Hardware</dt><dd>Capcom CPS-2 with the CPS+ core</dd><dt>Version</dt><dd>rc5</dd><dt>Updated</dt><dd>2026-11-14</dd></dl>
+<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc6</span><span class="badge plain">Capcom CPS-2 with the CPS+ core</span></div>
+<dl class="meta"><dt>Game</dt><dd>Vampire Hunter 2 Arrange (2005 PlayStation 2 Vampire: Darkstalkers Collection)</dd><dt>Hardware</dt><dd>Capcom CPS-2 with the CPS+ core</dd><dt>Version</dt><dd>rc6</dd><dt>Updated</dt><dd>2026-12-07</dd></dl>
 <h2>The two builds</h2>
 <div class="build-gallery"><figure class="build"><img src="../img/vhunt2-arrange/title_us.png?v=cc4a5cd4ec" alt="Night Warriors 2 Arrange (USA) title screen"><figcaption><strong>Night Warriors 2 Arrange</strong><br>USA · <code>vhunt2s02</code></figcaption></figure><figure class="build"><img src="../img/vhunt2-arrange/title_jp.png?v=be34fced08" alt="Vampire Hunter 2 Arrange (Japan) title screen"><figcaption><strong>Vampire Hunter 2 Arrange</strong><br>Japan · <code>vhunt2s03</code></figcaption></figure></div>
 <h2>About</h2>
@@ -88,14 +88,14 @@ You need:</p>
 <tr><td>USA</td><td>Night Warriors 2 Arrange</td><td class="mono">vhunt2s02</td><td class="mono">vhunt2aru</td></tr><tr><td>Japan</td><td>Vampire Hunter 2 Arrange</td><td class="mono">vhunt2s03</td><td class="mono">vhunt2arj</td></tr>
 </table>
 <h2>Download</h2>
-<p>Tools updated 2026-11-17. Game version unchanged.</p>
+
 <p><strong>FBNeo.</strong> The kit also writes the complete sets <code>vhunt2aru</code>, <code>vhunt2arj</code> under <code>out/fbneo/</code>, preserving their FBNeo ZIP and ROM filenames. Copy those ZIPs to your FBNeo ROM folder. Use an FBNeo version with definitions matching this game release. To build only these sets, add <code>--platform fbneo</code> to the build command.</p>
 
 <div class="download">
   <div class="kind">Reconstruction kit, rebuilds from your own disc + romset</div>
-  <div class="file"><a href="../downloads/vhunt2-arrange-rc5-kit.zip?v=7d75c4acca">vhunt2-arrange-rc5-kit.zip</a>
+  <div class="file"><a href="../downloads/vhunt2-arrange-rc6-kit.zip?v=c625f13ff4">vhunt2-arrange-rc6-kit.zip</a>
   (2.0 MB)</div>
-  <div class="hash">SHA-256: 7d75c4acca793241be069cefc561085ab3f195d1b5bcaae8ac7b13cb4a69f4f1</div>
+  <div class="hash">SHA-256: c625f13ff497f44cf0224f811d2361d09f4cae85af2cb08a1fcc660f589b3e54</div>
 </div>
 <p>The kit is our reconstruction code and a short list of byte patches.
 Everything else is rebuilt on your machine from files you already own.</p>
@@ -110,13 +110,18 @@ The kit remembers your choices and prepares required helpers and Python packages
 privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
 for the files to copy. Run the same command again to update.</p>
 <details><summary>Advanced command-line reference</summary><h2>How to build</h2>
-<pre><code>unzip vhunt2-arrange-rc5-kit.zip -d vhunt2-arrange
+<pre><code>unzip vhunt2-arrange-rc6-kit.zip -d vhunt2-arrange
 cd vhunt2-arrange
 python3 apply.py --iso &quot;Vampire Darkstalkers Collection.iso&quot; \
                  --rompath roms --out-dir out</code></pre>
 </details>
 
 <h2 id="history">Release history</h2>
+<h3>rc6 (2026-12-07)</h3><ul>
+<li>Fixed a rare crash that could reset the game during one of Anakaris’s victory poses.</li>
+<li>English win quotes and story text use natural letter spacing instead of fixed-width cells, so lines are tidier and easier to read.</li>
+<li>Dee now takes normal damage; he had been using Morrigan’s defense values.</li>
+</ul>
 <h3>rc5 (2026-11-14)</h3><ul>
 <li>Small presentation fixes: corrected the English names above the health bars for Lord Raptor during Dark Force and Jon Talbain&#x27;s dark form, and restored the Concrete Cave cats&#x27; reactions to EX moves.</li>
 </ul>
