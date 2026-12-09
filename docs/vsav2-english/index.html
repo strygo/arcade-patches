@@ -49,8 +49,8 @@
 <a class="back" href="../">&larr; All patches</a>
 <h1>Vampire Savior 2</h1>
 <p class="subtitle">English translation</p>
-<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc3</span><span class="badge plain">Capcom CPS-2</span></div>
-<dl class="meta"><dt>Game</dt><dd>Vampire Savior 2: The Lord of Vampire (Japan 970913)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>MAME set</dt><dd>vsav2</dd><dt>Version</dt><dd>rc3</dd><dt>Updated</dt><dd>2026-10-11</dd></dl>
+<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc4</span><span class="badge plain">Capcom CPS-2</span></div>
+<dl class="meta"><dt>Game</dt><dd>Vampire Savior 2: The Lord of Vampire (Japan 970913)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>MAME set</dt><dd>vsav2</dd><dt>Version</dt><dd>rc4</dd><dt>Updated</dt><dd>2026-12-07</dd></dl>
 <h2>Screenshots</h2>
 <figure class="shot single"><img src="../img/vsav2-english/05_single.png?v=13a589a2f9" alt="The title art is intentionally unchanged. The official U.S. arcade release of the previous game also used Vampire Savior branding."><figcaption>The title art is intentionally unchanged. The official U.S. arcade release of the previous game also used Vampire Savior branding.</figcaption></figure>
 <figure class="shot"><div class="pair"><div><p class="label">Original</p><img src="../img/vsav2-english/00_before.png?v=ed6dc0dd7c" alt="Original: Character select. Lei-Lei becomes Hsien-Ko."></div><div><p class="label">Patched</p><img src="../img/vsav2-english/00_after.png?v=02db57d613" alt="Patched: Character select. Lei-Lei becomes Hsien-Ko."></div></div><figcaption>Character select. Lei-Lei becomes Hsien-Ko.</figcaption></figure>
@@ -73,18 +73,18 @@
 <li>Oboro Bishamon&#x27;s win plays his own victory music, as intended</li>
 </ul>
 <h2>Downloads</h2>
-<p>Tools updated 2026-11-10. Game version unchanged.</p>
+
 <div class="download">
   <div class="kind">Patch kit for MAME, HBMAME, FBNeo, MiSTer and original hardware</div>
-  <div class="file"><a href="../downloads/vsav2-english-rc3-ips.zip?v=9ebff2421b">vsav2-english-rc3-ips.zip</a>
-  (192 KB)</div>
-  <div class="hash">SHA-256: 9ebff2421bd7c4c143387a510e0256bcb4593ffa881d4afd79d31fd85c954f9e</div>
+  <div class="file"><a href="../downloads/vsav2-english-rc4-ips.zip?v=a5a0f18970">vsav2-english-rc4-ips.zip</a>
+  (181 KB)</div>
+  <div class="hash">SHA-256: a5a0f18970d0e4327cb62f99d74c3ec7f1fd214d2b8d5232fd4e27b58916b663</div>
 </div>
 <div class="download">
   <div class="kind">MiSTer MRA only</div>
-  <div class="file"><a href="../downloads/vsav2-english-rc3-mra.zip?v=a266b7693a">vsav2-english-rc3-mra.zip</a>
-  (21 KB)</div>
-  <div class="hash">SHA-256: a266b7693a9a8445609b8438e799a4b01c6a14bb24f5d23e5578c61ebb5cd0c8</div>
+  <div class="file"><a href="../downloads/vsav2-english-rc4-mra.zip?v=6af5e50ffa">vsav2-english-rc4-mra.zip</a>
+  (25 KB)</div>
+  <div class="hash">SHA-256: 6af5e50ffa3ee04a400dc9e97e0769d87a1be5af6db46aecf5953b5afcba064f</div>
 </div>
 <p>You need your own dump of <strong>Vampire Savior 2: The Lord of Vampire (Japan 970913)</strong> as the MAME
 set <code>vsav2.zip</code>.
@@ -98,7 +98,7 @@ The kit remembers your choices and prepares required helpers and Python packages
 privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
 for the files to copy. Run the same command again to update.</p>
 <p>For MiSTer only, the separate MRA download can be used with your stock ROMs. The guided kit builds complete platform folders.</p><details><summary>Advanced command-line reference</summary><h2>How to apply</h2>
-<pre><code>unzip vsav2-english-rc3-ips.zip -d vsav2-patch
+<pre><code>unzip vsav2-english-rc4-ips.zip -d vsav2-patch
 cd vsav2-patch
 python3 apply.py /path/to/vsav2.zip --out-dir out</code></pre>
 <p>The script checks every file against the checksums below, applies the patches,
@@ -134,16 +134,19 @@ The MiSTer-only download holds the same MRAs, ready to copy.</p>
 <tr><td class="mono">vs2.15m</td><td>4.0 MB</td><td class="mono">a20f58af</td><td class="mono">2e4ba2c7</td></tr>
 <tr><td class="mono">vs2.17m</td><td>4.0 MB</td><td class="mono">39db59ad</td><td class="mono">5ab66e81</td></tr>
 <tr><td class="mono">vs2.19m</td><td>4.0 MB</td><td class="mono">00c763a7</td><td class="mono">789eb9f3</td></tr>
-<tr><td class="mono">vs2j.03</td><td>512 KB</td><td class="mono">89fd86b4</td><td class="mono">5181d5a3</td></tr>
-<tr><td class="mono">vs2j.04</td><td>512 KB</td><td class="mono">107c091b</td><td class="mono">5ef14412</td></tr>
+<tr><td class="mono">vs2j.03</td><td>512 KB</td><td class="mono">89fd86b4</td><td class="mono">44d0aadf</td></tr>
+<tr><td class="mono">vs2j.04</td><td>512 KB</td><td class="mono">107c091b</td><td class="mono">b34fe51b</td></tr>
 <tr><td class="mono">vs2j.08</td><td>512 KB</td><td class="mono">2018c120</td><td class="mono">cb8b85c6</td></tr>
 </table></details>
 <h3>Darksoft CPS-2</h3>
 <p>The kit can build Darksoft CPS-2 flash files. Build them with <code>--platform darksoft --out-dir out</code>, then copy the selected game folder from <code>out/darksoft/games/</code> to the card's <code>games/</code> folder. Keep its flash files, key and NAME together. Follow the kit readme for build choices.</p>
 <h2 id="history">Release history</h2>
+<h3>rc4 (2026-12-07)</h3><ul>
+<li>Win quotes, ending pages and the final-battle dialogue use natural letter spacing instead of fixed-width cells, so lines are tidier and easier to read.</li>
+<li>The service menu&#x27;s MEMORY CHECK passes: PROGRAM ROM 1 no longer shows NG.</li>
+</ul>
 <h3>rc3 (2026-10-11)</h3><ul>
 <li>Win quotes now break across their two lines at natural points instead of splitting phrases.</li>
-<li>The set has new checksums, so rebuild it with the rc3 kit.</li>
 </ul>
 <h3>rc2 (2026-09-17)</h3><ul>
 <li>The translation now uses Capcom&#x27;s official Darkstalkers 3 English wherever it was accurate to the Japanese, and the rest has been refined to match Capcom&#x27;s style.</li>
