@@ -49,8 +49,8 @@
 <a class="back" href="../">&larr; All patches</a>
 <h1>Vampire Savior</h1>
 <p class="subtitle">English restoration</p>
-<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc2</span><span class="badge plain">Capcom CPS-2</span></div>
-<dl class="meta"><dt>Game</dt><dd>Vampire Savior: The Lord of Vampire (Japan 970519)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>MAME set</dt><dd>vsavj</dd><dt>Version</dt><dd>rc2</dd><dt>Updated</dt><dd>2026-10-11</dd></dl>
+<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc3</span><span class="badge plain">Capcom CPS-2</span></div>
+<dl class="meta"><dt>Game</dt><dd>Vampire Savior: The Lord of Vampire (Japan 970519)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>MAME set</dt><dd>vsavj</dd><dt>Version</dt><dd>rc3</dd><dt>Updated</dt><dd>2026-12-07</dd></dl>
 <h2>Screenshots</h2>
 <figure class="shot single"><img src="../img/vsav-restoration/title.png?v=c888149637" alt="Title screen."><figcaption>Title screen.</figcaption></figure>
 <figure class="shot"><div class="pair"><div><p class="label">US version</p><img src="../img/vsav-restoration/00_before.png?v=46613a0b35" alt="US version: Forever Torment&#x27;s blood is green in the US version. It&#x27;s red again, as in Japan."></div><div><p class="label">English Restoration</p><img src="../img/vsav-restoration/00_after.png?v=9e07e55ee3" alt="English Restoration: Forever Torment&#x27;s blood is green in the US version. It&#x27;s red again, as in Japan."></div></div><figcaption>Forever Torment&#x27;s blood is green in the US version. It&#x27;s red again, as in Japan.</figcaption></figure>
@@ -83,18 +83,18 @@
 something this one still doesn't, whether a line of text, a scene, a screen or a small detail,
 please <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">let us know</a>. Anything you find goes into the next release.</p>
 <h2>Downloads</h2>
-<p>Tools updated 2026-11-10. Game version unchanged.</p>
+
 <div class="download">
   <div class="kind">Patch kit for MAME, HBMAME, FBNeo, MiSTer and original hardware</div>
-  <div class="file"><a href="../downloads/vsav-restoration-rc2-ips.zip?v=cb60237216">vsav-restoration-rc2-ips.zip</a>
-  (214 KB)</div>
-  <div class="hash">SHA-256: cb60237216f1951abf1ceb7b6a5df3ee0db1d2e360626a70a758bd10130717c5</div>
+  <div class="file"><a href="../downloads/vsav-restoration-rc3-ips.zip?v=c12569e56e">vsav-restoration-rc3-ips.zip</a>
+  (198 KB)</div>
+  <div class="hash">SHA-256: c12569e56ef812081cd02e8102ae3bf824b70a2e5a8bb45e486802e1818141a3</div>
 </div>
 <div class="download">
   <div class="kind">MiSTer MRA only</div>
-  <div class="file"><a href="../downloads/vsav-restoration-rc2-mra.zip?v=4d7c0463a6">vsav-restoration-rc2-mra.zip</a>
+  <div class="file"><a href="../downloads/vsav-restoration-rc3-mra.zip?v=0298a03246">vsav-restoration-rc3-mra.zip</a>
   (35 KB)</div>
-  <div class="hash">SHA-256: 4d7c0463a697bb68ff23166fe561a18ed85efffce77bd46f8cc32575ac14bdb7</div>
+  <div class="hash">SHA-256: 0298a0324694c82a982c433f344ab9920df482231dc793a20d118c0215bd658a</div>
 </div>
 <p>You need your own dump of <strong>Vampire Savior: The Lord of Vampire (Japan 970519)</strong> as the MAME
 set <code>vsavj.zip</code>.
@@ -108,7 +108,7 @@ The kit remembers your choices and prepares required helpers and Python packages
 privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
 for the files to copy. Run the same command again to update.</p>
 <p>For MiSTer only, the separate MRA download can be used with your stock ROMs. The guided kit builds complete platform folders.</p><details><summary>Advanced command-line reference</summary><h2>How to apply</h2>
-<pre><code>unzip vsav-restoration-rc2-ips.zip -d vsavj-patch
+<pre><code>unzip vsav-restoration-rc3-ips.zip -d vsavj-patch
 cd vsavj-patch
 python3 apply.py /path/to/vsavj.zip --out-dir out</code></pre>
 <p>The script checks every file against the checksums below, applies the patches,
@@ -144,16 +144,21 @@ The MiSTer-only download holds the same MRAs, ready to copy.</p>
 <tr><td class="mono">vm3.15m</td><td>4.0 MB</td><td class="mono">dd1e7d4e</td><td class="mono">7c4ed97c</td></tr>
 <tr><td class="mono">vm3.17m</td><td>4.0 MB</td><td class="mono">6b89445e</td><td class="mono">05295327</td></tr>
 <tr><td class="mono">vm3.19m</td><td>4.0 MB</td><td class="mono">3830fdc7</td><td class="mono">e90b3fee</td></tr>
-<tr><td class="mono">vm3j.03d</td><td>512 KB</td><td class="mono">2a2e74a4</td><td class="mono">87184d16</td></tr>
-<tr><td class="mono">vm3j.04d</td><td>512 KB</td><td class="mono">1c2427bc</td><td class="mono">c623f797</td></tr>
+<tr><td class="mono">vm3j.03d</td><td>512 KB</td><td class="mono">2a2e74a4</td><td class="mono">c772cfba</td></tr>
+<tr><td class="mono">vm3j.04d</td><td>512 KB</td><td class="mono">1c2427bc</td><td class="mono">5d6ee266</td></tr>
 <tr><td class="mono">vm3j.07b</td><td>512 KB</td><td class="mono">a38aaae7</td><td class="mono">b3cbf9a8</td></tr>
+<tr><td class="mono">vm3j.10b</td><td>512 KB</td><td class="mono">434518e9</td><td class="mono">4532db22</td></tr>
 </table></details>
 <h3>Darksoft CPS-2</h3>
 <p>The kit can build Darksoft CPS-2 flash files. Build them with <code>--platform darksoft --out-dir out</code>, then copy the selected game folder from <code>out/darksoft/games/</code> to the card's <code>games/</code> folder. Keep its flash files, key and NAME together. Follow the kit readme for build choices.</p>
 <h2 id="history">Release history</h2>
+<h3>rc3 (2026-12-07)</h3><ul>
+<li>Win quotes, ending pages and the final-battle dialogue use natural letter spacing instead of fixed-width cells, so lines are tidier and easier to read.</li>
+<li>The letterbox bars in the attract intro are true black instead of dark gray on MiSTer.</li>
+<li>The service menu&#x27;s MEMORY CHECK passes: PROGRAM ROM 1 no longer shows NG.</li>
+</ul>
 <h3>rc2 (2026-10-11)</h3><ul>
 <li>Win quotes now break across their two lines at natural points instead of splitting phrases.</li>
-<li>The sets have new checksums, so rebuild them with the rc2 kit.</li>
 </ul>
 <h3>rc1 (2026-09-22)</h3><ul>
 <li>First public release.</li>
