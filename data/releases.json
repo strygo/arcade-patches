@@ -221,6 +221,65 @@
         }
       }
     },
+    "darkstalkers-chronicle-ex": {
+      "current": "rc1",
+      "versions": {
+        "rc1": {
+          "additive_output": "fbneo",
+          "current_revision": 2,
+          "date": "2026-12-09",
+          "files": {
+            "kit": {
+              "archive": "archive/0c613c14075b37dd86930a25a9831e6967548467f36e29316b8203deda910da6/darkstalkers-chronicle-ex-rc1-kit.zip",
+              "name": "darkstalkers-chronicle-ex-rc1-kit.zip",
+              "sha256": "0c613c14075b37dd86930a25a9831e6967548467f36e29316b8203deda910da6",
+              "size": 8442330
+            }
+          },
+          "game_contract_sha256": "241d7927a38f110a15dda891dbc44a99e8dd47bf2fafe45c9d203ee87e9deb49",
+          "kind": "kit",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            },
+            {
+              "date": "2026-12-09",
+              "reason": "tooling update",
+              "revision": 2
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-08",
+              "files": {
+                "kit": {
+                  "archive": "archive/42a3a50b0567604e6d07f855e7a3baa4212d8f170a601fa15c2114f33824fd16/darkstalkers-chronicle-ex-rc1-kit.zip",
+                  "name": "darkstalkers-chronicle-ex-rc1-kit.zip",
+                  "sha256": "42a3a50b0567604e6d07f855e7a3baa4212d8f170a601fa15c2114f33824fd16",
+                  "size": 8375451
+                }
+              },
+              "kind": "kit"
+            },
+            "2": {
+              "additive_output": "fbneo",
+              "date": "2026-12-09",
+              "files": {
+                "kit": {
+                  "archive": "archive/0c613c14075b37dd86930a25a9831e6967548467f36e29316b8203deda910da6/darkstalkers-chronicle-ex-rc1-kit.zip",
+                  "name": "darkstalkers-chronicle-ex-rc1-kit.zip",
+                  "sha256": "0c613c14075b37dd86930a25a9831e6967548467f36e29316b8203deda910da6",
+                  "size": 8442330
+                }
+              },
+              "game_contract_sha256": "241d7927a38f110a15dda891dbc44a99e8dd47bf2fafe45c9d203ee87e9deb49",
+              "kind": "kit"
+            }
+          }
+        }
+      }
+    },
     "dstlk-ex": {
       "current": "rc1",
       "versions": {
@@ -4409,7 +4468,7 @@
       }
     },
     "vhunt2-arrange": {
-      "current": "rc5",
+      "current": "rc6",
       "versions": {
         "rc4": {
           "current_revision": 5,
@@ -4552,11 +4611,44 @@
               "kind": "kit"
             }
           }
+        },
+        "rc6": {
+          "current_revision": 1,
+          "date": "2026-12-07",
+          "files": {
+            "kit": {
+              "archive": "archive/c625f13ff497f44cf0224f811d2361d09f4cae85af2cb08a1fcc660f589b3e54/vhunt2-arrange-rc6-kit.zip",
+              "name": "vhunt2-arrange-rc6-kit.zip",
+              "sha256": "c625f13ff497f44cf0224f811d2361d09f4cae85af2cb08a1fcc660f589b3e54",
+              "size": 2089862
+            }
+          },
+          "kind": "kit",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-07",
+              "files": {
+                "kit": {
+                  "archive": "archive/c625f13ff497f44cf0224f811d2361d09f4cae85af2cb08a1fcc660f589b3e54/vhunt2-arrange-rc6-kit.zip",
+                  "name": "vhunt2-arrange-rc6-kit.zip",
+                  "sha256": "c625f13ff497f44cf0224f811d2361d09f4cae85af2cb08a1fcc660f589b3e54",
+                  "size": 2089862
+                }
+              },
+              "kind": "kit"
+            }
+          }
         }
       }
     },
     "vhunt2-english": {
-      "current": "rc3",
+      "current": "rc4",
       "versions": {
         "rc3": {
           "additive_output": "fbneo",
@@ -4756,11 +4848,56 @@
               "kind": "rom"
             }
           }
+        },
+        "rc4": {
+          "current_revision": 1,
+          "date": "2026-12-07",
+          "files": {
+            "ips": {
+              "archive": "archive/4bc0832197aa3867b871d8215987703ad1eba97b6a26b278d7eb6d6f5697be24/vhunt2-english-rc4-ips.zip",
+              "name": "vhunt2-english-rc4-ips.zip",
+              "sha256": "4bc0832197aa3867b871d8215987703ad1eba97b6a26b278d7eb6d6f5697be24",
+              "size": 182483
+            },
+            "mra": {
+              "archive": "archive/a0d5a66e91a54df23e7d75b778fe6efc4a3f3453af6b6e3017f84770764e1ae0/vhunt2-english-rc4-mra.zip",
+              "name": "vhunt2-english-rc4-mra.zip",
+              "sha256": "a0d5a66e91a54df23e7d75b778fe6efc4a3f3453af6b6e3017f84770764e1ae0",
+              "size": 24028
+            }
+          },
+          "kind": "rom",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-07",
+              "files": {
+                "ips": {
+                  "archive": "archive/4bc0832197aa3867b871d8215987703ad1eba97b6a26b278d7eb6d6f5697be24/vhunt2-english-rc4-ips.zip",
+                  "name": "vhunt2-english-rc4-ips.zip",
+                  "sha256": "4bc0832197aa3867b871d8215987703ad1eba97b6a26b278d7eb6d6f5697be24",
+                  "size": 182483
+                },
+                "mra": {
+                  "archive": "archive/a0d5a66e91a54df23e7d75b778fe6efc4a3f3453af6b6e3017f84770764e1ae0/vhunt2-english-rc4-mra.zip",
+                  "name": "vhunt2-english-rc4-mra.zip",
+                  "sha256": "a0d5a66e91a54df23e7d75b778fe6efc4a3f3453af6b6e3017f84770764e1ae0",
+                  "size": 24028
+                }
+              },
+              "kind": "rom"
+            }
+          }
         }
       }
     },
     "vsav-arrange": {
-      "current": "rc6",
+      "current": "rc7",
       "versions": {
         "rc5": {
           "current_revision": 5,
@@ -4903,11 +5040,44 @@
               "kind": "kit"
             }
           }
+        },
+        "rc7": {
+          "current_revision": 1,
+          "date": "2026-12-07",
+          "files": {
+            "kit": {
+              "archive": "archive/835512314e1e60f4d31f221633d398dc4cd30ff4fdae4a9af62a044e3f4bf4cb/vsav-arrange-rc7-kit.zip",
+              "name": "vsav-arrange-rc7-kit.zip",
+              "sha256": "835512314e1e60f4d31f221633d398dc4cd30ff4fdae4a9af62a044e3f4bf4cb",
+              "size": 2391403
+            }
+          },
+          "kind": "kit",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-07",
+              "files": {
+                "kit": {
+                  "archive": "archive/835512314e1e60f4d31f221633d398dc4cd30ff4fdae4a9af62a044e3f4bf4cb/vsav-arrange-rc7-kit.zip",
+                  "name": "vsav-arrange-rc7-kit.zip",
+                  "sha256": "835512314e1e60f4d31f221633d398dc4cd30ff4fdae4a9af62a044e3f4bf4cb",
+                  "size": 2391403
+                }
+              },
+              "kind": "kit"
+            }
+          }
         }
       }
     },
     "vsav-restoration": {
-      "current": "rc2",
+      "current": "rc3",
       "versions": {
         "rc2": {
           "additive_output": "fbneo",
@@ -5107,11 +5277,56 @@
               "kind": "rom"
             }
           }
+        },
+        "rc3": {
+          "current_revision": 1,
+          "date": "2026-12-07",
+          "files": {
+            "ips": {
+              "archive": "archive/c12569e56ef812081cd02e8102ae3bf824b70a2e5a8bb45e486802e1818141a3/vsav-restoration-rc3-ips.zip",
+              "name": "vsav-restoration-rc3-ips.zip",
+              "sha256": "c12569e56ef812081cd02e8102ae3bf824b70a2e5a8bb45e486802e1818141a3",
+              "size": 203028
+            },
+            "mra": {
+              "archive": "archive/0298a0324694c82a982c433f344ab9920df482231dc793a20d118c0215bd658a/vsav-restoration-rc3-mra.zip",
+              "name": "vsav-restoration-rc3-mra.zip",
+              "sha256": "0298a0324694c82a982c433f344ab9920df482231dc793a20d118c0215bd658a",
+              "size": 35922
+            }
+          },
+          "kind": "rom",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-07",
+              "files": {
+                "ips": {
+                  "archive": "archive/c12569e56ef812081cd02e8102ae3bf824b70a2e5a8bb45e486802e1818141a3/vsav-restoration-rc3-ips.zip",
+                  "name": "vsav-restoration-rc3-ips.zip",
+                  "sha256": "c12569e56ef812081cd02e8102ae3bf824b70a2e5a8bb45e486802e1818141a3",
+                  "size": 203028
+                },
+                "mra": {
+                  "archive": "archive/0298a0324694c82a982c433f344ab9920df482231dc793a20d118c0215bd658a/vsav-restoration-rc3-mra.zip",
+                  "name": "vsav-restoration-rc3-mra.zip",
+                  "sha256": "0298a0324694c82a982c433f344ab9920df482231dc793a20d118c0215bd658a",
+                  "size": 35922
+                }
+              },
+              "kind": "rom"
+            }
+          }
         }
       }
     },
     "vsav2-arrange": {
-      "current": "rc5",
+      "current": "rc6",
       "versions": {
         "rc4": {
           "current_revision": 5,
@@ -5254,11 +5469,44 @@
               "kind": "kit"
             }
           }
+        },
+        "rc6": {
+          "current_revision": 1,
+          "date": "2026-12-07",
+          "files": {
+            "kit": {
+              "archive": "archive/cabe6f668a685cf70f7302e7da84e392731514c8506efff06ba4a029706d4870/vsav2-arrange-rc6-kit.zip",
+              "name": "vsav2-arrange-rc6-kit.zip",
+              "sha256": "cabe6f668a685cf70f7302e7da84e392731514c8506efff06ba4a029706d4870",
+              "size": 2009101
+            }
+          },
+          "kind": "kit",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-07",
+              "files": {
+                "kit": {
+                  "archive": "archive/cabe6f668a685cf70f7302e7da84e392731514c8506efff06ba4a029706d4870/vsav2-arrange-rc6-kit.zip",
+                  "name": "vsav2-arrange-rc6-kit.zip",
+                  "sha256": "cabe6f668a685cf70f7302e7da84e392731514c8506efff06ba4a029706d4870",
+                  "size": 2009101
+                }
+              },
+              "kind": "kit"
+            }
+          }
         }
       }
     },
     "vsav2-english": {
-      "current": "rc3",
+      "current": "rc4",
       "versions": {
         "rc3": {
           "additive_output": "fbneo",
@@ -5455,6 +5703,51 @@
                 }
               },
               "game_contract_sha256": "bb3ad3e385204cf7be9b0a63a3947e3b17afc1fb23d4190ef5c0143f61d69345",
+              "kind": "rom"
+            }
+          }
+        },
+        "rc4": {
+          "current_revision": 1,
+          "date": "2026-12-07",
+          "files": {
+            "ips": {
+              "archive": "archive/a5a0f18970d0e4327cb62f99d74c3ec7f1fd214d2b8d5232fd4e27b58916b663/vsav2-english-rc4-ips.zip",
+              "name": "vsav2-english-rc4-ips.zip",
+              "sha256": "a5a0f18970d0e4327cb62f99d74c3ec7f1fd214d2b8d5232fd4e27b58916b663",
+              "size": 184911
+            },
+            "mra": {
+              "archive": "archive/6af5e50ffa3ee04a400dc9e97e0769d87a1be5af6db46aecf5953b5afcba064f/vsav2-english-rc4-mra.zip",
+              "name": "vsav2-english-rc4-mra.zip",
+              "sha256": "6af5e50ffa3ee04a400dc9e97e0769d87a1be5af6db46aecf5953b5afcba064f",
+              "size": 25407
+            }
+          },
+          "kind": "rom",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-07",
+              "files": {
+                "ips": {
+                  "archive": "archive/a5a0f18970d0e4327cb62f99d74c3ec7f1fd214d2b8d5232fd4e27b58916b663/vsav2-english-rc4-ips.zip",
+                  "name": "vsav2-english-rc4-ips.zip",
+                  "sha256": "a5a0f18970d0e4327cb62f99d74c3ec7f1fd214d2b8d5232fd4e27b58916b663",
+                  "size": 184911
+                },
+                "mra": {
+                  "archive": "archive/6af5e50ffa3ee04a400dc9e97e0769d87a1be5af6db46aecf5953b5afcba064f/vsav2-english-rc4-mra.zip",
+                  "name": "vsav2-english-rc4-mra.zip",
+                  "sha256": "6af5e50ffa3ee04a400dc9e97e0769d87a1be5af6db46aecf5953b5afcba064f",
+                  "size": 25407
+                }
+              },
               "kind": "rom"
             }
           }
