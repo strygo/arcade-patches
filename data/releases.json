@@ -2853,7 +2853,7 @@
       }
     },
     "sfa3-double-upper-cps2": {
-      "current": "rc1",
+      "current": "rc2",
       "versions": {
         "rc1": {
           "current_revision": 2,
@@ -2906,6 +2906,39 @@
               "game_contract_sha256": "0051c0627a74ae2cd191e6c5f4c6cdaf5f541c19b4df4e553612755353892c19",
               "kind": "kit",
               "removed_output": "peer"
+            }
+          }
+        },
+        "rc2": {
+          "current_revision": 1,
+          "date": "2026-12-10",
+          "files": {
+            "kit": {
+              "archive": "archive/4479f11e30834215e24b7af53dc144f77a1a71db31083c8fb5c941c5543ebc19/sfa3-double-upper-cps2-rc2-kit.zip",
+              "name": "sfa3-double-upper-cps2-rc2-kit.zip",
+              "sha256": "4479f11e30834215e24b7af53dc144f77a1a71db31083c8fb5c941c5543ebc19",
+              "size": 15630246
+            }
+          },
+          "kind": "kit",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-10",
+              "files": {
+                "kit": {
+                  "archive": "archive/4479f11e30834215e24b7af53dc144f77a1a71db31083c8fb5c941c5543ebc19/sfa3-double-upper-cps2-rc2-kit.zip",
+                  "name": "sfa3-double-upper-cps2-rc2-kit.zip",
+                  "sha256": "4479f11e30834215e24b7af53dc144f77a1a71db31083c8fb5c941c5543ebc19",
+                  "size": 15630246
+                }
+              },
+              "kind": "kit"
             }
           }
         }
@@ -3113,7 +3146,7 @@
       }
     },
     "sfa3-upper-cps2": {
-      "current": "rc4",
+      "current": "rc5",
       "versions": {
         "rc1": {
           "current_revision": 7,
@@ -3317,6 +3350,39 @@
                   "name": "sfa3-upper-cps2-rc4-kit.zip",
                   "sha256": "fc461b289ae950fa1187bcd44886b014687a518a45922c2d97422065333e5b66",
                   "size": 5423092
+                }
+              },
+              "kind": "kit"
+            }
+          }
+        },
+        "rc5": {
+          "current_revision": 1,
+          "date": "2026-12-10",
+          "files": {
+            "kit": {
+              "archive": "archive/147e9dac27c1c13bf85276c062d20e033a5fc86890724f4700c185d61cb6641d/sfa3-upper-cps2-rc5-kit.zip",
+              "name": "sfa3-upper-cps2-rc5-kit.zip",
+              "sha256": "147e9dac27c1c13bf85276c062d20e033a5fc86890724f4700c185d61cb6641d",
+              "size": 5450241
+            }
+          },
+          "kind": "kit",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-10",
+              "files": {
+                "kit": {
+                  "archive": "archive/147e9dac27c1c13bf85276c062d20e033a5fc86890724f4700c185d61cb6641d/sfa3-upper-cps2-rc5-kit.zip",
+                  "name": "sfa3-upper-cps2-rc5-kit.zip",
+                  "sha256": "147e9dac27c1c13bf85276c062d20e033a5fc86890724f4700c185d61cb6641d",
+                  "size": 5450241
                 }
               },
               "kind": "kit"
