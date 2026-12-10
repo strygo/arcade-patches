@@ -49,8 +49,8 @@
 <a class="back" href="../">&larr; All patches</a>
 <h1>Street Fighter Alpha 3 Upper (CPS-2)</h1>
 <p class="subtitle">Arcade backport</p>
-<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc4</span><span class="badge plain">Capcom CPS-2 with the CPS+ core</span></div>
-<dl class="meta"><dt>Game</dt><dd>Street Fighter Alpha / Zero 3 Upper</dd><dt>Hardware</dt><dd>Capcom CPS-2 with the CPS+ core</dd><dt>MAME set</dt><dd>sfa3up / sfz3up</dd><dt>Version</dt><dd>rc4</dd><dt>Updated</dt><dd>2026-11-28</dd></dl>
+<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc5</span><span class="badge plain">Capcom CPS-2 with the CPS+ core</span></div>
+<dl class="meta"><dt>Game</dt><dd>Street Fighter Alpha / Zero 3 Upper</dd><dt>Hardware</dt><dd>Capcom CPS-2 with the CPS+ core</dd><dt>MAME set</dt><dd>sfa3up / sfz3up</dd><dt>Version</dt><dd>rc5</dd><dt>Updated</dt><dd>2026-12-10</dd></dl>
 <h2>Screenshots</h2>
 <figure class="shot"><div class="pair"><div><p class="label">Japan</p><img src="../img/sfa3-upper-cps2/00_before.png?v=17b2838b3c" alt="Japan: The Japanese and USA title screens."></div><div><p class="label">USA</p><img src="../img/sfa3-upper-cps2/00_after.png?v=27e52e9a04" alt="USA: The Japanese and USA title screens."></div></div><figcaption>The Japanese and USA title screens.</figcaption></figure>
 <figure class="shot single"><img src="../img/sfa3-upper-cps2/01_single.png?v=1df8513514" alt="Choose from the expanded Upper roster."><figcaption>Choose from the expanded Upper roster.</figcaption></figure>
@@ -73,9 +73,9 @@
 
 <div class="download">
   <div class="kind">Reconstruction kit, rebuilds from your own disc + romset</div>
-  <div class="file"><a href="../downloads/sfa3-upper-cps2-rc4-kit.zip?v=fc461b289a">sfa3-upper-cps2-rc4-kit.zip</a>
+  <div class="file"><a href="../downloads/sfa3-upper-cps2-rc5-kit.zip?v=147e9dac27">sfa3-upper-cps2-rc5-kit.zip</a>
   (5.2 MB)</div>
-  <div class="hash">SHA-256: fc461b289ae950fa1187bcd44886b014687a518a45922c2d97422065333e5b66</div>
+  <div class="hash">SHA-256: 147e9dac27c1c13bf85276c062d20e033a5fc86890724f4700c185d61cb6641d</div>
 </div>
 <p>The kit is our reconstruction code and a short list of byte patches.
 Everything else is rebuilt on your machine from files you already own.</p>
@@ -90,12 +90,24 @@ The kit remembers your choices and prepares required helpers and Python packages
 privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
 for the files to copy. Run the same command again to update.</p>
 <details><summary>Advanced command-line reference</summary><h2>How to build</h2>
-<pre><code>unzip sfa3-upper-cps2-rc4-kit.zip -d sfa3-upper-cps2
+<pre><code>unzip sfa3-upper-cps2-rc5-kit.zip -d sfa3-upper-cps2
 cd sfa3-upper-cps2
 python3 apply.py --rompath /path/to/roms --ps2-us /path/to/us.chd --ps2-jp /path/to/jp.chd --naomi-chd /path/to/gdl-0002.chd --naomi-pic /path/to/sfz3ugd.zip --chdman /path/to/chdman --work /external/fresh-work --out-dir /external/fresh-output</code></pre>
 </details>
 
 <h2 id="history">Release history</h2>
+<h3>rc5 (2026-12-10)</h3><ul>
+<li>Every ending now rolls the Upper staff credits from the NAOMI version, followed by the original Alpha 3 staff.</li>
+<li>Fixed Fei Long’s three-punch and three-kick throws showing broken graphics against a grounded opponent.</li>
+<li>Shin M. Bison (hold Start and press punch or kick on M. Bison) now spends his whole super gauge on a super combo, as in the NAOMI original.</li>
+<li>Life bars take the NAOMI version’s ISM colors.</li>
+<li>The select cursor wraps from one edge of the grid to the other, as in the NAOMI original.</li>
+<li>Busy fights slow down less often.</li>
+<li>Fixed garbled graphics and text on Karin’s ship and other added stages in the attract demo.</li>
+<li>After losing on one of the added stages, the select, versus and map screens show their own background instead of black or garbled graphics.</li>
+<li>Fixed the title logo flashing over the score ranking after entering initials.</li>
+<li>Ending scenes fade without pausing the action, and hit sparks on Guile’s, Fei Long’s and Dee Jay’s basic moves appear in the right place.</li>
+</ul>
 <h3>rc4 (2026-11-28)</h3><ul>
 <li>The hidden Dramatic Battle and Survival modes work with the added fighters: each gets the right partner, face and name, the partner’s name no longer flickers, and finishing no longer freezes or resets the game.</li>
 <li>Guile’s, Fei Long’s, Dee Jay’s and T. Hawk’s stage themes are newly arranged from the NAOMI music and sound closer to the original.</li>
