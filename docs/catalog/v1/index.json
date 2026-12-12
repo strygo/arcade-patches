@@ -70,15 +70,20 @@
       "size": 1871958,
       "url": "https://arcadepatches.com/downloads/archive/f05ce199a59c82cebffd989a374aa4b3b3ea05b5b185404df41e32640de5dead/ng-plus-1.1-kit.zip"
     },
+    "nwarr-ex-kit": {
+      "sha256": "a3d91d760302827e594b107d1f806d294120519b5dae1e0fb9145660f9a5bcf3",
+      "size": 456731,
+      "url": "https://arcadepatches.com/downloads/archive/a3d91d760302827e594b107d1f806d294120519b5dae1e0fb9145660f9a5bcf3/nwarr-ex-rc1-kit.zip"
+    },
     "nwarr-restoration-kit": {
       "sha256": "d9b1b423c268f5f757ee7b49609c458951bb2330d6f813b30781078cc1d184c5",
       "size": 241791,
       "url": "https://arcadepatches.com/downloads/archive/d9b1b423c268f5f757ee7b49609c458951bb2330d6f813b30781078cc1d184c5/nwarr-restoration-rc2-ips.zip"
     },
     "sfa-ex-kit": {
-      "sha256": "5b22da1effd45c2f43f8e2e85a18bab3a9c207e5e8a2e57bade98a33f125e554",
-      "size": 1223518,
-      "url": "https://arcadepatches.com/downloads/archive/5b22da1effd45c2f43f8e2e85a18bab3a9c207e5e8a2e57bade98a33f125e554/sfa-ex-rc4-ips.zip"
+      "sha256": "8bd1967abbfa7823dffd25dd0ea410e1036e48045c153529ea531417b079cd02",
+      "size": 1264051,
+      "url": "https://arcadepatches.com/downloads/archive/8bd1967abbfa7823dffd25dd0ea410e1036e48045c153529ea531417b079cd02/sfa-ex-rc5-ips.zip"
     },
     "sfa-restoration-kit": {
       "sha256": "144371cb701f1b0d7a0dcf0cb492f39677083856f5834b79de30341512d8cddf",
@@ -86,14 +91,14 @@
       "url": "https://arcadepatches.com/downloads/archive/144371cb701f1b0d7a0dcf0cb492f39677083856f5834b79de30341512d8cddf/sfa-restoration-rc2-ips.zip"
     },
     "sfa2-ex-kit": {
-      "sha256": "88b9e922932ad6d4ccab534397363ce6d140f1fe3015030998fa92a72cb54a29",
-      "size": 1151452,
-      "url": "https://arcadepatches.com/downloads/archive/88b9e922932ad6d4ccab534397363ce6d140f1fe3015030998fa92a72cb54a29/sfa2-ex-rc5-kit.zip"
+      "sha256": "461ab652cd60efddb5dfa85eacc50bb2251c9018abdf7b3d35159ee2073f2809",
+      "size": 1168392,
+      "url": "https://arcadepatches.com/downloads/archive/461ab652cd60efddb5dfa85eacc50bb2251c9018abdf7b3d35159ee2073f2809/sfa2-ex-rc6-kit.zip"
     },
     "sfa2-gold-kit": {
-      "sha256": "a9d5504e92a3c07d1e214aed1564d55da4cf9b07f8e6abd94fcd7813e72b2cd8",
-      "size": 1780905,
-      "url": "https://arcadepatches.com/downloads/archive/a9d5504e92a3c07d1e214aed1564d55da4cf9b07f8e6abd94fcd7813e72b2cd8/sfa2-gold-rc9-kit.zip"
+      "sha256": "d2f086bf69949df76af5d6ee66e58016217b9cea7e23b2318f5f837a5cd34f95",
+      "size": 1798697,
+      "url": "https://arcadepatches.com/downloads/archive/d2f086bf69949df76af5d6ee66e58016217b9cea7e23b2318f5f837a5cd34f95/sfa2-gold-rc10-kit.zip"
     },
     "sfa2-restoration-kit": {
       "sha256": "d9861af77468248d2d153a15ef96a5aaf6b11e76f485194db32ee9d8f683fd9e",
@@ -300,7 +305,7 @@
       "url": "https://arcadepatches.com/downloads/archive/110f342cc4a2e6f33fd9ef696a8aea4a7bcf6ed12325d36d61728e817f42e678/xmvsf-restoration-rc1-ips.zip"
     }
   },
-  "generation": 254,
+  "generation": 258,
   "launcher": {
     "url": "https://arcadepatches.com/arcadepatches/",
     "version": "0.1.9"
@@ -363,12 +368,16 @@
       "current": "ng-plus-1-1-r8",
       "title": "NG+"
     },
+    "nwarr-ex": {
+      "current": "nwarr-ex-rc1-r1",
+      "title": "Night Warriors: Darkstalkers' Revenge EX"
+    },
     "nwarr-restoration": {
       "current": "nwarr-restoration-rc2-r1",
       "title": "Night Warriors: Darkstalkers' Revenge"
     },
     "sfa-ex": {
-      "current": "sfa-ex-rc4-r1",
+      "current": "sfa-ex-rc5-r1",
       "title": "Street Fighter Alpha EX"
     },
     "sfa-restoration": {
@@ -376,11 +385,11 @@
       "title": "Street Fighter Alpha: Warriors' Dreams"
     },
     "sfa2-ex": {
-      "current": "sfa2-ex-rc5-r1",
+      "current": "sfa2-ex-rc6-r1",
       "title": "Street Fighter Alpha 2 EX"
     },
     "sfa2-gold": {
-      "current": "sfa2-gold-rc9-r3",
+      "current": "sfa2-gold-rc10-r1",
       "title": "Street Fighter Alpha 2 Gold"
     },
     "sfa2-restoration": {
@@ -619,6 +628,17 @@
       "kit": "ng-plus-kit",
       "kit_revision": 8
     },
+    "nwarr-ex-rc1-r1": {
+      "definition": {
+        "kind": "native-kit-v1",
+        "sha256": "97e28f97623b126657bbe7bc77ff30f62e3fa7d6ca580bd4033fecb2cb3601c3",
+        "size": 103592,
+        "url": "https://arcadepatches.com/catalog/v1/definitions/97e28f97623b126657bbe7bc77ff30f62e3fa7d6ca580bd4033fecb2cb3601c3.json"
+      },
+      "game_version": "rc1",
+      "kit": "nwarr-ex-kit",
+      "kit_revision": 1
+    },
     "nwarr-restoration-rc2-r1": {
       "definition": {
         "kind": "native-kit-v1",
@@ -630,14 +650,14 @@
       "kit": "nwarr-restoration-kit",
       "kit_revision": 1
     },
-    "sfa-ex-rc4-r1": {
+    "sfa-ex-rc5-r1": {
       "definition": {
         "kind": "native-kit-v1",
-        "sha256": "9e286672c08dd2346d194c88c57e306c4b305830124cd0f3a70d289ffcc2b1bc",
+        "sha256": "728f3234689701587f5df77d5946c92928db3a761ee3dd1404ed5e0d2e8dcaca",
         "size": 58019,
-        "url": "https://arcadepatches.com/catalog/v1/definitions/9e286672c08dd2346d194c88c57e306c4b305830124cd0f3a70d289ffcc2b1bc.json"
+        "url": "https://arcadepatches.com/catalog/v1/definitions/728f3234689701587f5df77d5946c92928db3a761ee3dd1404ed5e0d2e8dcaca.json"
       },
-      "game_version": "rc4",
+      "game_version": "rc5",
       "kit": "sfa-ex-kit",
       "kit_revision": 1
     },
@@ -652,27 +672,27 @@
       "kit": "sfa-restoration-kit",
       "kit_revision": 1
     },
-    "sfa2-ex-rc5-r1": {
+    "sfa2-ex-rc6-r1": {
       "definition": {
         "kind": "native-kit-v1",
-        "sha256": "c0f1fd02fa9096580a4fc49ff16f560091f8f3e75df8b489a0d58e71516ac72c",
+        "sha256": "b5ac88872a180f0e43cc9c4bb1ff4bfb3cd0a2f314592bfaf53ab2063f528188",
         "size": 89451,
-        "url": "https://arcadepatches.com/catalog/v1/definitions/c0f1fd02fa9096580a4fc49ff16f560091f8f3e75df8b489a0d58e71516ac72c.json"
+        "url": "https://arcadepatches.com/catalog/v1/definitions/b5ac88872a180f0e43cc9c4bb1ff4bfb3cd0a2f314592bfaf53ab2063f528188.json"
       },
-      "game_version": "rc5",
+      "game_version": "rc6",
       "kit": "sfa2-ex-kit",
       "kit_revision": 1
     },
-    "sfa2-gold-rc9-r3": {
+    "sfa2-gold-rc10-r1": {
       "definition": {
         "kind": "native-kit-v1",
-        "sha256": "7ca43c9ce97fed206a717a5696587c7bbac38436409b52dda7e4fd36b690e661",
-        "size": 160979,
-        "url": "https://arcadepatches.com/catalog/v1/definitions/7ca43c9ce97fed206a717a5696587c7bbac38436409b52dda7e4fd36b690e661.json"
+        "sha256": "383611a2305c5bb0280e4da4ed2a2d23d1aca4b8d13b50562d9c894a035f0b9b",
+        "size": 160980,
+        "url": "https://arcadepatches.com/catalog/v1/definitions/383611a2305c5bb0280e4da4ed2a2d23d1aca4b8d13b50562d9c894a035f0b9b.json"
       },
-      "game_version": "rc9",
+      "game_version": "rc10",
       "kit": "sfa2-gold-kit",
-      "kit_revision": 3
+      "kit_revision": 1
     },
     "sfa2-restoration-rc2-r9": {
       "definition": {

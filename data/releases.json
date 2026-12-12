@@ -1733,6 +1733,44 @@
         }
       }
     },
+    "nwarr-ex": {
+      "current": "rc1",
+      "versions": {
+        "rc1": {
+          "current_revision": 1,
+          "date": "2026-12-11",
+          "files": {
+            "kit": {
+              "archive": "archive/a3d91d760302827e594b107d1f806d294120519b5dae1e0fb9145660f9a5bcf3/nwarr-ex-rc1-kit.zip",
+              "name": "nwarr-ex-rc1-kit.zip",
+              "sha256": "a3d91d760302827e594b107d1f806d294120519b5dae1e0fb9145660f9a5bcf3",
+              "size": 456731
+            }
+          },
+          "kind": "kit",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-11",
+              "files": {
+                "kit": {
+                  "archive": "archive/a3d91d760302827e594b107d1f806d294120519b5dae1e0fb9145660f9a5bcf3/nwarr-ex-rc1-kit.zip",
+                  "name": "nwarr-ex-rc1-kit.zip",
+                  "sha256": "a3d91d760302827e594b107d1f806d294120519b5dae1e0fb9145660f9a5bcf3",
+                  "size": 456731
+                }
+              },
+              "kind": "kit"
+            }
+          }
+        }
+      }
+    },
     "nwarr-restoration": {
       "current": "rc2",
       "versions": {
@@ -1985,7 +2023,7 @@
       }
     },
     "sfa-ex": {
-      "current": "rc4",
+      "current": "rc5",
       "versions": {
         "rc3": {
           "additive_output": "darksoft",
@@ -2152,6 +2190,51 @@
                   "name": "sfa-ex-rc4-mra.zip",
                   "sha256": "4c7ca4b8ea6447613fc02fdcb584d1dba9f99001eea271220aa3f7cc04b08dd6",
                   "size": 632054
+                }
+              },
+              "kind": "rom"
+            }
+          }
+        },
+        "rc5": {
+          "current_revision": 1,
+          "date": "2026-12-11",
+          "files": {
+            "ips": {
+              "archive": "archive/8bd1967abbfa7823dffd25dd0ea410e1036e48045c153529ea531417b079cd02/sfa-ex-rc5-ips.zip",
+              "name": "sfa-ex-rc5-ips.zip",
+              "sha256": "8bd1967abbfa7823dffd25dd0ea410e1036e48045c153529ea531417b079cd02",
+              "size": 1264051
+            },
+            "mra": {
+              "archive": "archive/016b91fd147f5b3baae24e724674a6b773e7a58da408910e9c591154c208b3ff/sfa-ex-rc5-mra.zip",
+              "name": "sfa-ex-rc5-mra.zip",
+              "sha256": "016b91fd147f5b3baae24e724674a6b773e7a58da408910e9c591154c208b3ff",
+              "size": 651380
+            }
+          },
+          "kind": "rom",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-11",
+              "files": {
+                "ips": {
+                  "archive": "archive/8bd1967abbfa7823dffd25dd0ea410e1036e48045c153529ea531417b079cd02/sfa-ex-rc5-ips.zip",
+                  "name": "sfa-ex-rc5-ips.zip",
+                  "sha256": "8bd1967abbfa7823dffd25dd0ea410e1036e48045c153529ea531417b079cd02",
+                  "size": 1264051
+                },
+                "mra": {
+                  "archive": "archive/016b91fd147f5b3baae24e724674a6b773e7a58da408910e9c591154c208b3ff/sfa-ex-rc5-mra.zip",
+                  "name": "sfa-ex-rc5-mra.zip",
+                  "sha256": "016b91fd147f5b3baae24e724674a6b773e7a58da408910e9c591154c208b3ff",
+                  "size": 651380
                 }
               },
               "kind": "rom"
@@ -2428,7 +2511,7 @@
       }
     },
     "sfa2-ex": {
-      "current": "rc5",
+      "current": "rc6",
       "versions": {
         "rc4": {
           "current_revision": 4,
@@ -2516,12 +2599,78 @@
               "kind": "kit"
             }
           }
+        },
+        "rc6": {
+          "current_revision": 1,
+          "date": "2026-12-11",
+          "files": {
+            "kit": {
+              "archive": "archive/461ab652cd60efddb5dfa85eacc50bb2251c9018abdf7b3d35159ee2073f2809/sfa2-ex-rc6-kit.zip",
+              "name": "sfa2-ex-rc6-kit.zip",
+              "sha256": "461ab652cd60efddb5dfa85eacc50bb2251c9018abdf7b3d35159ee2073f2809",
+              "size": 1168392
+            }
+          },
+          "kind": "kit",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-11",
+              "files": {
+                "kit": {
+                  "archive": "archive/461ab652cd60efddb5dfa85eacc50bb2251c9018abdf7b3d35159ee2073f2809/sfa2-ex-rc6-kit.zip",
+                  "name": "sfa2-ex-rc6-kit.zip",
+                  "sha256": "461ab652cd60efddb5dfa85eacc50bb2251c9018abdf7b3d35159ee2073f2809",
+                  "size": 1168392
+                }
+              },
+              "kind": "kit"
+            }
+          }
         }
       }
     },
     "sfa2-gold": {
-      "current": "rc9",
+      "current": "rc10",
       "versions": {
+        "rc10": {
+          "current_revision": 1,
+          "date": "2026-12-11",
+          "files": {
+            "kit": {
+              "archive": "archive/d2f086bf69949df76af5d6ee66e58016217b9cea7e23b2318f5f837a5cd34f95/sfa2-gold-rc10-kit.zip",
+              "name": "sfa2-gold-rc10-kit.zip",
+              "sha256": "d2f086bf69949df76af5d6ee66e58016217b9cea7e23b2318f5f837a5cd34f95",
+              "size": 1798697
+            }
+          },
+          "kind": "kit",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-11",
+              "files": {
+                "kit": {
+                  "archive": "archive/d2f086bf69949df76af5d6ee66e58016217b9cea7e23b2318f5f837a5cd34f95/sfa2-gold-rc10-kit.zip",
+                  "name": "sfa2-gold-rc10-kit.zip",
+                  "sha256": "d2f086bf69949df76af5d6ee66e58016217b9cea7e23b2318f5f837a5cd34f95",
+                  "size": 1798697
+                }
+              },
+              "kind": "kit"
+            }
+          }
+        },
         "rc8": {
           "current_revision": 4,
           "date": "2026-11-10",
