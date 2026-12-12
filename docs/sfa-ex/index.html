@@ -49,14 +49,14 @@
 <a class="back" href="../">&larr; All patches</a>
 <h1>Street Fighter Alpha EX</h1>
 <p class="subtitle">Enhanced version</p>
-<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc4</span><span class="badge plain">Capcom CPS-2</span></div>
-<dl class="meta"><dt>Game</dt><dd>Street Fighter Zero (Japan 950727)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>Version</dt><dd>rc4</dd><dt>Updated</dt><dd>2026-11-14</dd></dl>
+<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc5</span><span class="badge plain">Capcom CPS-2</span></div>
+<dl class="meta"><dt>Game</dt><dd>Street Fighter Zero (Japan 950727)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>Version</dt><dd>rc5</dd><dt>Updated</dt><dd>2026-12-11</dd></dl>
 <h2>Title screens</h2>
 <div class="build-gallery"><figure class="build"><img src="../img/sfa-ex/title_usa.png?v=20114cb170" alt="Street Fighter Alpha EX (USA) title screen"><figcaption><strong>Street Fighter Alpha EX</strong><br>USA · <code>sfaexu</code></figcaption></figure><figure class="build"><img src="../img/sfa-ex/title_japan.png?v=d740a51552" alt="Street Fighter Zero EX (Japan) title screen"><figcaption><strong>Street Fighter Zero EX</strong><br>Japan · <code>sfzexj</code></figcaption></figure></div>
 <h2>About</h2>
 
 <p>Street Fighter Alpha EX aims to be the definitive version of the first Alpha, bringing together features from its console releases and the CPS-1 Changer version. It builds on the regional restoration, with Akuma, Dan and M. Bison on the visible select screen and six colors per fighter: the original two plus four from Alpha 2.</p>
-<p>CONSOLE mode adds a green title and a cycling mode menu: Arcade, Versus, Training, Dramatic Battle, Survival, Akuma and Options. Versus returns to fighter selection after each match. Training has recording and replay, computer behavior, stage and gauge controls, and health that refills after a combo while stopping at 1 HP.</p>
+<p>CONSOLE mode adds a green title and a cycling mode menu: Arcade, Versus, Training, Dramatic Battle, Survival, Akuma and Options. Versus and Training offer a stage select after fighter selection, and Versus returns to fighter selection after each match. Training has recording and replay, computer behavior, stage and gauge controls, and health that refills after a combo while stopping at 1 HP.</p>
 <p>Dramatic Battle offers the original Ryu and Ken encounter and an EX route against Adon, Sagat, M. Bison and Akuma. Play with a computer teammate or a second player, and choose your team in EX. Survival follows Alpha Anthology&#x27;s opponent order and health recovery. Akuma mode goes straight to the original boss challenge.</p>
 <p>OPTIONS covers difficulty, timer, rounds, damage, speed and sound. The operator menu adds CONSOLE or ARCADE game mode, six or original colors, extended Turbo and slow speeds, and optional CPS Changer route choices in Arcade. ARCADE mode retains the arcade title and coin handling.</p>
 <p>The USA build is Street Fighter Alpha EX, with the regional restoration&#x27;s English story, quotes and endings. Japan is Street Fighter Zero EX, in Japanese; Asia retains the Zero title with English text. The MiSTer MRAs start in CONSOLE mode; MAME and HBMAME start in ARCADE mode. It runs in MAME and HBMAME and on MiSTer.</p>
@@ -69,6 +69,7 @@
 <li>Classic Dramatic Battle and a four-opponent EX route, with a computer teammate or two human players</li>
 <li>Survival with Alpha Anthology&#x27;s opponent order and health recovery, animated during FIGHT</li>
 <li>Direct access to the original Akuma challenge, named Gouki in Japan</li>
+<li>STAGE SELECT after character selection in Versus and Training</li>
 <li>Versus rematches return to character selection, with shared win counters in Versus and Survival</li>
 <li>Coin or a START hold opens pause in Console fights; Quit returns directly to the title</li>
 <li>OPTIONS for difficulty, timer, rounds, damage, speed and sound; extended Turbo and slow speeds in operator configuration</li>
@@ -89,15 +90,15 @@ You need:</p>
 
 <div class="download">
   <div class="kind">Patch kit for MAME, HBMAME, FBNeo, MiSTer and original hardware, all 3 builds</div>
-  <div class="file"><a href="../downloads/sfa-ex-rc4-ips.zip?v=5b22da1eff">sfa-ex-rc4-ips.zip</a>
+  <div class="file"><a href="../downloads/sfa-ex-rc5-ips.zip?v=8bd1967abb">sfa-ex-rc5-ips.zip</a>
   (1.2 MB)</div>
-  <div class="hash">SHA-256: 5b22da1effd45c2f43f8e2e85a18bab3a9c207e5e8a2e57bade98a33f125e554</div>
+  <div class="hash">SHA-256: 8bd1967abbfa7823dffd25dd0ea410e1036e48045c153529ea531417b079cd02</div>
 </div>
 <div class="download">
   <div class="kind">MiSTer MRAs only, all 3 builds</div>
-  <div class="file"><a href="../downloads/sfa-ex-rc4-mra.zip?v=4c7ca4b8ea">sfa-ex-rc4-mra.zip</a>
-  (617 KB)</div>
-  <div class="hash">SHA-256: 4c7ca4b8ea6447613fc02fdcb584d1dba9f99001eea271220aa3f7cc04b08dd6</div>
+  <div class="file"><a href="../downloads/sfa-ex-rc5-mra.zip?v=016b91fd14">sfa-ex-rc5-mra.zip</a>
+  (636 KB)</div>
+  <div class="hash">SHA-256: 016b91fd147f5b3baae24e724674a6b773e7a58da408910e9c591154c208b3ff</div>
 </div>
 <p>You need your own dump of <strong>Street Fighter Zero (Japan 950727)</strong> as the MAME
 set <code>sfzj.zip</code>. Every build is made from that one set.
@@ -116,7 +117,7 @@ The kit remembers your choices and prepares required helpers and Python packages
 privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
 for the files to copy. Run the same command again to update.</p>
 <p>For MiSTer only, the separate MRA download can be used with your stock ROMs. The guided kit builds complete platform folders.</p><details><summary>Advanced command-line reference</summary><h2>How to apply</h2>
-<pre><code>unzip sfa-ex-rc4-ips.zip -d sfzj-patch
+<pre><code>unzip sfa-ex-rc5-ips.zip -d sfzj-patch
 cd sfzj-patch
 python3 apply.py /path/to/sfzj.zip --out-dir out</code></pre>
 <p>The script checks every file against the checksums below, applies the patches,
@@ -160,61 +161,70 @@ The MiSTer-only download holds the same MRAs, ready to copy.</p>
 <p>Shared by every build:</p>
 <table>
 <tr><th>File</th><th>Size</th><th>Original CRC32</th><th>Patched CRC32</th></tr>
-<tr><td class="mono">sfz.01</td><td>128 KB</td><td class="mono">ffffec7d</td><td class="mono">4d1ae4aa</td></tr>
+<tr><td class="mono">sfz.01</td><td>128 KB</td><td class="mono">ffffec7d</td><td class="mono">76bfd33a</td></tr>
 <tr><td class="mono">sfz.04b</td><td>512 KB</td><td class="mono">8b73b0e5</td><td class="mono">8d9b2480</td></tr>
 </table>
 <p><code>sfz.05a</code> (512 KB, original CRC32 <code>0810544d</code>) differs per build:</p>
 <table>
 <tr><th>Build</th><th>Patched CRC32</th></tr>
-<tr><td>USA (English)</td><td class="mono">8cf0a98f</td></tr>
+<tr><td>USA (English)</td><td class="mono">850f4a9e</td></tr>
 <tr><td>Japan (Japanese)</td><td class="mono">fa9ceda6</td></tr>
-<tr><td>Asia (English)</td><td class="mono">8cf0a98f</td></tr>
+<tr><td>Asia (English)</td><td class="mono">850f4a9e</td></tr>
 </table>
 <p><code>sfz.06</code> (512 KB, original CRC32 <code>806e8f38</code>) differs per build:</p>
 <table>
 <tr><th>Build</th><th>Patched CRC32</th></tr>
-<tr><td>USA (English)</td><td class="mono">abb7c1e4</td></tr>
-<tr><td>Japan (Japanese)</td><td class="mono">26dec358</td></tr>
-<tr><td>Asia (English)</td><td class="mono">716ddbe6</td></tr>
+<tr><td>USA (English)</td><td class="mono">0619f32d</td></tr>
+<tr><td>Japan (Japanese)</td><td class="mono">e58ed63e</td></tr>
+<tr><td>Asia (English)</td><td class="mono">dcc3e92f</td></tr>
 </table>
 <p><code>sfz.14m</code> (2.0 MB, original CRC32 <code>90fefdb3</code>) differs per build:</p>
 <table>
 <tr><th>Build</th><th>Patched CRC32</th></tr>
-<tr><td>USA (English)</td><td class="mono">3bde48c1</td></tr>
-<tr><td>Japan (Japanese)</td><td class="mono">fa3d104f</td></tr>
-<tr><td>Asia (English)</td><td class="mono">8dfe3a8d</td></tr>
+<tr><td>USA (English)</td><td class="mono">ff2ac658</td></tr>
+<tr><td>Japan (Japanese)</td><td class="mono">b57cc34f</td></tr>
+<tr><td>Asia (English)</td><td class="mono">c2bfe98d</td></tr>
 </table>
 <p><code>sfz.16m</code> (2.0 MB, original CRC32 <code>5354c948</code>) differs per build:</p>
 <table>
 <tr><th>Build</th><th>Patched CRC32</th></tr>
-<tr><td>USA (English)</td><td class="mono">fc141c24</td></tr>
-<tr><td>Japan (Japanese)</td><td class="mono">ab6dad9c</td></tr>
-<tr><td>Asia (English)</td><td class="mono">68633ef7</td></tr>
+<tr><td>USA (English)</td><td class="mono">9dfe65e1</td></tr>
+<tr><td>Japan (Japanese)</td><td class="mono">4ed21460</td></tr>
+<tr><td>Asia (English)</td><td class="mono">8ddc870b</td></tr>
 </table>
 <p><code>sfz.18m</code> (2.0 MB, original CRC32 <code>41a1e790</code>) differs per build:</p>
 <table>
 <tr><th>Build</th><th>Patched CRC32</th></tr>
-<tr><td>USA (English)</td><td class="mono">3f4bd971</td></tr>
-<tr><td>Japan (Japanese)</td><td class="mono">1fe09b6d</td></tr>
-<tr><td>Asia (English)</td><td class="mono">b65f9daf</td></tr>
+<tr><td>USA (English)</td><td class="mono">890afdc6</td></tr>
+<tr><td>Japan (Japanese)</td><td class="mono">dddd8ebb</td></tr>
+<tr><td>Asia (English)</td><td class="mono">74628879</td></tr>
 </table>
 <p><code>sfz.20m</code> (2.0 MB, original CRC32 <code>a549df98</code>) differs per build:</p>
 <table>
 <tr><th>Build</th><th>Patched CRC32</th></tr>
-<tr><td>USA (English)</td><td class="mono">28e80350</td></tr>
-<tr><td>Japan (Japanese)</td><td class="mono">567d7ba4</td></tr>
-<tr><td>Asia (English)</td><td class="mono">082e0602</td></tr>
+<tr><td>USA (English)</td><td class="mono">46c5dc73</td></tr>
+<tr><td>Japan (Japanese)</td><td class="mono">d7a8b5dd</td></tr>
+<tr><td>Asia (English)</td><td class="mono">89fbc87b</td></tr>
 </table>
 <p><code>sfzj.03c</code> (512 KB, original CRC32 <code>f5444120</code>) differs per build:</p>
 <table>
 <tr><th>Build</th><th>Patched CRC32</th></tr>
-<tr><td>USA (English)</td><td class="mono">4a41cb2b</td></tr>
-<tr><td>Japan (Japanese)</td><td class="mono">4b95bf4e</td></tr>
-<tr><td>Asia (English)</td><td class="mono">6ddb3415</td></tr>
+<tr><td>USA (English)</td><td class="mono">ab214870</td></tr>
+<tr><td>Japan (Japanese)</td><td class="mono">43765233</td></tr>
+<tr><td>Asia (English)</td><td class="mono">892e3275</td></tr>
 </table></details>
 <h3>Darksoft CPS-2</h3>
 <p>The kit can build Darksoft CPS-2 flash files. Build them with <code>--platform darksoft --out-dir out</code>, then copy the selected game folder from <code>out/darksoft/games/</code> to the card's <code>games/</code> folder. Keep its flash files, key and NAME together. Follow the kit readme for build choices.</p>
 <h2 id="history">Release history</h2>
+<h3>rc5 (2026-12-11)</h3><ul>
+<li>Added a stage select after character selection in Versus and Training.</li>
+<li>English win quotes, rival dialogue, endings and story pages have variable-width lettering.</li>
+<li>Training starts straight at character selection; its settings remain in the pause menu’s Setup.</li>
+<li>Fixed the Training infinity symbol cutting off the ends of the health bars and leaving stray marks on the winner screen.</li>
+<li>In single-player Dramatic Battle, the heading reads COM SELECT while you pick your computer teammate, and the teammate appears once your own pick is complete.</li>
+<li>Light Kick on the Console title returns to the attract sequence.</li>
+<li>The service menu pages follow the original’s colors, controls and help text, and the memory check no longer sometimes reports a false Sound RAM error.</li>
+</ul>
 <h3>rc4 (2026-11-14)</h3><ul>
 <li>Ensures Darksoft compatibility on original CPS-2 hardware: fixes pause freezes and resets, incorrect title and menu colors, and flickering fighter graphics.</li>
 <li>Corrected computer fighter selection and duplicate names in Dramatic Battle.</li>
