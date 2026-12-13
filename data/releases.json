@@ -3804,7 +3804,7 @@
       }
     },
     "ssf2-ex": {
-      "current": "rc15",
+      "current": "rc16",
       "versions": {
         "rc13": {
           "current_revision": 4,
@@ -4021,6 +4021,51 @@
                   "name": "ssf2-ex-rc15-mra.zip",
                   "sha256": "7a410b9009f2b109452d459132e478c352844d8524090b91b6a7098aa5cbc8f5",
                   "size": 843000
+                }
+              },
+              "kind": "rom"
+            }
+          }
+        },
+        "rc16": {
+          "current_revision": 1,
+          "date": "2026-12-12",
+          "files": {
+            "ips": {
+              "archive": "archive/207e318834cd280e07d073b9ee61d78b669a1fd8f3acae6a6b318374ea09c6f4/ssf2-ex-rc16-ips.zip",
+              "name": "ssf2-ex-rc16-ips.zip",
+              "sha256": "207e318834cd280e07d073b9ee61d78b669a1fd8f3acae6a6b318374ea09c6f4",
+              "size": 1629837
+            },
+            "mra": {
+              "archive": "archive/217a5799dbecfac35997db5ff0ea8911920d561f4b4194ad928e10fff51a8e70/ssf2-ex-rc16-mra.zip",
+              "name": "ssf2-ex-rc16-mra.zip",
+              "sha256": "217a5799dbecfac35997db5ff0ea8911920d561f4b4194ad928e10fff51a8e70",
+              "size": 848942
+            }
+          },
+          "kind": "rom",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-12",
+              "files": {
+                "ips": {
+                  "archive": "archive/207e318834cd280e07d073b9ee61d78b669a1fd8f3acae6a6b318374ea09c6f4/ssf2-ex-rc16-ips.zip",
+                  "name": "ssf2-ex-rc16-ips.zip",
+                  "sha256": "207e318834cd280e07d073b9ee61d78b669a1fd8f3acae6a6b318374ea09c6f4",
+                  "size": 1629837
+                },
+                "mra": {
+                  "archive": "archive/217a5799dbecfac35997db5ff0ea8911920d561f4b4194ad928e10fff51a8e70/ssf2-ex-rc16-mra.zip",
+                  "name": "ssf2-ex-rc16-mra.zip",
+                  "sha256": "217a5799dbecfac35997db5ff0ea8911920d561f4b4194ad928e10fff51a8e70",
+                  "size": 848942
                 }
               },
               "kind": "rom"
@@ -4510,7 +4555,7 @@
       }
     },
     "usf2-backport": {
-      "current": "rc8",
+      "current": "rc9",
       "versions": {
         "rc6": {
           "current_revision": 4,
@@ -4674,6 +4719,39 @@
                   "name": "usf2-backport-rc8-kit.zip",
                   "sha256": "95627c0b12ffd74fdc69a884ef3f856dd4b3312c692376971c3484bc5dfa80e2",
                   "size": 24145287
+                }
+              },
+              "kind": "kit"
+            }
+          }
+        },
+        "rc9": {
+          "current_revision": 1,
+          "date": "2026-12-12",
+          "files": {
+            "kit": {
+              "archive": "archive/a6e85e9dd591f77e627bebadbdf1497cf31b874a3b72b8723999b5ef78a9f586/usf2-backport-rc9-kit.zip",
+              "name": "usf2-backport-rc9-kit.zip",
+              "sha256": "a6e85e9dd591f77e627bebadbdf1497cf31b874a3b72b8723999b5ef78a9f586",
+              "size": 23649244
+            }
+          },
+          "kind": "kit",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-12",
+              "files": {
+                "kit": {
+                  "archive": "archive/a6e85e9dd591f77e627bebadbdf1497cf31b874a3b72b8723999b5ef78a9f586/usf2-backport-rc9-kit.zip",
+                  "name": "usf2-backport-rc9-kit.zip",
+                  "sha256": "a6e85e9dd591f77e627bebadbdf1497cf31b874a3b72b8723999b5ef78a9f586",
+                  "size": 23649244
                 }
               },
               "kind": "kit"
