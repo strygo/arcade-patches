@@ -5204,6 +5204,84 @@
       "summary": "Night Warriors with Console mode, Versus, Training and Options, and the first Darkstalkers\u2019 stage music, colors and scenery. USA and Japan versions.",
       "title": "Night Warriors: Darkstalkers' Revenge EX",
       "version": "rc1"
+    },
+    {
+      "artifact": null,
+      "changes": [
+        "Every Street Fighter II in one: play the arcade mode of The World Warrior, Champion Edition, Hyper Fighting, Super, Super Turbo or Ultra, each with its own opponents, stages and endings.",
+        "Evil Ryu and Violent Ken from Ultra Street Fighter II join the roster with their moves, voices and endings.",
+        "The other fighters can also be played as they are in Ultra, and Akuma comes in his Shin and Ten forms.",
+        "Every stage, in each game's version, plus the Ultra stages.",
+        "Console mode from the title screen: Arcade, Versus, Training, Gallery and Options, with pause during fights.",
+        "The Gallery lets you watch every ending again.",
+        "Pick any fighter as they were in any game and change their color right on the character grid, then press Start to fight.",
+        "Plays on real CPS-2 boards through Darksoft and in MAME. On CPS-2+ (MiSTer, HBMAME and FBNeo) it adds the complete Ultra endings.",
+        "USA (English) and Japan versions. The USA version is built on the Hyper Street Fighter II English Restoration."
+      ],
+      "date": "2026-12-12",
+      "description": [
+        "Hyper Street Fighter II EX is the definitive edition of Hyper Street Fighter II. Choose which Street Fighter II to play in Arcade, from The World Warrior to Super Street Fighter II Turbo and Ultra Street Fighter II, and each one comes with its own opponents, stages and endings.",
+        "Evil Ryu and Violent Ken from Ultra Street Fighter II join the roster with their moves, voices and endings. The other fighters can also be played as they are in Ultra, and Akuma comes in his Shin and Ten forms. Every stage is there in each game's version, plus the Ultra stages.",
+        "Console mode adds Versus, Training, a Gallery where you can watch every ending again, and Options, with pause during fights. On the character grid you can pick any fighter as they were in any game and change their color, then press Start to fight.",
+        "It plays on real CPS-2 boards through Darksoft and in MAME. On CPS-2+, with the included CPS+ core on MiSTer or in HBMAME and FBNeo builds that include the Hyper Street Fighter II EX sets, it adds the complete Ultra endings. The USA version is in English, built on the Hyper Street Fighter II English Restoration; the Japan version keeps its original Japanese text and voices.",
+        "This is a release candidate."
+      ],
+      "game": "Hyper Street Fighter II: The Anniversary Edition",
+      "hardware": "Capcom CPS-2 (CPS-2+ for the complete Ultra endings)",
+      "mister_hbmame": true,
+      "mra": {
+        "category": "Fighting",
+        "catver": "Fighter / Versus",
+        "filename": "Hyper Street Fighter II EX (USA).mra",
+        "mraauthor": "jotego,strygo",
+        "name": "Hyper Street Fighter II EX (USA)",
+        "platform": "CPS-2",
+        "region": "USA",
+        "setname": "hsf2ex",
+        "zip_dir": "_Arcade/_Arcade Patches/_Enhanced Versions"
+      },
+      "related": [
+        {
+          "label": "Hyper Street Fighter II (English restoration)",
+          "note": "the English version the USA edition builds on",
+          "url": "../hsf2-restoration/"
+        },
+        {
+          "label": "Ultra Street Fighter II",
+          "note": "the Switch edition as a CPS-2 game",
+          "url": "../usf2-backport/"
+        },
+        {
+          "label": "CPS-2+ specification",
+          "note": "hardware reference for the CPS+ core used on MiSTer",
+          "url": "../cps2-plus/"
+        }
+      ],
+      "release_history": [
+        {
+          "date": "2026-12-12",
+          "items": [
+            "First release candidate: every Street Fighter II in one, with Evil Ryu and Violent Ken, every stage and a full console mode, in USA and Japan versions."
+          ],
+          "version": "rc1"
+        }
+      ],
+      "requirements": {
+        "link": {
+          "label": "About CPS-2+ hardware",
+          "url": "../cps2-plus/"
+        },
+        "text": "Reconstruction requires your own Hyper Street Fighter II (Japan 040202) arcade ROMs and your own copy of Ultra Street Fighter II for Switch with its prod.keys. MiSTer play requires the included CPS+ core and 128 MB SDRAM. Real CPS-2 boards and stock MAME show shorter Ultra endings."
+      },
+      "section": "enhanced",
+      "set": "hsf2ex / hsf2exj",
+      "slug": "hsf2-ex",
+      "sort_title": "Hyper Street Fighter II EX",
+      "status": "release-candidate",
+      "subtitle": "Enhanced version",
+      "summary": "Every Street Fighter II in one: play the arcade mode of each game from The World Warrior to Ultra, with Evil Ryu and Violent Ken, every stage and a full console mode. USA and Japan versions.",
+      "title": "Hyper Street Fighter II EX",
+      "version": "rc1"
     }
   ],
   "projects": [

@@ -40,6 +40,11 @@
       "size": 3601866,
       "url": "https://arcadepatches.com/downloads/archive/b57c777938b16b879ad89c78c44064d201dde2503c3fa339335c866b911d20ce/final-fight-ex-rc4-kit.zip"
     },
+    "hsf2-ex-kit": {
+      "sha256": "f0008c3e558b4c44de9e1eb771a8028f40c95b6e5e18c8682787ebfc35cf1820",
+      "size": 14310901,
+      "url": "https://arcadepatches.com/downloads/archive/f0008c3e558b4c44de9e1eb771a8028f40c95b6e5e18c8682787ebfc35cf1820/hsf2-ex-rc1-kit.zip"
+    },
     "hsf2-restoration-kit": {
       "sha256": "8c7907357590e994c64fc8561c329385e029131308f6329c40a68afed6ba7177",
       "size": 230194,
@@ -305,7 +310,7 @@
       "url": "https://arcadepatches.com/downloads/archive/110f342cc4a2e6f33fd9ef696a8aea4a7bcf6ed12325d36d61728e817f42e678/xmvsf-restoration-rc1-ips.zip"
     }
   },
-  "generation": 260,
+  "generation": 261,
   "launcher": {
     "url": "https://arcadepatches.com/arcadepatches/",
     "version": "0.1.9"
@@ -343,6 +348,10 @@
     "final-fight-ex-cps2": {
       "current": "final-fight-ex-cps2-rc4-r2",
       "title": "Final Fight EX (CPS-2)"
+    },
+    "hsf2-ex": {
+      "current": "hsf2-ex-rc1-r1",
+      "title": "Hyper Street Fighter II EX"
     },
     "hsf2-restoration": {
       "current": "hsf2-restoration-rc3-r1",
@@ -561,6 +570,17 @@
       "game_version": "rc4",
       "kit": "final-fight-ex-kit",
       "kit_revision": 10
+    },
+    "hsf2-ex-rc1-r1": {
+      "definition": {
+        "kind": "native-kit-v1",
+        "sha256": "1a773a8430392a184384785aad1ed70df0cb4755cafebf6ae39659702de40171",
+        "size": 94918,
+        "url": "https://arcadepatches.com/catalog/v1/definitions/1a773a8430392a184384785aad1ed70df0cb4755cafebf6ae39659702de40171.json"
+      },
+      "game_version": "rc1",
+      "kit": "hsf2-ex-kit",
+      "kit_revision": 1
     },
     "hsf2-restoration-rc3-r1": {
       "definition": {
