@@ -49,8 +49,8 @@
 <a class="back" href="../">&larr; All patches</a>
 <h1>Ultra Street Fighter II</h1>
 <p class="subtitle">Arcade backport</p>
-<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc8</span><span class="badge plain">Capcom CPS-2 with the CPS+ core</span></div>
-<dl class="meta"><dt>Game</dt><dd>Ultra Street Fighter II: The Final Challengers (Nintendo Switch)</dd><dt>Hardware</dt><dd>Capcom CPS-2 with the CPS+ core</dd><dt>Version</dt><dd>rc8</dd><dt>Updated</dt><dd>2026-11-18</dd></dl>
+<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc9</span><span class="badge plain">Capcom CPS-2 with the CPS+ core</span></div>
+<dl class="meta"><dt>Game</dt><dd>Ultra Street Fighter II: The Final Challengers (Nintendo Switch)</dd><dt>Hardware</dt><dd>Capcom CPS-2 with the CPS+ core</dd><dt>Version</dt><dd>rc9</dd><dt>Updated</dt><dd>2026-12-12</dd></dl>
 <h2>The two builds</h2>
 <div class="build-gallery"><figure class="build"><img src="../img/usf2-backport/title_us.png?v=b9dadeae9b" alt="Ultra Street Fighter II (USA) title screen"><figcaption><strong>Ultra Street Fighter II</strong><br>USA · <code>usf2u</code></figcaption></figure><figure class="build"><img src="../img/usf2-backport/title_jp.png?v=c0da914e2c" alt="Ultra Street Fighter II (Japan) title screen"><figcaption><strong>Ultra Street Fighter II</strong><br>Japan · <code>usf2j</code></figcaption></figure></div>
 <h2>About</h2>
@@ -59,6 +59,7 @@
 <p>Akuma has his own select cell, and Evil Ryu and Violent Ken join the original sixteen fighters with their Ultra moves, colors and endings. Shin Akuma stays hidden, for twenty fighters in all.</p>
 <p>Ultra&#x27;s presentation comes with them: the Ultra title and intro, &quot;The Final Challengers&quot; lettering, a color select for the new fighters, and a choice of sixteen stages or Random once you have picked a fighter.</p>
 <p>The Switch edition&#x27;s sound effects play in every build, and on MiSTer its arranged music plays too. Choose ORIGINAL, CLASSIC or MODERN sound in ULTRA CONFIGURATION; MODERN is the default. CLASSIC adds the Switch edition&#x27;s classic announcer, while ORIGINAL keeps the earlier arcade sound. On MiSTer you can choose the music there too. MODERN controls are the default; choose CLASSIC controls to retain the earlier command inputs.</p>
+<p>Set GAME MODE to CONSOLE in ULTRA CONFIGURATION to play without coins: the title screen offers Arcade, Versus, Training and Options, and a held Start or Coin pauses the game. ARCADE is the default.</p>
 <p>The USA build is in English; the Japan build keeps the Japanese.</p>
 <p>This is a release candidate.</p>
 <h2>What's included</h2><ul>
@@ -68,6 +69,7 @@
 <li>The Ultra title and intro, and ULTRA on the VS, Continue and Game Over screens</li>
 <li>ORIGINAL, CLASSIC and MODERN sound options, with the Switch edition&#x27;s classic announcer in CLASSIC and arranged music on MiSTer</li>
 <li>MODERN command inputs with more forgiving motions, or CLASSIC inputs, selected in ULTRA CONFIGURATION</li>
+<li>Console mode: coin-free Arcade, Versus with handicap and a results tally, Training and Options, with pause</li>
 <li>Configurable game speed, an optional player speed choice and a shared match-length setting for Arcade and Versus</li>
 <li>USA (English) and Japan builds</li>
 </ul>
@@ -91,9 +93,9 @@ You need:</p>
 
 <div class="download">
   <div class="kind">Reconstruction kit, rebuilds from your own disc + romset</div>
-  <div class="file"><a href="../downloads/usf2-backport-rc8-kit.zip?v=95627c0b12">usf2-backport-rc8-kit.zip</a>
-  (23.0 MB)</div>
-  <div class="hash">SHA-256: 95627c0b12ffd74fdc69a884ef3f856dd4b3312c692376971c3484bc5dfa80e2</div>
+  <div class="file"><a href="../downloads/usf2-backport-rc9-kit.zip?v=a6e85e9dd5">usf2-backport-rc9-kit.zip</a>
+  (22.6 MB)</div>
+  <div class="hash">SHA-256: a6e85e9dd591f77e627bebadbdf1497cf31b874a3b72b8723999b5ef78a9f586</div>
 </div>
 <p>The kit is our reconstruction code and a short list of byte patches.
 Everything else is rebuilt on your machine from files you already own.</p>
@@ -108,13 +110,28 @@ The kit remembers your choices and prepares required helpers and Python packages
 privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
 for the files to copy. Run the same command again to update.</p>
 <details><summary>Advanced command-line reference</summary><h2>How to build</h2>
-<pre><code>unzip usf2-backport-rc8-kit.zip -d usf2-backport
+<pre><code>unzip usf2-backport-rc9-kit.zip -d usf2-backport
 cd usf2-backport
 python3 apply.py</code></pre>
 </details>
 <h3>Darksoft CPS-2</h3>
 <p>The kit can build Darksoft CPS-2 flash files. Build them with <code>--platform darksoft --out-dir out</code>, then copy the selected game folder from <code>out/darksoft/games/</code> to the card's <code>games/</code> folder. Keep its flash files, key and NAME together. Follow the kit readme for build choices. Darksoft uses native music; the streamed arrangements require CPS+ on MiSTer.</p>
 <h2 id="history">Release history</h2>
+<h3>rc9 (2026-12-12)</h3><ul>
+<li>New: Console mode. Set GAME MODE to CONSOLE in ULTRA CONFIGURATION to play without coins; Start opens a title menu with Arcade, Versus, Training and Options.</li>
+<li>New: Console Versus against a human or the computer, with speed and handicap choices, a Results screen that keeps each fighter’s wins, losses and draws, and CONTINUE for a rematch on the same stage.</li>
+<li>New: Console Training. Pick a fighter, a dummy and a stage, then pause to Restart, open the Training Menu, Change Character or Quit.</li>
+<li>New: In Console mode, hold Start or press Coin to pause during selection and fights; the music pauses too.</li>
+<li>Improved: All 111 ending pictures are redrawn from the Switch artwork with cleaner edges, even dithering and clearer faces, and ending captions run through once instead of repeating pages.</li>
+<li>Fix: Violent Ken walks and jumps with his own speed and height, and Evil Ryu walks at his own speed, as on Switch.</li>
+<li>Restored: The breakable signboards on Ryu’s stage and E. Honda’s second paper lantern, as in Hyper Street Fighter II and the Switch edition.</li>
+<li>Improved: Raging Demons use the Switch effects, with blue dash trails and a white flash for every Demon, and the opponent’s scream follows the final hit instead of arriving late.</li>
+<li>Improved: Evil Ryu’s and Violent Ken’s fireballs, fire and hit sparks use their Switch colors.</li>
+<li>Fix: Dhalsim’s jumping medium punch no longer shows stray graphics, and M. Bison’s HUD portrait keeps its colors in attract demo fights.</li>
+<li>Fix: Dhalsim’s ending music lasts the whole scene, and Ken’s ending follows the Switch music order.</li>
+<li>Improved: Win announcements no longer pause between words, and MODERN sound adds the Switch voice lines for the Demon and Violent Ken.</li>
+<li>Polish: The 2 ROUND win star sits in its original place, E. Honda’s mural stays steady during win poses, Random names match their portraits, English quotes use proportional spacing, the title uses the Hyper Street Fighter II ULTRA lettering, and the test menus follow the original layout, colors and cursor.</li>
+</ul>
 <h3>rc8 (2026-11-18)</h3><ul>
 <li>Fix: Akuma and Shin Akuma throw their fireballs again; RC7 had lost them.</li>
 <li>Fix: After a Raging Demon, the opponent falls to the ground instead of standing beside the attacker.</li>
