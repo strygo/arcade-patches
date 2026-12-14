@@ -1,7 +1,8 @@
 {
-  "date": "2026-11-11",
+  "date": "2026-12-14",
   "features": [
-    "Updated kits fix CPS+ CD-audio discovery, accept single-image Final Fight CD BIN/CUE sources and stop rejecting valid Arrange builds because of README differences.",
+    "On Windows, ArcadePatches tells you when a game needs x64 Python, which version to install and what command to run.",
+    "When several targets need the same fix, you see one set of instructions with all affected targets listed together.",
     "Upper prepares its Python packages on Linux x86-64 and ARM64 with Python 3.12. Upper, CPS+ and NG+ no longer install unused image libraries.",
     "When your selected game has no output for the chosen platform or region, the builder explains which choices are available.",
     "Point it at your ROM and media folders. Loose files, ZIPs and 7z archives are identified by content, without renaming them. Supported discs and audio can use equivalent containers and lossless formats.",
@@ -27,5 +28,5 @@
   ],
   "summary": "Build and update your Arcade Patches collection from media you own. Choose your games, platforms and regions, then copy the completed folders to your setup.",
   "title": "ArcadePatches",
-  "version": "0.1.9"
+  "version": "0.1.10"
 }
