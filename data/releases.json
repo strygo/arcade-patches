@@ -1214,7 +1214,7 @@
       }
     },
     "msh-ex": {
-      "current": "rc2",
+      "current": "rc3",
       "versions": {
         "rc1": {
           "additive_output": "hbmame-fbneo",
@@ -1320,11 +1320,44 @@
               "kind": "kit"
             }
           }
+        },
+        "rc3": {
+          "current_revision": 1,
+          "date": "2026-12-14",
+          "files": {
+            "kit": {
+              "archive": "archive/9f36f3a816953a717cdeb068489d5f445aea16dbf1c80ca8bf881406beea7152/msh-ex-rc3-kit.zip",
+              "name": "msh-ex-rc3-kit.zip",
+              "sha256": "9f36f3a816953a717cdeb068489d5f445aea16dbf1c80ca8bf881406beea7152",
+              "size": 994038
+            }
+          },
+          "kind": "kit",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-14",
+              "files": {
+                "kit": {
+                  "archive": "archive/9f36f3a816953a717cdeb068489d5f445aea16dbf1c80ca8bf881406beea7152/msh-ex-rc3-kit.zip",
+                  "name": "msh-ex-rc3-kit.zip",
+                  "sha256": "9f36f3a816953a717cdeb068489d5f445aea16dbf1c80ca8bf881406beea7152",
+                  "size": 994038
+                }
+              },
+              "kind": "kit"
+            }
+          }
         }
       }
     },
     "mshvsf-ex": {
-      "current": "rc7",
+      "current": "rc8",
       "versions": {
         "rc6": {
           "current_revision": 3,
@@ -1483,6 +1516,51 @@
               "game_contract_sha256": "7cdf49b53ba5402077ee8a1b7644b770657fe3852cabc129d312b83dc4a88289",
               "kind": "rom",
               "member_names": "fbneo"
+            }
+          }
+        },
+        "rc8": {
+          "current_revision": 1,
+          "date": "2026-12-14",
+          "files": {
+            "ips": {
+              "archive": "archive/f1c2201d1b38874dcd4e6347d673debb284270c4bcd2343fb1ead31a51c34f4e/mshvsf-ex-rc8-ips.zip",
+              "name": "mshvsf-ex-rc8-ips.zip",
+              "sha256": "f1c2201d1b38874dcd4e6347d673debb284270c4bcd2343fb1ead31a51c34f4e",
+              "size": 1106838
+            },
+            "mra": {
+              "archive": "archive/d053104afa65eb782a8b1eec46137ad4d2abecb1ef65b9ce9095c72aececf4ac/mshvsf-ex-rc8-mra.zip",
+              "name": "mshvsf-ex-rc8-mra.zip",
+              "sha256": "d053104afa65eb782a8b1eec46137ad4d2abecb1ef65b9ce9095c72aececf4ac",
+              "size": 517916
+            }
+          },
+          "kind": "rom",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-14",
+              "files": {
+                "ips": {
+                  "archive": "archive/f1c2201d1b38874dcd4e6347d673debb284270c4bcd2343fb1ead31a51c34f4e/mshvsf-ex-rc8-ips.zip",
+                  "name": "mshvsf-ex-rc8-ips.zip",
+                  "sha256": "f1c2201d1b38874dcd4e6347d673debb284270c4bcd2343fb1ead31a51c34f4e",
+                  "size": 1106838
+                },
+                "mra": {
+                  "archive": "archive/d053104afa65eb782a8b1eec46137ad4d2abecb1ef65b9ce9095c72aececf4ac/mshvsf-ex-rc8-mra.zip",
+                  "name": "mshvsf-ex-rc8-mra.zip",
+                  "sha256": "d053104afa65eb782a8b1eec46137ad4d2abecb1ef65b9ce9095c72aececf4ac",
+                  "size": 517916
+                }
+              },
+              "kind": "rom"
             }
           }
         }
@@ -6181,7 +6259,7 @@
       }
     },
     "xmvsf-ex": {
-      "current": "rc2",
+      "current": "rc3",
       "versions": {
         "rc1": {
           "current_revision": 1,
@@ -6267,6 +6345,51 @@
                   "name": "xmvsf-ex-rc2-mra.zip",
                   "sha256": "f1d2d45d092700a6c1fc70ebf180feedccf2a38e5941ad47552e26530441edba",
                   "size": 285943
+                }
+              },
+              "kind": "rom"
+            }
+          }
+        },
+        "rc3": {
+          "current_revision": 1,
+          "date": "2026-12-14",
+          "files": {
+            "ips": {
+              "archive": "archive/f3541094a431f698a10e9fef6bf733dd5816995e7bbe66d496b37fdb7e5a57dd/xmvsf-ex-rc3-ips.zip",
+              "name": "xmvsf-ex-rc3-ips.zip",
+              "sha256": "f3541094a431f698a10e9fef6bf733dd5816995e7bbe66d496b37fdb7e5a57dd",
+              "size": 711683
+            },
+            "mra": {
+              "archive": "archive/aa9c0834343da5c0a4c53c2fa2d18b56a60c9278aa48c3254ea3fab09c4bfb38/xmvsf-ex-rc3-mra.zip",
+              "name": "xmvsf-ex-rc3-mra.zip",
+              "sha256": "aa9c0834343da5c0a4c53c2fa2d18b56a60c9278aa48c3254ea3fab09c4bfb38",
+              "size": 308626
+            }
+          },
+          "kind": "rom",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-14",
+              "files": {
+                "ips": {
+                  "archive": "archive/f3541094a431f698a10e9fef6bf733dd5816995e7bbe66d496b37fdb7e5a57dd/xmvsf-ex-rc3-ips.zip",
+                  "name": "xmvsf-ex-rc3-ips.zip",
+                  "sha256": "f3541094a431f698a10e9fef6bf733dd5816995e7bbe66d496b37fdb7e5a57dd",
+                  "size": 711683
+                },
+                "mra": {
+                  "archive": "archive/aa9c0834343da5c0a4c53c2fa2d18b56a60c9278aa48c3254ea3fab09c4bfb38/xmvsf-ex-rc3-mra.zip",
+                  "name": "xmvsf-ex-rc3-mra.zip",
+                  "sha256": "aa9c0834343da5c0a4c53c2fa2d18b56a60c9278aa48c3254ea3fab09c4bfb38",
+                  "size": 308626
                 }
               },
               "kind": "rom"

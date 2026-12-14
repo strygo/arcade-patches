@@ -516,7 +516,7 @@
         "Watch Anita's own ending after clearing Arcade as Anita."
       ],
       "collection_api": 1,
-      "date": "2026-11-29",
+      "date": "2026-12-14",
       "description": [
         "Marvel Super Heroes EX adds a free-play Console mode alongside the original Arcade mode. Choose from 13 fighters in both editions. The USA edition includes the full English Restoration."
       ],
@@ -527,6 +527,18 @@
         "On MiSTer, find the USA edition under Arcade Patches / Enhanced Versions and the Japan edition in its Japan subfolder."
       ],
       "release_history": [
+        {
+          "date": "2026-12-14",
+          "items": [
+            "Anita now has her own portrait on the Arcade victory screen, where she used to show Thanos's. Her final win quote also appears now; it was in the game but never shown.",
+            "Shuma-Gorath keeps his Heavy Punch and Heavy Kick colors while running, blocking, throwing and using Chaos Dimension. Before, he turned purple.",
+            "MAXIMUM SPIDER is now shown on two lines, so the whole title stays on screen.",
+            "Doctor Doom's Heavy Kick portraits now show navy cloth and silver armor instead of a lavender tint. Based on a design by Chudouija.",
+            "The USA edition now says AIR COMBO, as in the original USA arcade game. Its win quotes and tips now show the USA game's Punch and Kick button icons.",
+            "The service menu's Memory Check no longer reports a sound RAM error by mistake."
+          ],
+          "version": "rc3"
+        },
         {
           "date": "2026-11-29",
           "items": [
@@ -562,7 +574,7 @@
       "subtitle": "Enhanced version",
       "summary": "Choose from 13 fighters and play Arcade, Versus or Training in Japan and USA editions.",
       "title": "Marvel Super Heroes EX",
-      "version": "rc2"
+      "version": "rc3"
     },
     {
       "artifact": {
@@ -639,7 +651,8 @@
               "filename": "X-Men Vs. Street Fighter EX (Japan).mra",
               "name": "X-Men Vs. Street Fighter EX (Japan)",
               "region": "Japan",
-              "setname": "xmvsfexj"
+              "setname": "xmvsfexj",
+              "subdir": "_Japan"
             }
           }
         ]
@@ -648,16 +661,16 @@
         "Fully playable Apocalypse with his six native commands, a solo Arcade route with Magneto and M. Bison as the final opponents, and his own ending; visible Akuma and Apocalypse select spaces",
         "Console mode with Arcade, Versus, Training and Options; MiSTer starts in Console mode",
         "Updated stage select in Versus and Training, with previews and inline handicap",
-        "Two extra Saturn colors for the ordinary fighters, with matching portraits and effects, and correct colors in mirror matches; select with HP or HK",
+        "Two extra Saturn colors for the ordinary fighters, with matching portraits and effects, and correct colors in mirror matches; select with HP or HK. Storm and Rogue also have Saturn's Kick color on MK",
         "Full English Restoration content in the USA build: win quotes translated from the Japanese, restored Apocalypse conversations, complete endings and speaker labels",
         "Pause with Coin or a Start hold, immediate Quit to the title, and Options settings that persist",
         "Japan build with the original Japanese text, a Japanese Apocalypse conversation and ending, and Japanese service menus",
         "Hold Start on Chun-Li for about two seconds to preview her alternate outfit; eight Turbo levels plus Normal"
       ],
-      "date": "2026-11-29",
+      "date": "2026-12-14",
       "description": [
         "X-Men vs. Street Fighter EX keeps the arcade tag-team game and adds a home-style Console mode. Start opens a title menu with Arcade, Versus, Training and Options. Versus supports a friend or the computer, with handicap and stage choices and win totals that carry through rematches. Training offers dummy, guard, gauge, speed and stage controls.",
-        "Apocalypse is fully playable: he fights alone in his own arena with his six native commands, has a seven-fight Arcade route with Magneto and M. Bison as the final opponents, and gets his own ending. Akuma and Apocalypse have visible places on character select. The other fighters get the Saturn version's two extra colors, carried through portraits and effects, and mirror matches keep both sides' colors distinct. Holding Start on Chun-Li previews her alternate outfit.",
+        "Apocalypse is fully playable: he fights alone in his own arena with his six native commands, has a seven-fight Arcade route with Magneto and M. Bison as the final opponents, and gets his own ending. Akuma and Apocalypse have visible places on character select. The other fighters get the Saturn version's two extra colors, carried through portraits and effects (Storm and Rogue also get Saturn's Kick color), and mirror matches keep both sides' colors distinct. Holding Start on Chun-Li previews her alternate outfit.",
         "The USA build includes the English Restoration: win quotes translated from the Japanese, restored Apocalypse conversations and complete endings. The Japan build keeps the original Japanese text and adds Japanese for Apocalypse's final conversation, his ending and the service menus. Both builds share the Japanese release's default settings, eight Turbo levels and the original Normal speed. Console mode needs no credits; the service menu also retains ordinary Arcade operation.",
         "This is a release candidate."
       ],
@@ -677,6 +690,21 @@
       "patch_kind": "EX edition patch",
       "patch_noun": "patch",
       "release_history": [
+        {
+          "date": "2026-12-14",
+          "items": [
+            "On the two-player select screen, the grid frame and Apocalypse's small select space keep their colors while players choose partners.",
+            "Two-player VS screens show the fire background again instead of a black backdrop.",
+            "Every fighter's HP and HK portraits now use the Saturn version's own colors on the select, VS and win screens, replacing our approximations. Gambit's and M. Bison's HP and HK special-move colors match Saturn too.",
+            "Storm and Rogue have a fifth color, Saturn's version of their Kick color: press Medium Kick on Player Select. Suggested by Chudouija.",
+            "Long VS-screen names such as Sabretooth, Juggernaut and Apocalypse now fit on screen, with every name centered.",
+            "Names on the health bars now sit evenly beside the portraits; Gambit's no longer slips under his portrait.",
+            "Fight messages such as First Attack and Danger now stay fully on screen.",
+            "USA: English win quotes, endings, Apocalypse's dialogue and tips use proportional letter spacing, so lines read more evenly.",
+            "In endings, the caption box border now rises around each speaker's name, and the Console title calls out the game's name."
+          ],
+          "version": "rc3"
+        },
         {
           "date": "2026-11-29",
           "items": [
@@ -708,7 +736,7 @@
       "subtitle": "Enhanced version",
       "summary": "The tag-team arcade game with fully playable Apocalypse, extra colors, home-style modes and the Japanese stories in English. USA and Japan builds.",
       "title": "X-Men vs. Street Fighter EX",
-      "version": "rc2"
+      "version": "rc3"
     },
     {
       "artifact": {},
@@ -2015,7 +2043,7 @@
         "The other fighters retain their original moves, damage, hitboxes and computer behavior"
       ],
       "collection_api": 1,
-      "date": "2026-11-14",
+      "date": "2026-12-14",
       "description": [
         "Marvel Super Heroes vs. Street Fighter kept a lot from you. Outside Japan there was no Norimaro. Nowhere could you play as Cyber-Akuma or Apocalypse, or put the same fighter on a team twice. The console ports later added extra colors and more speeds, but only at home.",
         "EX gives the arcade game all of it. Norimaro is on the select screen in both builds, with his own ending and restored nosebleed attack and victory animation. Hold Start on any fighter for two seconds and their hidden version appears, no codes needed, though the old codes still work. Any two fighters make a team. Cyber-Akuma and Apocalypse are playable too, each with a spot on the select screen. Every fighter gets the Saturn version's two extra colors, on the HP and HK buttons, and the service menu goes from three speeds to eight.",
@@ -2062,6 +2090,18 @@
         }
       ],
       "release_history": [
+        {
+          "date": "2026-12-14",
+          "items": [
+            "Fixes the service menu's Game Configuration page, which filled with blue blocks and broken text as you moved through its settings.",
+            "Hidden fighters show their own names on the Console Versus select screen, and Mech-Zangief and Dark Sakura get their own names in the victory banner.",
+            "The DANGER warning now fits on screen instead of running past the right edge.",
+            "Corrected extra colors: the HP and HK close-ups of Hulk, Wolverine and Armored Spider-Man now match the Saturn version, along with Shuma-Gorath's standing HP and Cyber-Akuma's figure when Stage 1 begins.",
+            "English win quotes and endings use evenly spaced lettering, and the ending box's border now rises around the speaker's name instead of running through it.",
+            "Light Kick on the Console title returns to the demo, the GAME MODE service setting shows its colors like the other settings and DEFAULT restores Arcade mode, and the Random stage preview cycles faster."
+          ],
+          "version": "rc8"
+        },
         {
           "date": "2026-11-14",
           "items": [
@@ -2134,7 +2174,7 @@
       "subtitle": "Enhanced version",
       "summary": "The arcade game with everything it held back: Norimaro in the US game, Cyber-Akuma and Apocalypse on your side, extra colors and eight speeds. USA and Japan builds.",
       "title": "Marvel Super Heroes vs. Street Fighter EX",
-      "version": "rc7"
+      "version": "rc8"
     },
     {
       "artifact": {},
