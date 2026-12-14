@@ -4636,6 +4636,141 @@
     },
     {
       "artifact": {
+        "auxiliary_stock_members": [
+          {
+            "name": "dl-1425.bin",
+            "sha256": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+            "size": 24576
+          }
+        ],
+        "parents": [
+          "xmcota"
+        ],
+        "variants": [
+          {
+            "hbmame": {
+              "complete": true,
+              "renames": {
+                "xmcotaj.key": "xmcotaj.key",
+                "xmn.01a": "xmn.01a",
+                "xmn.02a": "xmn.02a",
+                "xmn.05a": "xmnre.05a",
+                "xmn.06a": "xmn.06a",
+                "xmn.07a": "xmn.07a",
+                "xmn.08a": "xmn.08a",
+                "xmn.09a": "xmn.09a",
+                "xmn.10a": "xmnre.10a",
+                "xmn.11m": "xmn.11m",
+                "xmn.12m": "xmn.12m",
+                "xmn.13m": "xmnre.13m",
+                "xmn.14m": "xmn.14m",
+                "xmn.15m": "xmnre.15m",
+                "xmn.16m": "xmn.16m",
+                "xmn.17m": "xmnre.17m",
+                "xmn.18m": "xmn.18m",
+                "xmn.19m": "xmnre.19m",
+                "xmn.20m": "xmn.20m",
+                "xmnj.03e": "xmnre.03e",
+                "xmnj.04e": "xmnre.04e"
+              },
+              "setname": "xmcotare"
+            },
+            "key": "usa",
+            "label": "USA (English)",
+            "mra": {
+              "filename": "X-Men Children of the Atom (USA) [English Restoration].mra",
+              "name": "X-Men Children of the Atom (USA) [English Restoration]",
+              "region": "USA",
+              "setname": "xmcotare"
+            }
+          },
+          {
+            "hbmame": {
+              "complete": true,
+              "renames": {
+                "xmcotaj.key": "xmcotaj.key",
+                "xmn.01a": "xmn.01a",
+                "xmn.02a": "xmn.02a",
+                "xmn.05a": "xmnrej.05a",
+                "xmn.06a": "xmn.06a",
+                "xmn.07a": "xmn.07a",
+                "xmn.08a": "xmn.08a",
+                "xmn.09a": "xmn.09a",
+                "xmn.10a": "xmnre.10a",
+                "xmn.11m": "xmn.11m",
+                "xmn.12m": "xmn.12m",
+                "xmn.13m": "xmnrej.13m",
+                "xmn.14m": "xmn.14m",
+                "xmn.15m": "xmnrej.15m",
+                "xmn.16m": "xmn.16m",
+                "xmn.17m": "xmnrej.17m",
+                "xmn.18m": "xmn.18m",
+                "xmn.19m": "xmnrej.19m",
+                "xmn.20m": "xmn.20m",
+                "xmnj.03e": "xmnrej.03e",
+                "xmnj.04e": "xmnrej.04e"
+              },
+              "setname": "xmcotarej"
+            },
+            "key": "japan",
+            "label": "Japan (Japanese)",
+            "mra": {
+              "filename": "X-Men Children of the Atom (Japan) [Restoration].mra",
+              "name": "X-Men Children of the Atom (Japan) [Restoration]",
+              "region": "Japan",
+              "setname": "xmcotarej",
+              "subdir": "_Japan"
+            }
+          }
+        ]
+      },
+      "changes": [
+        "The English edition translates win quotes, dialogue, endings and Continue tips and includes English operator menus.",
+        "A defeated Akuma player can rejoin without causing the arcade run to skip Magneto.",
+        "Both editions keep speaker names clear of the dialogue border and center each line of Continue advice.",
+        "The English edition restores the opening silhouette and translates the scrolling Automode message in the demo fights."
+      ],
+      "date": "2026-12-14",
+      "description": [
+        "Read the full victory quotes, story scenes, endings and Continue tips in English, or keep the original Japanese dialogue. Both editions use the Japanese fighting rules and operator defaults.",
+        "The kit includes outputs for MAME, HBMAME, FBNeo, MiSTer and Darksoft CPS-2.",
+        "This is a release candidate."
+      ],
+      "feedback": true,
+      "game": "X-Men: Children of the Atom (Japan 950105)",
+      "hardware": "Capcom CPS-2",
+      "mra": {
+        "category": "Fighting",
+        "catver": "Fighter / Versus",
+        "mraauthor": "jotego,strygo",
+        "platform": "CPS-2",
+        "zip_dir": "_Arcade/_Arcade Patches/_Restorations"
+      },
+      "notes": [
+        "Use your own Japan 950105 set (xmcotaj), its xmcota parent for split sets and QSound firmware."
+      ],
+      "patch_kind": "Restoration patch",
+      "patch_noun": "restoration",
+      "release_history": [
+        {
+          "date": "2026-12-14",
+          "items": [
+            "Play through the Japanese arcade story in English or Japanese. Both editions fix a challenger sequence that could skip the final battle with Magneto."
+          ],
+          "version": "rc1"
+        }
+      ],
+      "section": "restorations",
+      "set": "xmcotaj",
+      "slug": "xmcota-restoration",
+      "status": "release-candidate",
+      "subtitle": "English and Japanese restorations",
+      "summary": "Play the Japanese arcade game in English or Japanese and face Magneto even after a late challenger joins.",
+      "title": "X-Men: Children of the Atom",
+      "version": "rc1"
+    },
+    {
+      "artifact": {
         "parents": [
           "xmvsf"
         ]

@@ -299,6 +299,11 @@
       "size": 16527618,
       "url": "https://arcadepatches.com/catalog/v1/artifacts/fd83c01228a688733f1ded5201c678f0c53ecc1006ffbc404db9f7a899ac6249-numpy-2.2.6-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
     },
+    "xmcota-restoration-kit": {
+      "sha256": "0caba5320574d416a0db256aaa04ffde1fdb4f3b19c58ee666efe5ef1d50b25a",
+      "size": 240877,
+      "url": "https://arcadepatches.com/downloads/archive/0caba5320574d416a0db256aaa04ffde1fdb4f3b19c58ee666efe5ef1d50b25a/xmcota-restoration-rc1-ips.zip"
+    },
     "xmvsf-ex-kit": {
       "sha256": "9e9be6d1103db982f8d975b970c5a22760bf2954ccfc9c9a93b59c059f08f0d4",
       "size": 666196,
@@ -310,7 +315,7 @@
       "url": "https://arcadepatches.com/downloads/archive/110f342cc4a2e6f33fd9ef696a8aea4a7bcf6ed12325d36d61728e817f42e678/xmvsf-restoration-rc1-ips.zip"
     }
   },
-  "generation": 262,
+  "generation": 263,
   "launcher": {
     "url": "https://arcadepatches.com/arcadepatches/",
     "version": "0.1.10"
@@ -472,6 +477,10 @@
     "vsav2-english": {
       "current": "vsav2-english-rc4-r1",
       "title": "Vampire Savior 2"
+    },
+    "xmcota-restoration": {
+      "current": "xmcota-restoration-rc1-r1",
+      "title": "X-Men: Children of the Atom \u00b7 English and Japanese restorations"
     },
     "xmvsf-ex": {
       "current": "xmvsf-ex-rc2-r1",
@@ -910,6 +919,17 @@
       },
       "game_version": "rc4",
       "kit": "vsav2-english-kit",
+      "kit_revision": 1
+    },
+    "xmcota-restoration-rc1-r1": {
+      "definition": {
+        "kind": "native-kit-v1",
+        "sha256": "33dd32a6e020cc10b432e53b1fdbbc83004ca9ce4e449e28f06199062f4618d5",
+        "size": 63223,
+        "url": "https://arcadepatches.com/catalog/v1/definitions/33dd32a6e020cc10b432e53b1fdbbc83004ca9ce4e449e28f06199062f4618d5.json"
+      },
+      "game_version": "rc1",
+      "kit": "xmcota-restoration-kit",
       "kit_revision": 1
     },
     "xmvsf-ex-rc2-r1": {

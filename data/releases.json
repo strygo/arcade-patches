@@ -6085,6 +6085,56 @@
         }
       }
     },
+    "xmcota-restoration": {
+      "current": "rc1",
+      "versions": {
+        "rc1": {
+          "current_revision": 1,
+          "date": "2026-12-14",
+          "files": {
+            "ips": {
+              "archive": "archive/0caba5320574d416a0db256aaa04ffde1fdb4f3b19c58ee666efe5ef1d50b25a/xmcota-restoration-rc1-ips.zip",
+              "name": "xmcota-restoration-rc1-ips.zip",
+              "sha256": "0caba5320574d416a0db256aaa04ffde1fdb4f3b19c58ee666efe5ef1d50b25a",
+              "size": 240877
+            },
+            "mra": {
+              "archive": "archive/2276b951d627935238efbfefa28d5ecfa62641d10e0034f5d28a9ef833dd8215/xmcota-restoration-rc1-mra.zip",
+              "name": "xmcota-restoration-rc1-mra.zip",
+              "sha256": "2276b951d627935238efbfefa28d5ecfa62641d10e0034f5d28a9ef833dd8215",
+              "size": 53833
+            }
+          },
+          "kind": "rom",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-14",
+              "files": {
+                "ips": {
+                  "archive": "archive/0caba5320574d416a0db256aaa04ffde1fdb4f3b19c58ee666efe5ef1d50b25a/xmcota-restoration-rc1-ips.zip",
+                  "name": "xmcota-restoration-rc1-ips.zip",
+                  "sha256": "0caba5320574d416a0db256aaa04ffde1fdb4f3b19c58ee666efe5ef1d50b25a",
+                  "size": 240877
+                },
+                "mra": {
+                  "archive": "archive/2276b951d627935238efbfefa28d5ecfa62641d10e0034f5d28a9ef833dd8215/xmcota-restoration-rc1-mra.zip",
+                  "name": "xmcota-restoration-rc1-mra.zip",
+                  "sha256": "2276b951d627935238efbfefa28d5ecfa62641d10e0034f5d28a9ef833dd8215",
+                  "size": 53833
+                }
+              },
+              "kind": "rom"
+            }
+          }
+        }
+      }
+    },
     "xmvsf-ex": {
       "current": "rc2",
       "versions": {
