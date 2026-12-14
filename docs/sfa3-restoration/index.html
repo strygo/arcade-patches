@@ -49,8 +49,8 @@
 <a class="back" href="../">&larr; All patches</a>
 <h1>Street Fighter Alpha 3</h1>
 <p class="subtitle">English restoration</p>
-<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc7</span><span class="badge plain">Capcom CPS-2</span></div>
-<dl class="meta"><dt>Game</dt><dd>Street Fighter Zero 3 (Japan 980904)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>MAME set</dt><dd>sfz3j</dd><dt>Version</dt><dd>rc7</dd><dt>Updated</dt><dd>2026-11-28</dd></dl>
+<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc8</span><span class="badge plain">Capcom CPS-2</span></div>
+<dl class="meta"><dt>Game</dt><dd>Street Fighter Zero 3 (Japan 980904)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>MAME set</dt><dd>sfz3j</dd><dt>Version</dt><dd>rc8</dd><dt>Updated</dt><dd>2026-12-14</dd></dl>
 <h2>Screenshots</h2>
 <figure class="shot single"><img src="../img/sfa3-restoration/title.png?v=c36aeeceeb" alt="Title screen."><figcaption>Title screen.</figcaption></figure>
 <figure class="shot single"><img src="../img/sfa3-restoration/00_single.png?v=7021faea24" alt="An opponent-specific win quote."><figcaption>An opponent-specific win quote.</figcaption></figure>
@@ -60,7 +60,7 @@
 <p>Street Fighter Alpha 3&#x27;s US arcade version cut each character&#x27;s win quotes down to eight generic lines. The Japanese game also has a quote for each opponent. This restoration brings back all 625 opponent-specific quotes, with all 825 of the Japanese game&#x27;s win quotes in English.</p>
 <p>Detailed stage locations return in English, in the original stage panels. Biographies, rival dialogue and endings follow the Japanese script in natural English that fits each character. Capcom&#x27;s English stays where it was accurate, and Alpha 3 MAX&#x27;s official wording is used where it fits.</p>
 <p>The game uses the Japanese 980904 revision&#x27;s gameplay and secret-character access, with its original difficulty and Turbo 1 defaults. Regulation starts OFF, restoring red hit blood and the full defeat and ending effects; the operator can still switch it ON. The arcade ending sequences are retained, with corrected backgrounds and colors.</p>
-<p>Alpha branding in the animated intro, character selection, player introductions and win screens, English A/X/V-ISM labels, descriptions and score rankings, Western names in the intro and fights, title and entry announcements, and English operator menus retain the USA presentation. It runs in MAME and HBMAME and on MiSTer with the jtcps2 core. Supply your own original Japanese sfz3j romset; split sets also need their sfa3 parent and QSound firmware.</p>
+<p>Alpha branding in the animated intro, character selection, player introductions and win screens, English A/X/V-ISM labels, descriptions and score rankings, Western names in the intro and fights, title and entry announcements, and English operator menus retain the USA presentation. It runs in MAME, HBMAME and FBNeo, and on MiSTer with the jtcps2 core. Supply your own original Japanese sfz3j romset. Split sets also need their sfa3 parent and QSound firmware.</p>
 <p>The optional Japanese edition keeps the original Japanese text and names, Zero branding and Z-ISM, with the same ending and portrait color corrections.</p>
 <p>This is a release candidate.</p>
 <h2>What's changed</h2><ul>
@@ -82,15 +82,15 @@ please <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">
 
 <div class="download">
   <div class="kind">Patch kit for MAME, HBMAME, FBNeo, MiSTer and original hardware, all 2 builds</div>
-  <div class="file"><a href="../downloads/sfa3-restoration-rc7-ips.zip?v=53a1123423">sfa3-restoration-rc7-ips.zip</a>
-  (654 KB)</div>
-  <div class="hash">SHA-256: 53a11234235e0708618bf967033972f83209f3ea6348c297d6dc6a7aefec1b40</div>
+  <div class="file"><a href="../downloads/sfa3-restoration-rc8-ips.zip?v=040ae1fd8d">sfa3-restoration-rc8-ips.zip</a>
+  (657 KB)</div>
+  <div class="hash">SHA-256: 040ae1fd8d8cc786a5b6e5948c6cf2aed5fe823a15bd83b7f62a90fd8bc80364</div>
 </div>
 <div class="download">
   <div class="kind">MiSTer MRAs only, all 2 builds</div>
-  <div class="file"><a href="../downloads/sfa3-restoration-rc7-mra.zip?v=c79ee4c965">sfa3-restoration-rc7-mra.zip</a>
+  <div class="file"><a href="../downloads/sfa3-restoration-rc8-mra.zip?v=7a5e7fbb43">sfa3-restoration-rc8-mra.zip</a>
   (299 KB)</div>
-  <div class="hash">SHA-256: c79ee4c9657f377feeaf36dada75cd8645213f3f3f69004ecf3c0d5db6f84d4e</div>
+  <div class="hash">SHA-256: 7a5e7fbb433a147b4530d0ed0805ac19c5248145343dda972899efcdeaf145be</div>
 </div>
 <p>You need your own dump of <strong>Street Fighter Zero 3 (Japan 980904)</strong> as the MAME
 set <code>sfz3j.zip</code>. Every build is made from that one set.
@@ -109,7 +109,7 @@ The kit remembers your choices and prepares required helpers and Python packages
 privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
 for the files to copy. Run the same command again to update.</p>
 <p>For MiSTer only, the separate MRA download can be used with your stock ROMs. The guided kit builds complete platform folders.</p><details><summary>Advanced command-line reference</summary><h2>How to apply</h2>
-<pre><code>unzip sfa3-restoration-rc7-ips.zip -d sfz3j-patch
+<pre><code>unzip sfa3-restoration-rc8-ips.zip -d sfz3j-patch
 cd sfz3j-patch
 python3 apply.py /path/to/sfz3j.zip --out-dir out</code></pre>
 <p>The script checks every file against the checksums below, applies the patches,
@@ -148,7 +148,7 @@ The MiSTer-only download holds the same MRAs, ready to copy.</p>
 <p><code>sz3.08c</code> (512 KB, original CRC32 <code>910c4a3b</code>) differs per build:</p>
 <table>
 <tr><th>Build</th><th>Patched CRC32</th></tr>
-<tr><td>English restoration</td><td class="mono">743184e5</td></tr>
+<tr><td>English restoration</td><td class="mono">e0f18e26</td></tr>
 <tr><td>Japanese restoration</td><td class="mono">unchanged</td></tr>
 </table>
 <p><code>sz3.09c</code> (512 KB, original CRC32 <code>b29e5199</code>) differs per build:</p>
@@ -214,8 +214,8 @@ The MiSTer-only download holds the same MRAs, ready to copy.</p>
 <p><code>sz3j.03c</code> (512 KB, original CRC32 <code>cadf4a51</code>) differs per build:</p>
 <table>
 <tr><th>Build</th><th>Patched CRC32</th></tr>
-<tr><td>English restoration</td><td class="mono">fe4e9a96</td></tr>
-<tr><td>Japanese restoration</td><td class="mono">17d9f938</td></tr>
+<tr><td>English restoration</td><td class="mono">38da4992</td></tr>
+<tr><td>Japanese restoration</td><td class="mono">8fd34f02</td></tr>
 </table>
 <p><code>sz3j.04c</code> (512 KB, original CRC32 <code>fcb31228</code>) differs per build:</p>
 <table>
@@ -226,6 +226,9 @@ The MiSTer-only download holds the same MRAs, ready to copy.</p>
 <h3>Darksoft CPS-2</h3>
 <p>The kit can build Darksoft CPS-2 flash files. Build them with <code>--platform darksoft --out-dir out</code>, then copy the selected game folder from <code>out/darksoft/games/</code> to the card's <code>games/</code> folder. Keep its flash files, key and NAME together. Follow the kit readme for build choices.</p>
 <h2 id="history">Release history</h2>
+<h3>rc8 (2026-12-14)</h3><ul>
+<li>Guy&#x27;s stage now shows the original US Mega Man sign in the English edition. The Japanese edition keeps Rockman.</li>
+</ul>
 <h3>rc7 (2026-11-28)</h3><ul>
 <li>Long English story lines no longer touch the right edge of the screen.</li>
 </ul>

@@ -3132,7 +3132,7 @@
       }
     },
     "sfa3-restoration": {
-      "current": "rc7",
+      "current": "rc8",
       "versions": {
         "rc5": {
           "current_revision": 4,
@@ -3324,6 +3324,51 @@
                   "name": "sfa3-restoration-rc7-mra.zip",
                   "sha256": "c79ee4c9657f377feeaf36dada75cd8645213f3f3f69004ecf3c0d5db6f84d4e",
                   "size": 305781
+                }
+              },
+              "kind": "rom"
+            }
+          }
+        },
+        "rc8": {
+          "current_revision": 1,
+          "date": "2026-12-14",
+          "files": {
+            "ips": {
+              "archive": "archive/040ae1fd8d8cc786a5b6e5948c6cf2aed5fe823a15bd83b7f62a90fd8bc80364/sfa3-restoration-rc8-ips.zip",
+              "name": "sfa3-restoration-rc8-ips.zip",
+              "sha256": "040ae1fd8d8cc786a5b6e5948c6cf2aed5fe823a15bd83b7f62a90fd8bc80364",
+              "size": 672321
+            },
+            "mra": {
+              "archive": "archive/7a5e7fbb433a147b4530d0ed0805ac19c5248145343dda972899efcdeaf145be/sfa3-restoration-rc8-mra.zip",
+              "name": "sfa3-restoration-rc8-mra.zip",
+              "sha256": "7a5e7fbb433a147b4530d0ed0805ac19c5248145343dda972899efcdeaf145be",
+              "size": 305794
+            }
+          },
+          "kind": "rom",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-14",
+              "files": {
+                "ips": {
+                  "archive": "archive/040ae1fd8d8cc786a5b6e5948c6cf2aed5fe823a15bd83b7f62a90fd8bc80364/sfa3-restoration-rc8-ips.zip",
+                  "name": "sfa3-restoration-rc8-ips.zip",
+                  "sha256": "040ae1fd8d8cc786a5b6e5948c6cf2aed5fe823a15bd83b7f62a90fd8bc80364",
+                  "size": 672321
+                },
+                "mra": {
+                  "archive": "archive/7a5e7fbb433a147b4530d0ed0805ac19c5248145343dda972899efcdeaf145be/sfa3-restoration-rc8-mra.zip",
+                  "name": "sfa3-restoration-rc8-mra.zip",
+                  "sha256": "7a5e7fbb433a147b4530d0ed0805ac19c5248145343dda972899efcdeaf145be",
+                  "size": 305794
                 }
               },
               "kind": "rom"
