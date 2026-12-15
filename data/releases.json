@@ -1322,21 +1322,44 @@
           }
         },
         "rc3": {
-          "current_revision": 1,
+          "current_revision": 2,
           "date": "2026-12-14",
           "files": {
             "kit": {
-              "archive": "archive/9f36f3a816953a717cdeb068489d5f445aea16dbf1c80ca8bf881406beea7152/msh-ex-rc3-kit.zip",
+              "archive": "archive/597c853ec6c9ae410128d95447c27207e4c8659713a568ad1f65199670989cad/msh-ex-rc3-kit.zip",
               "name": "msh-ex-rc3-kit.zip",
-              "sha256": "9f36f3a816953a717cdeb068489d5f445aea16dbf1c80ca8bf881406beea7152",
-              "size": 994038
+              "sha256": "597c853ec6c9ae410128d95447c27207e4c8659713a568ad1f65199670989cad",
+              "size": 994473
             }
           },
+          "game_contract_kind": "game-bytes",
+          "game_contract_sha256": "0945f8d42f6861e115953e1b0e15a248070a1fdcd56befbe734f4393fa60d942",
           "kind": "kit",
+          "kit_only_respin": {
+            "from_release_sha256": "42855d6a176a3e5cd8049a2f04d18f64dca4d21025c0313727f9ddf1f643779d",
+            "game_members": {
+              "kit": 22
+            },
+            "members_changed": {
+              "msh-ex-rc3-kit.zip": [
+                "_kit_runtime/arcadepatches.py",
+                "_kit_runtime/frontend.py",
+                "collection.json",
+                "manifest.json",
+                "readme.txt",
+                "standalone.json"
+              ]
+            }
+          },
           "promotions": [
             {
               "reason": "migration",
               "revision": 1
+            },
+            {
+              "date": "2026-12-14",
+              "reason": "kit-only respin",
+              "revision": 2
             }
           ],
           "revisions": {
@@ -1351,6 +1374,36 @@
                 }
               },
               "kind": "kit"
+            },
+            "2": {
+              "date": "2026-12-14",
+              "files": {
+                "kit": {
+                  "archive": "archive/597c853ec6c9ae410128d95447c27207e4c8659713a568ad1f65199670989cad/msh-ex-rc3-kit.zip",
+                  "name": "msh-ex-rc3-kit.zip",
+                  "sha256": "597c853ec6c9ae410128d95447c27207e4c8659713a568ad1f65199670989cad",
+                  "size": 994473
+                }
+              },
+              "game_contract_kind": "game-bytes",
+              "game_contract_sha256": "0945f8d42f6861e115953e1b0e15a248070a1fdcd56befbe734f4393fa60d942",
+              "kind": "kit",
+              "kit_only_respin": {
+                "from_release_sha256": "42855d6a176a3e5cd8049a2f04d18f64dca4d21025c0313727f9ddf1f643779d",
+                "game_members": {
+                  "kit": 22
+                },
+                "members_changed": {
+                  "msh-ex-rc3-kit.zip": [
+                    "_kit_runtime/arcadepatches.py",
+                    "_kit_runtime/frontend.py",
+                    "collection.json",
+                    "manifest.json",
+                    "readme.txt",
+                    "standalone.json"
+                  ]
+                }
+              }
             }
           }
         }
@@ -1520,27 +1573,58 @@
           }
         },
         "rc8": {
-          "current_revision": 1,
+          "current_revision": 2,
           "date": "2026-12-14",
           "files": {
             "ips": {
-              "archive": "archive/f1c2201d1b38874dcd4e6347d673debb284270c4bcd2343fb1ead31a51c34f4e/mshvsf-ex-rc8-ips.zip",
+              "archive": "archive/4232296903ba70aa43d4a4be1fb509470fb1d94709e1f85868ef1dd01e8251dd/mshvsf-ex-rc8-ips.zip",
               "name": "mshvsf-ex-rc8-ips.zip",
-              "sha256": "f1c2201d1b38874dcd4e6347d673debb284270c4bcd2343fb1ead31a51c34f4e",
-              "size": 1106838
+              "sha256": "4232296903ba70aa43d4a4be1fb509470fb1d94709e1f85868ef1dd01e8251dd",
+              "size": 1107326
             },
             "mra": {
-              "archive": "archive/d053104afa65eb782a8b1eec46137ad4d2abecb1ef65b9ce9095c72aececf4ac/mshvsf-ex-rc8-mra.zip",
+              "archive": "archive/6e6333a84b00c2519e92e739252aa758b3543bc9682fc7fd380042488201f927/mshvsf-ex-rc8-mra.zip",
               "name": "mshvsf-ex-rc8-mra.zip",
-              "sha256": "d053104afa65eb782a8b1eec46137ad4d2abecb1ef65b9ce9095c72aececf4ac",
-              "size": 517916
+              "sha256": "6e6333a84b00c2519e92e739252aa758b3543bc9682fc7fd380042488201f927",
+              "size": 517917
             }
           },
+          "game_contract_kind": "game-bytes",
+          "game_contract_sha256": "352f4a216eb9f41380e54f704a52a4e3d31f820732ef31d3f8f996afde81157d",
           "kind": "rom",
+          "kit_only_respin": {
+            "from_release_sha256": "8995f7f0957c5f5d91eaa606f668e6fbcddaa94efff32b43f7e3459e54fae5a4",
+            "game_members": {
+              "ips": 24,
+              "mra": 0
+            },
+            "members_changed": {
+              "mshvsf-ex-rc8-ips.zip": [
+                "_kit_runtime/arcadepatches.py",
+                "_kit_runtime/frontend.py",
+                "build-info.json",
+                "collection.json",
+                "fbneo_names.json",
+                "manifest.json",
+                "mister/_Arcade/_Arcade Patches/_Enhanced Versions/_Japan/Marvel Super Heroes Vs. Street Fighter EX (Japan).mra",
+                "readme.txt",
+                "standalone.json"
+              ],
+              "mshvsf-ex-rc8-mra.zip": [
+                "_Arcade/_Arcade Patches/_Enhanced Versions/_Japan/Marvel Super Heroes Vs. Street Fighter EX (Japan).mra",
+                "readme.txt"
+              ]
+            }
+          },
           "promotions": [
             {
               "reason": "migration",
               "revision": 1
+            },
+            {
+              "date": "2026-12-14",
+              "reason": "kit-only respin",
+              "revision": 2
             }
           ],
           "revisions": {
@@ -1561,6 +1645,50 @@
                 }
               },
               "kind": "rom"
+            },
+            "2": {
+              "date": "2026-12-14",
+              "files": {
+                "ips": {
+                  "archive": "archive/4232296903ba70aa43d4a4be1fb509470fb1d94709e1f85868ef1dd01e8251dd/mshvsf-ex-rc8-ips.zip",
+                  "name": "mshvsf-ex-rc8-ips.zip",
+                  "sha256": "4232296903ba70aa43d4a4be1fb509470fb1d94709e1f85868ef1dd01e8251dd",
+                  "size": 1107326
+                },
+                "mra": {
+                  "archive": "archive/6e6333a84b00c2519e92e739252aa758b3543bc9682fc7fd380042488201f927/mshvsf-ex-rc8-mra.zip",
+                  "name": "mshvsf-ex-rc8-mra.zip",
+                  "sha256": "6e6333a84b00c2519e92e739252aa758b3543bc9682fc7fd380042488201f927",
+                  "size": 517917
+                }
+              },
+              "game_contract_kind": "game-bytes",
+              "game_contract_sha256": "352f4a216eb9f41380e54f704a52a4e3d31f820732ef31d3f8f996afde81157d",
+              "kind": "rom",
+              "kit_only_respin": {
+                "from_release_sha256": "8995f7f0957c5f5d91eaa606f668e6fbcddaa94efff32b43f7e3459e54fae5a4",
+                "game_members": {
+                  "ips": 24,
+                  "mra": 0
+                },
+                "members_changed": {
+                  "mshvsf-ex-rc8-ips.zip": [
+                    "_kit_runtime/arcadepatches.py",
+                    "_kit_runtime/frontend.py",
+                    "build-info.json",
+                    "collection.json",
+                    "fbneo_names.json",
+                    "manifest.json",
+                    "mister/_Arcade/_Arcade Patches/_Enhanced Versions/_Japan/Marvel Super Heroes Vs. Street Fighter EX (Japan).mra",
+                    "readme.txt",
+                    "standalone.json"
+                  ],
+                  "mshvsf-ex-rc8-mra.zip": [
+                    "_Arcade/_Arcade Patches/_Enhanced Versions/_Japan/Marvel Super Heroes Vs. Street Fighter EX (Japan).mra",
+                    "readme.txt"
+                  ]
+                }
+              }
             }
           }
         }
