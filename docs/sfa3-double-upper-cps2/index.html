@@ -49,8 +49,8 @@
 <a class="back" href="../">&larr; All patches</a>
 <h1>Street Fighter Alpha 3 MAX (CPS-2)</h1>
 <p class="subtitle">Arcade backport</p>
-<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc2</span><span class="badge plain">Capcom CPS-2 with the CPS+ core</span></div>
-<dl class="meta"><dt>Game</dt><dd>Street Fighter Alpha 3 MAX / Zero 3 Double Upper</dd><dt>Hardware</dt><dd>Capcom CPS-2 with the CPS+ core</dd><dt>MAME set</dt><dd>sfa3max / sfz3dup</dd><dt>Version</dt><dd>rc2</dd><dt>Updated</dt><dd>2026-12-10</dd></dl>
+<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc3</span><span class="badge plain">Capcom CPS-2 with the CPS+ core</span></div>
+<dl class="meta"><dt>Game</dt><dd>Street Fighter Alpha 3 MAX / Zero 3 Double Upper</dd><dt>Hardware</dt><dd>Capcom CPS-2 with the CPS+ core</dd><dt>MAME set</dt><dd>sfa3max / sfz3dup</dd><dt>Version</dt><dd>rc3</dd><dt>Updated</dt><dd>2026-12-14</dd></dl>
 <h2>Screenshots</h2>
 <figure class="shot"><div class="pair"><div><p class="label">Japan</p><img src="../img/sfa3-double-upper-cps2/00_before.png?v=9e465efc50" alt="Japan: The Japanese and USA title screens."></div><div><p class="label">USA</p><img src="../img/sfa3-double-upper-cps2/00_after.png?v=0de47dea72" alt="USA: The Japanese and USA title screens."></div></div><figcaption>The Japanese and USA title screens.</figcaption></figure>
 <figure class="shot single"><img src="../img/sfa3-double-upper-cps2/01_single.png?v=670ff8da4a" alt="Eagle, Maki, Yun and Ingrid join the Upper roster."><figcaption>Eagle, Maki, Yun and Ingrid join the Upper roster.</figcaption></figure>
@@ -61,10 +61,12 @@
 <p>Street Fighter Alpha 3 MAX comes to CPS-2 as an arcade game, built on Street Fighter Alpha 3 Upper (CPS-2). Eagle, Maki, Yun and Ingrid join Upper’s roster with their own select cells, story scenes, endings and attract appearances.</p>
 <p>The USA build is Street Fighter Alpha 3 MAX in English. The Japan build is Street Fighter Zero 3 Double Upper and keeps Japanese text and names.</p>
 <p>This version includes Arcade mode and its two-player challenge. World Tour and the other console modes are not included.</p>
+<p>To choose a mode after picking a fighter, open Configuration, then Game in the service menu. Turn on MODE SELECT below GAME SPEED and save your settings. It defaults to off. The original Start button shortcuts still work when unlocked.</p>
 <p>On MiSTer, it requires the included CPS+ core and 128 MB SDRAM. Computer play requires an HBMAME or FBNeo build that includes the MAX and Double Upper sets. This is a release candidate.</p>
 <h2>What's changed</h2><ul>
 <li>Eagle, Maki, Yun and Ingrid join the playable roster, with their own moves, win quotes, story scenes and arcade endings</li>
 <li>Includes everything in Street Fighter Alpha 3 Upper (CPS-2)</li>
+<li>Optional Mode Select for Normal, Mazi, Saikyo and Classic</li>
 <li>USA (English) and Japan versions</li>
 </ul>
 <h2>Download</h2>
@@ -73,14 +75,14 @@
 
 <div class="download">
   <div class="kind">Reconstruction kit, rebuilds from your own disc + romset</div>
-  <div class="file"><a href="../downloads/sfa3-double-upper-cps2-rc2-kit.zip?v=4479f11e30">sfa3-double-upper-cps2-rc2-kit.zip</a>
+  <div class="file"><a href="../downloads/sfa3-double-upper-cps2-rc3-kit.zip?v=114043dc63">sfa3-double-upper-cps2-rc3-kit.zip</a>
   (14.9 MB)</div>
-  <div class="hash">SHA-256: 4479f11e30834215e24b7af53dc144f77a1a71db31083c8fb5c941c5543ebc19</div>
+  <div class="hash">SHA-256: 114043dc6330c06e7b9dfa3f8e56b958a794bc2a3be8efa91d0b3fc793aa991e</div>
 </div>
 <p>The kit is our reconstruction code and a short list of byte patches.
 Everything else is rebuilt on your machine from files you already own.</p>
 <h3>What you supply</h3>
-<ul><li>Your own arcade ROM sets sfa3, sfa3u, sfz3j and qsound in canonical MAME format.</li><li>Your own USA Street Fighter Alpha Anthology and Japanese Street Fighter Zero: Fighter’s Generation PS2 disc images.</li><li>Your own Street Fighter Zero 3 Upper NAOMI GD-ROM CHD and sfz3ugd.zip PIC archive.</li><li>Your own USA Street Fighter Alpha 3 MAX PSP disc image for the USA version, and your own Japanese Street Fighter Zero 3 Double Upper PSP disc image for the Japan version.</li><li>The Arcade Patches builder app prepares Python and its dependencies. To build by hand: Python 3.12 or newer, NumPy 2.2.6 and chdman.</li></ul>
+<ul><li>Your own arcade ROM sets sfa3, sfa3u, sfz3j and qsound in canonical MAME format.</li><li>Your own USA Street Fighter Alpha Anthology and Japanese Street Fighter Zero: Fighter’s Generation PS2 disc images.</li><li>Your own Street Fighter Zero 3 Upper NAOMI GD-ROM CHD and sfz3ugd.zip PIC archive.</li><li>Your own USA Street Fighter Alpha 3 MAX PSP disc image for the USA version, and your own Japanese Street Fighter Zero 3 Double Upper PSP disc image for the Japan version.</li><li>The Arcade Patches builder app prepares Python and its dependencies. To build by hand, use Python 3.12 or 3.13 with NumPy 2.2.6 and chdman.</li></ul>
 <h2>Build or update</h2>
 <p>Extract the kit, open a terminal in its folder, and run:</p>
 <pre><code>python3 apply.py</code></pre>
@@ -90,12 +92,21 @@ The kit remembers your choices and prepares required helpers and Python packages
 privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
 for the files to copy. Run the same command again to update.</p>
 <details><summary>Advanced command-line reference</summary><h2>How to build</h2>
-<pre><code>unzip sfa3-double-upper-cps2-rc2-kit.zip -d sfa3-double-upper-cps2
+<pre><code>unzip sfa3-double-upper-cps2-rc3-kit.zip -d sfa3-double-upper-cps2
 cd sfa3-double-upper-cps2
 python3 apply.py --rompath /path/to/roms --ps2-us /path/to/us.chd --ps2-jp /path/to/jp.chd --naomi-chd /path/to/gdl-0002.chd --naomi-pic /path/to/sfz3ugd.zip --psp-us /path/to/max-us.iso --psp-jp /path/to/double-upper-jp.iso --chdman /path/to/chdman --work /external/fresh-work --out-dir /external/fresh-output</code></pre>
 </details>
 
 <h2 id="history">Release history</h2>
+<h3>rc3 (2026-12-14)</h3><ul>
+<li>Added an optional Mode Select screen with separate choices for each player. Moving the cursor, confirming a choice and letting time run out all play a sound.</li>
+<li>Updated to Upper RC6. Busy fights slow down less often. Fixed throw directions, the life bars in Las Vegas and the portrait glitch before Akuma fights Adon.</li>
+<li>Scores are blue with a dark outline, GUARD is lighter and HIT matches the orange combo count. The USA version shows the Mega Man sign on Guy’s stage.</li>
+<li>Rankings keep your costume color and show the correct place when you enter your initials. The map stays clear until the winner appears.</li>
+<li>Restored missing sounds for Maki’s attacks and Blanka’s watermelon bounce in his intro with Ingrid.</li>
+<li>Shin M. Bison has a gold life bar and no ISM label on the versus screen. Ingrid’s attacks in the demo match their colors in a fight.</li>
+<li>Fixed the ending when Evil Ryu loses the final fight to Shin Akuma.</li>
+</ul>
 <h3>rc2 (2026-12-10)</h3><ul>
 <li>Fixed the new fighters’ endings: Eagle, Maki, Yun and Ingrid no longer show broken graphics, text or credits. Every ending now rolls the Upper staff credits, and M. Bison’s defeat card in the new fighters’ endings has the PSP’s tint.</li>
 <li>Fixed Ingrid’s Sun Delta corrupting her colors and the screen and leaving the music playing, and her super finish now shows its background. Her high reversal and Sun Upper and Sun Lower knock opponents down properly.</li>
