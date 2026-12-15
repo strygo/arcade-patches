@@ -280,6 +280,177 @@
       "subtitle": "Hardware interface and ROM profiles",
       "summary": "The CPS-2+ specification defines the program ROM, graphics and sound extensions to stock Capcom CPS-2.",
       "title": "CPS-2+ specification"
+    },
+    {
+      "intro": [
+        "Wolf Unit Plus is a MiSTer core for the Midway Wolf Unit, the arcade board behind Mortal Kombat 3 and Ultimate Mortal Kombat 3. It is a fork of blahm1d's Wolf Unit core with room for games larger than the original board could hold: twice the program and more graphics. It is for anyone playing Mortal Kombat Trilogy on MiSTer, and it comes with that kit.",
+        "Each extension stays off unless a game's launcher (MRA) asks for it. A stock Wolf Unit game loads and runs exactly as it does on the original core. Values prefixed with 0x are hexadecimal, and MiB means 1,048,576 bytes."
+      ],
+      "related": [
+        {
+          "label": "Wolf Unit Plus source",
+          "note": "the GPL-3.0 fork of blahm1d's Wolf Unit core, with the main, wide and gfx64 branches",
+          "url": "https://github.com/strygo/wolfunit-mkt"
+        },
+        {
+          "label": "Wolf Unit MiSTer core",
+          "note": "blahm1d's original core and its releases",
+          "url": "https://github.com/blahm1d/MiSTer-cores"
+        },
+        {
+          "label": "Mortal Kombat Trilogy",
+          "note": "the arcade backport that runs on Wolf Unit Plus",
+          "url": "../mk-trilogy/"
+        },
+        {
+          "label": "CPS-2+ specification",
+          "note": "the same kind of extension for Capcom CPS-2",
+          "url": "../cps2-plus/"
+        }
+      ],
+      "section": "hardware",
+      "sections": [
+        {
+          "heading": "Why it exists",
+          "paragraphs": [
+            "Mortal Kombat Trilogy runs on Ultimate Mortal Kombat 3's arcade engine but carries the PlayStation game's whole roster and stages. That takes 2 MiB of program instead of 1, and 32 graphics ROMs instead of 20. The original core holds 1 MiB of program and places at most 20 graphics ROMs. No ROM layout or launcher can get past that: the core never answers at the extra program addresses and has nowhere to put the extra graphics. The core itself has to grow."
+          ]
+        },
+        {
+          "after": [
+            "Nothing else changes: the processor, video timing, the sound board, the security chip and saved settings all work as they do on the original core."
+          ],
+          "heading": "What it adds",
+          "table": {
+            "columns": [
+              "Part",
+              "Wolf Unit core",
+              "Wolf Unit Plus"
+            ],
+            "rows": [
+              [
+                "Program ROM",
+                "1 MiB",
+                "2 MiB"
+              ],
+              [
+                "Graphics ROMs",
+                "20 ROMs of 1 MiB in five fixed groups, within 32 MiB",
+                "32 ROMs filling 32 MiB, or up to 64 ROMs filling 64 MiB"
+              ],
+              [
+                "Sound ROMs",
+                "eight of 1 MiB",
+                "eight of 1 MiB (unchanged)"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "2 MiB program window",
+          "paragraphs": [
+            "A stock Wolf Unit board answers program reads at 0xff800000 \u2013 0xffffffff, 1 MiB. With the wide flag set, Wolf Unit Plus also answers at 0xff000000 \u2013 0xff7fffff, so a 2 MiB program fills 0xff000000 \u2013 0xffffffff. The upper MiB stays exactly where a stock board's program answers, and the core keeps it in the same place in memory as before. The launcher sends the two program ROMs as 1 MiB each instead of 512 KiB each."
+          ]
+        },
+        {
+          "heading": "32-ROM graphics loader",
+          "paragraphs": [
+            "The original core's graphics store already holds 32 MiB, and the blitter and the processor's graphics window reach all of it. Its loader is the limit: it places 20 ROMs in five groups of four, at 0, 4, 8, 12 and 20 MiB, and a sixth group would land on top of the first. With the wide flag set, the loader places group n at n \u00d7 4 MiB, so a launcher lists 32 ROMs in address order and fills all eight groups."
+          ]
+        },
+        {
+          "heading": "64 MiB graphics",
+          "paragraphs": [
+            "A second flag bit adds one more graphics address bit. With it set, the blitter draws pictures anywhere below 64 MiB instead of stopping at 32 MiB, and the loader places groups 8 to 15 at 32 to 64 MiB. The lower 32 MiB stays where stock games keep it in the MiSTer's memory. The upper 32 MiB gets its own area, clear of everything else the core and the MiSTer use.",
+            "The processor's own graphics window stays at 32 MiB, so the added space holds pictures the blitter draws, not data the program reads. With the bit clear, the core behaves as the 32 MiB core. Mortal Kombat Trilogy fits in 32 MiB and leaves this bit off."
+          ]
+        },
+        {
+          "after": [
+            "The 64 MiB bit is used together with the wide bit. Mortal Kombat Trilogy's launcher sends 0x03 0x01: profile 3 with the wide flag."
+          ],
+          "heading": "Turning the extensions on",
+          "paragraphs": [
+            "A Wolf Unit launcher sends one profile byte that picks the game's controls and security answers. Ultimate Mortal Kombat 3 is profile 3. Wolf Unit Plus reads an optional second byte as flags. Stock launchers send only the first byte, and every first byte clears the flags, so a stock game started after an extended one runs stock."
+          ],
+          "table": {
+            "columns": [
+              "Second byte",
+              "Program",
+              "Graphics"
+            ],
+            "rows": [
+              [
+                "none (stock launchers)",
+                "1 MiB",
+                "20 ROMs, as the original core"
+              ],
+              [
+                "0x01 (wide)",
+                "2 MiB",
+                "32 ROMs, 32 MiB"
+              ],
+              [
+                "0x03 (wide and 64 MiB)",
+                "2 MiB",
+                "32 to 64 ROMs in whole groups of four, up to 64 MiB"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Games",
+          "paragraphs": [
+            "Mortal Kombat Trilogy uses the 2 MiB program window and the 32-ROM graphics loader, with eight sound ROMs."
+          ]
+        },
+        {
+          "heading": "Wolf Unit games",
+          "paragraphs": [
+            "The original core runs seven games: Mortal Kombat 3, Ultimate Mortal Kombat 3, NBA Hangtime, NBA Maximum Hangtime, Open Ice, Rampage World Tour and WWF WrestleMania. Their launchers never set the flags, so Wolf Unit Plus loads and places everything those games use exactly as the original core does.",
+            "Wolf Unit Plus is its own core file. Installing it doesn't replace the original core or change the launchers that use it."
+          ]
+        },
+        {
+          "heading": "Getting it",
+          "paragraphs": [
+            "Wolf Unit Plus comes with the Mortal Kombat Trilogy kit. The kit's mister folder holds the core in _Arcade/cores and the game's launcher under _Arcade/_Arcade Patches/_Backports. Copy the folder's contents to the root of the MiSTer's SD card. There is no separate download."
+          ]
+        },
+        {
+          "heading": "Source and license",
+          "paragraphs": [
+            "The Wolf Unit core is the work of blahm1d. Wolf Unit Plus is a fork of it and is free software under the same GPL-3.0 license. Its complete source is at github.com/strygo/wolfunit-mkt. The main branch holds blahm1d's October 5, 2026 release source unchanged, wide adds the program window and the 32-ROM loader, and gfx64 adds 64 MiB graphics.",
+            "The Mortal Kombat Trilogy launcher is written on blahm1d's Ultimate Mortal Kombat 3 launcher and keeps its GPLv2 license."
+          ]
+        },
+        {
+          "heading": "Version history",
+          "table": {
+            "columns": [
+              "Date",
+              "Branch",
+              "Changes"
+            ],
+            "rows": [
+              [
+                "December 14, 2026",
+                "gfx64",
+                "Added 64 MiB graphics, turned on by bit 1 of the second profile byte."
+              ],
+              [
+                "December 1, 2026",
+                "wide",
+                "First version: the 2 MiB program window and the 32-ROM graphics loader, turned on by bit 0 of the second profile byte."
+              ]
+            ]
+          }
+        }
+      ],
+      "slug": "wolfunit-plus",
+      "subtitle": "MiSTer core and ROM profiles",
+      "summary": "Wolf Unit Plus extends blahm1d's Midway Wolf Unit MiSTer core with a 2 MiB program window and 32 or 64 MiB of graphics, for games too big for the original board.",
+      "title": "Wolf Unit Plus"
     }
   ],
   "patches": [

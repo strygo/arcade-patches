@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-14XT5KXKKH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-14XT5KXKKH');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wolf Unit Plus · Arcade Patches</title>
+<meta name="description" content="Wolf Unit Plus extends blahm1d&#x27;s Midway Wolf Unit MiSTer core with a 2 MiB program window and 32 or 64 MiB of graphics, for games too big for the original board.">
+<link rel="canonical" href="https://arcadepatches.com/wolfunit-plus/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Arcade Patches">
+<meta property="og:title" content="Wolf Unit Plus">
+<meta property="og:description" content="Wolf Unit Plus extends blahm1d&#x27;s Midway Wolf Unit MiSTer core with a 2 MiB program window and 32 or 64 MiB of graphics, for games too big for the original board.">
+<meta property="og:url" content="https://arcadepatches.com/wolfunit-plus/">
+<meta property="og:image" content="https://arcadepatches.com/img/social/arcade-patches-2a11f7cf31.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Wolf Unit Plus">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@ArcadePatches">
+<meta name="twitter:title" content="Wolf Unit Plus">
+<meta name="twitter:description" content="Wolf Unit Plus extends blahm1d&#x27;s Midway Wolf Unit MiSTer core with a 2 MiB program window and 32 or 64 MiB of graphics, for games too big for the original board.">
+<meta name="twitter:image" content="https://arcadepatches.com/img/social/arcade-patches-2a11f7cf31.png">
+<link rel="icon" href="../favicon.png" type="image/png" sizes="64x64">
+<link rel="alternate icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css?v=3c47e56187">
+</head>
+<body>
+<header class="site">
+  <div class="inner">
+    <a class="brand" href="../">
+      <img class="logo" src="../logo.png" width="48" height="48" alt="">
+      <span><span class="home">Arcade Patches</span>
+      <span class="tagline">Translations, restorations and arranged soundtracks for classic arcade games.</span></span>
+    </a>
+    <nav><a href="../tools/">Tools</a><a href="../about/">About</a><a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Forum</a><a href="https://x.com/ArcadePatches">X</a></nav>
+  </div>
+</header>
+<main>
+<a class="back" href="../">&larr; All patches</a>
+<h1>Wolf Unit Plus</h1>
+<p class="subtitle">MiSTer core and ROM profiles</p>
+<p>Wolf Unit Plus is a MiSTer core for the Midway Wolf Unit, the arcade board behind Mortal Kombat 3 and Ultimate Mortal Kombat 3. It is a fork of blahm1d&#x27;s Wolf Unit core with room for games larger than the original board could hold: twice the program and more graphics. It is for anyone playing Mortal Kombat Trilogy on MiSTer, and it comes with that kit.</p>
+<p>Each extension stays off unless a game&#x27;s launcher (MRA) asks for it. A stock Wolf Unit game loads and runs exactly as it does on the original core. Values prefixed with 0x are hexadecimal, and MiB means 1,048,576 bytes.</p>
+<h2>Why it exists</h2>
+<p>Mortal Kombat Trilogy runs on Ultimate Mortal Kombat 3&#x27;s arcade engine but carries the PlayStation game&#x27;s whole roster and stages. That takes 2 MiB of program instead of 1, and 32 graphics ROMs instead of 20. The original core holds 1 MiB of program and places at most 20 graphics ROMs. No ROM layout or launcher can get past that: the core never answers at the extra program addresses and has nowhere to put the extra graphics. The core itself has to grow.</p>
+<h2>What it adds</h2>
+<table class="compare"><thead><tr><th>Part</th><th>Wolf Unit core</th><th>Wolf Unit Plus</th></tr></thead><tbody><tr><th scope="row">Program ROM</th><td>1 MiB</td><td>2 MiB</td></tr><tr><th scope="row">Graphics ROMs</th><td>20 ROMs of 1 MiB in five fixed groups, within 32 MiB</td><td>32 ROMs filling 32 MiB, or up to 64 ROMs filling 64 MiB</td></tr><tr><th scope="row">Sound ROMs</th><td>eight of 1 MiB</td><td>eight of 1 MiB (unchanged)</td></tr></tbody></table>
+<p>Nothing else changes: the processor, video timing, the sound board, the security chip and saved settings all work as they do on the original core.</p>
+<h2>2 MiB program window</h2>
+<p>A stock Wolf Unit board answers program reads at 0xff800000 – 0xffffffff, 1 MiB. With the wide flag set, Wolf Unit Plus also answers at 0xff000000 – 0xff7fffff, so a 2 MiB program fills 0xff000000 – 0xffffffff. The upper MiB stays exactly where a stock board&#x27;s program answers, and the core keeps it in the same place in memory as before. The launcher sends the two program ROMs as 1 MiB each instead of 512 KiB each.</p>
+<h2>32-ROM graphics loader</h2>
+<p>The original core&#x27;s graphics store already holds 32 MiB, and the blitter and the processor&#x27;s graphics window reach all of it. Its loader is the limit: it places 20 ROMs in five groups of four, at 0, 4, 8, 12 and 20 MiB, and a sixth group would land on top of the first. With the wide flag set, the loader places group n at n × 4 MiB, so a launcher lists 32 ROMs in address order and fills all eight groups.</p>
+<h2>64 MiB graphics</h2>
+<p>A second flag bit adds one more graphics address bit. With it set, the blitter draws pictures anywhere below 64 MiB instead of stopping at 32 MiB, and the loader places groups 8 to 15 at 32 to 64 MiB. The lower 32 MiB stays where stock games keep it in the MiSTer&#x27;s memory. The upper 32 MiB gets its own area, clear of everything else the core and the MiSTer use.</p>
+<p>The processor&#x27;s own graphics window stays at 32 MiB, so the added space holds pictures the blitter draws, not data the program reads. With the bit clear, the core behaves as the 32 MiB core. Mortal Kombat Trilogy fits in 32 MiB and leaves this bit off.</p>
+<h2>Turning the extensions on</h2>
+<p>A Wolf Unit launcher sends one profile byte that picks the game&#x27;s controls and security answers. Ultimate Mortal Kombat 3 is profile 3. Wolf Unit Plus reads an optional second byte as flags. Stock launchers send only the first byte, and every first byte clears the flags, so a stock game started after an extended one runs stock.</p>
+<table class="compare"><thead><tr><th>Second byte</th><th>Program</th><th>Graphics</th></tr></thead><tbody><tr><th scope="row">none (stock launchers)</th><td>1 MiB</td><td>20 ROMs, as the original core</td></tr><tr><th scope="row">0x01 (wide)</th><td>2 MiB</td><td>32 ROMs, 32 MiB</td></tr><tr><th scope="row">0x03 (wide and 64 MiB)</th><td>2 MiB</td><td>32 to 64 ROMs in whole groups of four, up to 64 MiB</td></tr></tbody></table>
+<p>The 64 MiB bit is used together with the wide bit. Mortal Kombat Trilogy&#x27;s launcher sends 0x03 0x01: profile 3 with the wide flag.</p>
+<h2>Games</h2>
+<p>Mortal Kombat Trilogy uses the 2 MiB program window and the 32-ROM graphics loader, with eight sound ROMs.</p>
+<h2>Wolf Unit games</h2>
+<p>The original core runs seven games: Mortal Kombat 3, Ultimate Mortal Kombat 3, NBA Hangtime, NBA Maximum Hangtime, Open Ice, Rampage World Tour and WWF WrestleMania. Their launchers never set the flags, so Wolf Unit Plus loads and places everything those games use exactly as the original core does.</p>
+<p>Wolf Unit Plus is its own core file. Installing it doesn&#x27;t replace the original core or change the launchers that use it.</p>
+<h2>Getting it</h2>
+<p>Wolf Unit Plus comes with the Mortal Kombat Trilogy kit. The kit&#x27;s mister folder holds the core in _Arcade/cores and the game&#x27;s launcher under _Arcade/_Arcade Patches/_Backports. Copy the folder&#x27;s contents to the root of the MiSTer&#x27;s SD card. There is no separate download.</p>
+<h2>Source and license</h2>
+<p>The Wolf Unit core is the work of blahm1d. Wolf Unit Plus is a fork of it and is free software under the same GPL-3.0 license. Its complete source is at github.com/strygo/wolfunit-mkt. The main branch holds blahm1d&#x27;s October 5, 2026 release source unchanged, wide adds the program window and the 32-ROM loader, and gfx64 adds 64 MiB graphics.</p>
+<p>The Mortal Kombat Trilogy launcher is written on blahm1d&#x27;s Ultimate Mortal Kombat 3 launcher and keeps its GPLv2 license.</p>
+<h2>Version history</h2>
+<table class="compare"><thead><tr><th>Date</th><th>Branch</th><th>Changes</th></tr></thead><tbody><tr><th scope="row">December 14, 2026</th><td>gfx64</td><td>Added 64 MiB graphics, turned on by bit 1 of the second profile byte.</td></tr><tr><th scope="row">December 1, 2026</th><td>wide</td><td>First version: the 2 MiB program window and the 32-ROM graphics loader, turned on by bit 0 of the second profile byte.</td></tr></tbody></table>
+<h2>Related projects</h2><ul><li><a href="https://github.com/strygo/wolfunit-mkt">Wolf Unit Plus source</a>, the GPL-3.0 fork of blahm1d&#x27;s Wolf Unit core, with the main, wide and gfx64 branches</li><li><a href="https://github.com/blahm1d/MiSTer-cores">Wolf Unit MiSTer core</a>, blahm1d&#x27;s original core and its releases</li><li><a href="../mk-trilogy/">Mortal Kombat Trilogy</a>, the arcade backport that runs on Wolf Unit Plus</li><li><a href="../cps2-plus/">CPS-2+ specification</a>, the same kind of extension for Capcom CPS-2</li></ul>
+</main>
+<footer class="site">
+  <div class="inner">
+    <p>These are free, unofficial fan patches. This site is not affiliated with or endorsed
+    by Capcom. All game titles, characters, and artwork remain the property of their
+    respective owners. No ROMs or other copyrighted game data are hosted here.</p>
+    <p><a href="../about/">About</a> · <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Support forum</a> · <a href="https://x.com/ArcadePatches">@ArcadePatches on X</a> · <a href="../legal.html">Legal &amp; disclaimers</a></p>
+  </div>
+</footer>
+</body>
+</html>
