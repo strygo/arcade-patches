@@ -50,6 +50,11 @@
       "size": 230194,
       "url": "https://arcadepatches.com/downloads/archive/8c7907357590e994c64fc8561c329385e029131308f6329c40a68afed6ba7177/hsf2-restoration-rc3-ips.zip"
     },
+    "mk-trilogy-kit": {
+      "sha256": "d6917fcd6cc77a0d64819f29c99d1697c04274700305ec6b082c4aefb46c0968",
+      "size": 28648492,
+      "url": "https://arcadepatches.com/downloads/archive/d6917fcd6cc77a0d64819f29c99d1697c04274700305ec6b082c4aefb46c0968/mk-trilogy-rc1-kit.zip"
+    },
     "msh-english-restoration-kit": {
       "sha256": "2e3e7a5cbc222c42cee40681d5c568b76e1b54f0e4c60cf7c75da4a8c1ebbbc7",
       "size": 268825,
@@ -315,7 +320,7 @@
       "url": "https://arcadepatches.com/downloads/archive/110f342cc4a2e6f33fd9ef696a8aea4a7bcf6ed12325d36d61728e817f42e678/xmvsf-restoration-rc1-ips.zip"
     }
   },
-  "generation": 271,
+  "generation": 272,
   "launcher": {
     "url": "https://arcadepatches.com/arcadepatches/",
     "version": "0.1.10"
@@ -361,6 +366,10 @@
     "hsf2-restoration": {
       "current": "hsf2-restoration-rc3-r1",
       "title": "Hyper Street Fighter II: The Anniversary Edition \u00b7 English restoration"
+    },
+    "mk-trilogy": {
+      "current": "mk-trilogy-rc1-r1",
+      "title": "Mortal Kombat Trilogy"
     },
     "msh-english-restoration": {
       "current": "msh-english-restoration-rc1-r2",
@@ -600,6 +609,17 @@
       },
       "game_version": "rc3",
       "kit": "hsf2-restoration-kit",
+      "kit_revision": 1
+    },
+    "mk-trilogy-rc1-r1": {
+      "definition": {
+        "kind": "native-kit-v1",
+        "sha256": "07f67cb450d226090497bb84ce25055070e567950bdefd10959136c2cb1d64db",
+        "size": 127363,
+        "url": "https://arcadepatches.com/catalog/v1/definitions/07f67cb450d226090497bb84ce25055070e567950bdefd10959136c2cb1d64db.json"
+      },
+      "game_version": "rc1",
+      "kit": "mk-trilogy-kit",
       "kit_revision": 1
     },
     "msh-english-restoration-rc1-r2": {
