@@ -75,24 +75,32 @@
 <li>The arcade game&#x27;s coinage, attract mode, operator settings, two-on-two and eight-player tournament.</li>
 </ul>
 <h2>Download</h2>
+<p>Tools updated 2026-12-15. Game version unchanged.</p>
 
 
-<p>Merged, split and complete archives and extracted ROM folders are accepted. Use <code>--rompath /path/to/roms</code> (repeatable) and <code>--check</code> to verify arcade inputs before rebuilding from your disc. 7z needs installed 7-Zip; ZIP does not.</p>
 <div class="download">
   <div class="kind">Reconstruction kit, rebuilds from your own disc + romset</div>
-  <div class="file"><a href="../downloads/mk-trilogy-rc1-kit.zip?v=d6917fcd6c">mk-trilogy-rc1-kit.zip</a>
-  (27.3 MB)</div>
-  <div class="hash">SHA-256: d6917fcd6cc77a0d64819f29c99d1697c04274700305ec6b082c4aefb46c0968</div>
+  <div class="file"><a href="../downloads/mk-trilogy-rc1-kit.zip?v=721cbc5058">mk-trilogy-rc1-kit.zip</a>
+  (27.4 MB)</div>
+  <div class="hash">SHA-256: 721cbc50588e8c0a8823db8ab8cccd2e509467c4a95136b76535ebbb52778683</div>
 </div>
 <p>The kit is our reconstruction code and a short list of byte patches.
 Everything else is rebuilt on your machine from files you already own.</p>
 <h3>What you supply</h3>
-<ul><li>Your own Ultimate Mortal Kombat 3 (rev 1.2), Mortal Kombat 3 (rev 2.1), Mortal Kombat II (rev 3.1) and Mortal Kombat (rev 5.0 T-Unit) arcade ROMs (umk3, mk3, mk2, mk), in canonical MAME format.</li><li>Your own Mortal Kombat Trilogy (USA) (Rev 1) PlayStation disc image, as CHD or CUE/BIN.</li><li>Python 3.9 or newer. CHD images are decoded with chdman, which the kit finds or downloads; CUE/BIN images need nothing else.</li></ul>
-<h2>How to build</h2>
+<ul><li>Your own Ultimate Mortal Kombat 3 (rev 1.2), Mortal Kombat 3 (rev 2.1), Mortal Kombat II (rev 3.1) and Mortal Kombat (rev 5.0 T-Unit) arcade ROMs (umk3, mk3, mk2, mk), in canonical MAME format.</li><li>Your own Mortal Kombat Trilogy (USA) (Rev 1) PlayStation disc image, as CHD or CUE/BIN.</li><li>Python 3.10 or newer. CHD images are decoded with chdman, which the kit finds or downloads; CUE/BIN images need nothing else.</li></ul>
+<h2>Build or update</h2>
+<p>Extract the kit, open a terminal in its folder, and run:</p>
+<pre><code>python3 apply.py</code></pre>
+<p>On Windows, use <code>py -3.13 apply.py</code>. Choose <strong>Build or update</strong>,
+then select your media folders and available outputs. Your media can stay where it is.
+The kit remembers your choices and prepares required helpers and Python packages
+privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
+for the files to copy. Run the same command again to update.</p>
+<details><summary>Advanced command-line reference</summary><h2>How to build</h2>
 <pre><code>unzip mk-trilogy-rc1-kit.zip -d mk-trilogy
 cd mk-trilogy
 python3 apply.py --rompath /path/to/roms --psx /path/to/trilogy.chd --out-dir /path/to/new-output</code></pre>
-
+</details>
 
 <h2 id="history">Release history</h2>
 <h3>rc1 (2026-12-15)</h3><ul>

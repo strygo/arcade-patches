@@ -77,24 +77,32 @@
 <li>The USA version is built on the Cyberbots English Restoration.</li>
 </ul>
 <h2>Download</h2>
-<p>Tools updated 2026-12-03. Game version unchanged.</p>
+<p>Tools updated 2026-12-15. Game version unchanged.</p>
 
-<p>Merged, split and complete archives and extracted ROM folders are accepted. Use <code>--rompath /path/to/roms</code> (repeatable) and <code>--check</code> to verify arcade inputs before rebuilding from your disc. 7z needs installed 7-Zip; ZIP does not.</p>
+
 <div class="download">
   <div class="kind">Reconstruction kit, rebuilds from your own disc + romset</div>
-  <div class="file"><a href="../downloads/cybots-ex-rc1-kit.zip?v=02f1514193">cybots-ex-rc1-kit.zip</a>
-  (77.4 MB)</div>
-  <div class="hash">SHA-256: 02f15141937dfddf54240947ccee73e6a5ebc1b2d3792809195b720894e1dbe7</div>
+  <div class="file"><a href="../downloads/cybots-ex-rc1-kit.zip?v=9f096e0b5b">cybots-ex-rc1-kit.zip</a>
+  (77.5 MB)</div>
+  <div class="hash">SHA-256: 9f096e0b5b2a793b67a4aee6654d66d85186b3d2d6e5ff6aa02392ecab82cbdb</div>
 </div>
 <p>The kit is our reconstruction code and a short list of byte patches.
 Everything else is rebuilt on your machine from files you already own.</p>
 <h3>What you supply</h3>
-<ul><li>Your own Cyberbots: Fullmetal Madness (Japan 950420) arcade ROMs (cybotsj) and QSound firmware, in canonical MAME format.</li><li>Your own Japanese Saturn and PlayStation Cyberbots disc images, as CHD or CUE/BIN.</li><li>Python 3.9 or newer. CHD images are decoded with chdman, which the kit finds or downloads; CUE/BIN images need nothing else.</li></ul>
-<h2>How to build</h2>
+<ul><li>Your own Cyberbots: Fullmetal Madness (Japan 950420) arcade ROMs (cybotsj) and QSound firmware, in canonical MAME format.</li><li>Your own Japanese Saturn and PlayStation Cyberbots disc images, as CHD or CUE/BIN.</li><li>Python 3.10 or newer. CHD images are decoded with chdman, which the kit finds or downloads; CUE/BIN images need nothing else.</li></ul>
+<h2>Build or update</h2>
+<p>Extract the kit, open a terminal in its folder, and run:</p>
+<pre><code>python3 apply.py</code></pre>
+<p>On Windows, use <code>py -3.13 apply.py</code>. Choose <strong>Build or update</strong>,
+then select your media folders and available outputs. Your media can stay where it is.
+The kit remembers your choices and prepares required helpers and Python packages
+privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
+for the files to copy. Run the same command again to update.</p>
+<details><summary>Advanced command-line reference</summary><h2>How to build</h2>
 <pre><code>unzip cybots-ex-rc1-kit.zip -d cybots-ex
 cd cybots-ex
 python3 apply.py --rompath /path/to/roms --saturn /path/to/saturn.chd --psx /path/to/psx.chd --out-dir /path/to/new-output</code></pre>
-
+</details>
 
 <h2 id="history">Release history</h2>
 <h3>rc1 (2026-12-02)</h3><ul>

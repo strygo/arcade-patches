@@ -118,14 +118,14 @@
       "current": "rc1",
       "versions": {
         "rc1": {
-          "current_revision": 3,
-          "date": "2026-12-03",
+          "current_revision": 4,
+          "date": "2026-12-15",
           "files": {
             "kit": {
-              "archive": "archive/02f15141937dfddf54240947ccee73e6a5ebc1b2d3792809195b720894e1dbe7/cybots-ex-rc1-kit.zip",
+              "archive": "archive/9f096e0b5b2a793b67a4aee6654d66d85186b3d2d6e5ff6aa02392ecab82cbdb/cybots-ex-rc1-kit.zip",
               "name": "cybots-ex-rc1-kit.zip",
-              "sha256": "02f15141937dfddf54240947ccee73e6a5ebc1b2d3792809195b720894e1dbe7",
-              "size": 81149820
+              "sha256": "9f096e0b5b2a793b67a4aee6654d66d85186b3d2d6e5ff6aa02392ecab82cbdb",
+              "size": 81262117
             }
           },
           "game_contract_sha256": "8a4741c3d58c37590b4e8f008620bbf598ff3021466572f3d99cb06479d95caf",
@@ -144,6 +144,11 @@
               "date": "2026-12-03",
               "reason": "tooling update",
               "revision": 3
+            },
+            {
+              "date": "2026-12-15",
+              "reason": "tooling update",
+              "revision": 4
             }
           ],
           "revisions": {
@@ -180,6 +185,19 @@
                   "name": "cybots-ex-rc1-kit.zip",
                   "sha256": "02f15141937dfddf54240947ccee73e6a5ebc1b2d3792809195b720894e1dbe7",
                   "size": 81149820
+                }
+              },
+              "game_contract_sha256": "8a4741c3d58c37590b4e8f008620bbf598ff3021466572f3d99cb06479d95caf",
+              "kind": "kit"
+            },
+            "4": {
+              "date": "2026-12-15",
+              "files": {
+                "kit": {
+                  "archive": "archive/9f096e0b5b2a793b67a4aee6654d66d85186b3d2d6e5ff6aa02392ecab82cbdb/cybots-ex-rc1-kit.zip",
+                  "name": "cybots-ex-rc1-kit.zip",
+                  "sha256": "9f096e0b5b2a793b67a4aee6654d66d85186b3d2d6e5ff6aa02392ecab82cbdb",
+                  "size": 81262117
                 }
               },
               "game_contract_sha256": "8a4741c3d58c37590b4e8f008620bbf598ff3021466572f3d99cb06479d95caf",
@@ -1228,21 +1246,27 @@
       "current": "rc1",
       "versions": {
         "rc1": {
-          "current_revision": 1,
+          "current_revision": 2,
           "date": "2026-12-15",
           "files": {
             "kit": {
-              "archive": "archive/d6917fcd6cc77a0d64819f29c99d1697c04274700305ec6b082c4aefb46c0968/mk-trilogy-rc1-kit.zip",
+              "archive": "archive/721cbc50588e8c0a8823db8ab8cccd2e509467c4a95136b76535ebbb52778683/mk-trilogy-rc1-kit.zip",
               "name": "mk-trilogy-rc1-kit.zip",
-              "sha256": "d6917fcd6cc77a0d64819f29c99d1697c04274700305ec6b082c4aefb46c0968",
-              "size": 28648492
+              "sha256": "721cbc50588e8c0a8823db8ab8cccd2e509467c4a95136b76535ebbb52778683",
+              "size": 28736830
             }
           },
+          "game_contract_sha256": "9d976b559beca3e969589adb255b3b8642b34abfe966beb76349050f3333251f",
           "kind": "kit",
           "promotions": [
             {
               "reason": "migration",
               "revision": 1
+            },
+            {
+              "date": "2026-12-15",
+              "reason": "tooling update",
+              "revision": 2
             }
           ],
           "revisions": {
@@ -1256,6 +1280,19 @@
                   "size": 28648492
                 }
               },
+              "kind": "kit"
+            },
+            "2": {
+              "date": "2026-12-15",
+              "files": {
+                "kit": {
+                  "archive": "archive/721cbc50588e8c0a8823db8ab8cccd2e509467c4a95136b76535ebbb52778683/mk-trilogy-rc1-kit.zip",
+                  "name": "mk-trilogy-rc1-kit.zip",
+                  "sha256": "721cbc50588e8c0a8823db8ab8cccd2e509467c4a95136b76535ebbb52778683",
+                  "size": 28736830
+                }
+              },
+              "game_contract_sha256": "9d976b559beca3e969589adb255b3b8642b34abfe966beb76349050f3333251f",
               "kind": "kit"
             }
           }
@@ -2147,21 +2184,27 @@
       "current": "rc1",
       "versions": {
         "rc1": {
-          "current_revision": 1,
-          "date": "2026-12-11",
+          "current_revision": 2,
+          "date": "2026-12-15",
           "files": {
             "kit": {
-              "archive": "archive/a3d91d760302827e594b107d1f806d294120519b5dae1e0fb9145660f9a5bcf3/nwarr-ex-rc1-kit.zip",
+              "archive": "archive/a37c9d1e4e2907c03e6df40fc8483e4c7e90bf916920dc67f49dd01cb70408c6/nwarr-ex-rc1-kit.zip",
               "name": "nwarr-ex-rc1-kit.zip",
-              "sha256": "a3d91d760302827e594b107d1f806d294120519b5dae1e0fb9145660f9a5bcf3",
-              "size": 456731
+              "sha256": "a37c9d1e4e2907c03e6df40fc8483e4c7e90bf916920dc67f49dd01cb70408c6",
+              "size": 524789
             }
           },
+          "game_contract_sha256": "6d5aca925afbe3296f0b31a4b37fa0c469c73324b7dec54bae96b1cc6febf848",
           "kind": "kit",
           "promotions": [
             {
               "reason": "migration",
               "revision": 1
+            },
+            {
+              "date": "2026-12-15",
+              "reason": "tooling update",
+              "revision": 2
             }
           ],
           "revisions": {
@@ -2175,6 +2218,19 @@
                   "size": 456731
                 }
               },
+              "kind": "kit"
+            },
+            "2": {
+              "date": "2026-12-15",
+              "files": {
+                "kit": {
+                  "archive": "archive/a37c9d1e4e2907c03e6df40fc8483e4c7e90bf916920dc67f49dd01cb70408c6/nwarr-ex-rc1-kit.zip",
+                  "name": "nwarr-ex-rc1-kit.zip",
+                  "sha256": "a37c9d1e4e2907c03e6df40fc8483e4c7e90bf916920dc67f49dd01cb70408c6",
+                  "size": 524789
+                }
+              },
+              "game_contract_sha256": "6d5aca925afbe3296f0b31a4b37fa0c469c73324b7dec54bae96b1cc6febf848",
               "kind": "kit"
             }
           }

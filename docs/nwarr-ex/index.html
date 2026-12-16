@@ -73,24 +73,32 @@
 <li>The USA version is built on the Night Warriors English Restoration; the Japan version keeps the original Japanese text.</li>
 </ul>
 <h2>Download</h2>
+<p>Tools updated 2026-12-15. Game version unchanged.</p>
 
 
-<p>Merged, split and complete archives and extracted ROM folders are accepted. Use <code>--rompath /path/to/roms</code> (repeatable) and <code>--check</code> to verify arcade inputs before rebuilding from your disc. 7z needs installed 7-Zip; ZIP does not.</p>
 <div class="download">
   <div class="kind">Reconstruction kit, rebuilds from your own disc + romset</div>
-  <div class="file"><a href="../downloads/nwarr-ex-rc1-kit.zip?v=a3d91d7603">nwarr-ex-rc1-kit.zip</a>
-  (446 KB)</div>
-  <div class="hash">SHA-256: a3d91d760302827e594b107d1f806d294120519b5dae1e0fb9145660f9a5bcf3</div>
+  <div class="file"><a href="../downloads/nwarr-ex-rc1-kit.zip?v=a37c9d1e4e">nwarr-ex-rc1-kit.zip</a>
+  (512 KB)</div>
+  <div class="hash">SHA-256: a37c9d1e4e2907c03e6df40fc8483e4c7e90bf916920dc67f49dd01cb70408c6</div>
 </div>
 <p>The kit is our reconstruction code and a short list of byte patches.
 Everything else is rebuilt on your machine from files you already own.</p>
 <h3>What you supply</h3>
-<ul><li>Your own Vampire Hunter: Darkstalkers&#x27; Revenge (Japan 950316) arcade ROMs (vhuntj) and Vampire: The Night Warriors (Japan 940705) arcade ROMs (vampj), in canonical MAME format.</li><li>The QSound firmware (qsound.zip) for MiSTer.</li><li>Python 3.9 or newer.</li></ul>
-<h2>How to build</h2>
+<ul><li>Your own Vampire Hunter: Darkstalkers&#x27; Revenge (Japan 950316) arcade ROMs (vhuntj) and Vampire: The Night Warriors (Japan 940705) arcade ROMs (vampj), in canonical MAME format.</li><li>The QSound firmware (qsound.zip) for MiSTer.</li><li>Python 3.10 or newer.</li></ul>
+<h2>Build or update</h2>
+<p>Extract the kit, open a terminal in its folder, and run:</p>
+<pre><code>python3 apply.py</code></pre>
+<p>On Windows, use <code>py -3.13 apply.py</code>. Choose <strong>Build or update</strong>,
+then select your media folders and available outputs. Your media can stay where it is.
+The kit remembers your choices and prepares required helpers and Python packages
+privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
+for the files to copy. Run the same command again to update.</p>
+<details><summary>Advanced command-line reference</summary><h2>How to build</h2>
 <pre><code>unzip nwarr-ex-rc1-kit.zip -d nwarr-ex
 cd nwarr-ex
 python3 apply.py --rompath /path/to/roms --out-dir /path/to/new-output</code></pre>
-
+</details>
 <h3>Darksoft CPS-2</h3>
 <p>The kit can build Darksoft CPS-2 flash files. Build them with <code>--platform darksoft --out-dir out</code>, then copy the selected game folder from <code>out/darksoft/games/</code> to the card's <code>games/</code> folder. Keep its flash files, key and NAME together. Follow the kit readme for build choices.</p>
 <h2 id="history">Release history</h2>
