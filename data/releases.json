@@ -3374,21 +3374,27 @@
           }
         },
         "rc3": {
-          "current_revision": 1,
-          "date": "2026-12-14",
+          "current_revision": 2,
+          "date": "2026-12-15",
           "files": {
             "kit": {
-              "archive": "archive/114043dc6330c06e7b9dfa3f8e56b958a794bc2a3be8efa91d0b3fc793aa991e/sfa3-double-upper-cps2-rc3-kit.zip",
+              "archive": "archive/93cb2c8d399ef7d3d080a0de589e7cfa22fb91c112e201047d99b273d1cec971/sfa3-double-upper-cps2-rc3-kit.zip",
               "name": "sfa3-double-upper-cps2-rc3-kit.zip",
-              "sha256": "114043dc6330c06e7b9dfa3f8e56b958a794bc2a3be8efa91d0b3fc793aa991e",
-              "size": 15663058
+              "sha256": "93cb2c8d399ef7d3d080a0de589e7cfa22fb91c112e201047d99b273d1cec971",
+              "size": 15703644
             }
           },
+          "game_contract_sha256": "c3e2e746be357e94c219e88c39494f73ad30fadb99907e2f61d83603d0d164b7",
           "kind": "kit",
           "promotions": [
             {
               "reason": "migration",
               "revision": 1
+            },
+            {
+              "date": "2026-12-15",
+              "reason": "tooling update",
+              "revision": 2
             }
           ],
           "revisions": {
@@ -3402,6 +3408,19 @@
                   "size": 15663058
                 }
               },
+              "kind": "kit"
+            },
+            "2": {
+              "date": "2026-12-15",
+              "files": {
+                "kit": {
+                  "archive": "archive/93cb2c8d399ef7d3d080a0de589e7cfa22fb91c112e201047d99b273d1cec971/sfa3-double-upper-cps2-rc3-kit.zip",
+                  "name": "sfa3-double-upper-cps2-rc3-kit.zip",
+                  "sha256": "93cb2c8d399ef7d3d080a0de589e7cfa22fb91c112e201047d99b273d1cec971",
+                  "size": 15703644
+                }
+              },
+              "game_contract_sha256": "c3e2e746be357e94c219e88c39494f73ad30fadb99907e2f61d83603d0d164b7",
               "kind": "kit"
             }
           }
@@ -3899,21 +3918,27 @@
           }
         },
         "rc6": {
-          "current_revision": 1,
-          "date": "2026-12-14",
+          "current_revision": 2,
+          "date": "2026-12-15",
           "files": {
             "kit": {
-              "archive": "archive/053efbdc5945bf91e6b526028e8862ea4ef7d578d2af818178420d02d8f32dca/sfa3-upper-cps2-rc6-kit.zip",
+              "archive": "archive/de1cca6d234f4b1c45a2abe770caff4f19b8a6173e8ffec33b5f7618f4110a48/sfa3-upper-cps2-rc6-kit.zip",
               "name": "sfa3-upper-cps2-rc6-kit.zip",
-              "sha256": "053efbdc5945bf91e6b526028e8862ea4ef7d578d2af818178420d02d8f32dca",
-              "size": 5458453
+              "sha256": "de1cca6d234f4b1c45a2abe770caff4f19b8a6173e8ffec33b5f7618f4110a48",
+              "size": 5499182
             }
           },
+          "game_contract_sha256": "edbe9a4d551044b7a31d96262424d1818f57399de51e7265c9a1a2165f39744c",
           "kind": "kit",
           "promotions": [
             {
               "reason": "migration",
               "revision": 1
+            },
+            {
+              "date": "2026-12-15",
+              "reason": "tooling update",
+              "revision": 2
             }
           ],
           "revisions": {
@@ -3927,6 +3952,19 @@
                   "size": 5458453
                 }
               },
+              "kind": "kit"
+            },
+            "2": {
+              "date": "2026-12-15",
+              "files": {
+                "kit": {
+                  "archive": "archive/de1cca6d234f4b1c45a2abe770caff4f19b8a6173e8ffec33b5f7618f4110a48/sfa3-upper-cps2-rc6-kit.zip",
+                  "name": "sfa3-upper-cps2-rc6-kit.zip",
+                  "sha256": "de1cca6d234f4b1c45a2abe770caff4f19b8a6173e8ffec33b5f7618f4110a48",
+                  "size": 5499182
+                }
+              },
+              "game_contract_sha256": "edbe9a4d551044b7a31d96262424d1818f57399de51e7265c9a1a2165f39744c",
               "kind": "kit"
             }
           }
