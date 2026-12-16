@@ -193,14 +193,14 @@
       "current": "rc1",
       "versions": {
         "rc1": {
-          "current_revision": 1,
-          "date": "2026-11-23",
+          "current_revision": 2,
+          "date": "2026-12-15",
           "files": {
             "ips": {
-              "archive": "archive/5c3c387567880f6ccd64918112c13e79c5080d1da1e0267271ba2d20a3acc9c2/cybots-restoration-rc1-ips.zip",
+              "archive": "archive/348f7f87155d90086b5e2bb7aa5bade24a5ac03a89a0da88198f17b60a7a6694/cybots-restoration-rc1-ips.zip",
               "name": "cybots-restoration-rc1-ips.zip",
-              "sha256": "5c3c387567880f6ccd64918112c13e79c5080d1da1e0267271ba2d20a3acc9c2",
-              "size": 263664
+              "sha256": "348f7f87155d90086b5e2bb7aa5bade24a5ac03a89a0da88198f17b60a7a6694",
+              "size": 266398
             },
             "mra": {
               "archive": "archive/fdabf19f466149d4081b6e0f3d3a03317ef6ec1dc19eef981697206ad1c6775f/cybots-restoration-rc1-mra.zip",
@@ -209,11 +209,17 @@
               "size": 70226
             }
           },
+          "game_contract_sha256": "20edf7899068e49b302ee3221b2aad6bb846d008e30f3f6cf002dcd94a432a89",
           "kind": "rom",
           "promotions": [
             {
               "reason": "migration",
               "revision": 1
+            },
+            {
+              "date": "2026-12-15",
+              "reason": "tooling update",
+              "revision": 2
             }
           ],
           "revisions": {
@@ -233,6 +239,25 @@
                   "size": 70226
                 }
               },
+              "kind": "rom"
+            },
+            "2": {
+              "date": "2026-12-15",
+              "files": {
+                "ips": {
+                  "archive": "archive/348f7f87155d90086b5e2bb7aa5bade24a5ac03a89a0da88198f17b60a7a6694/cybots-restoration-rc1-ips.zip",
+                  "name": "cybots-restoration-rc1-ips.zip",
+                  "sha256": "348f7f87155d90086b5e2bb7aa5bade24a5ac03a89a0da88198f17b60a7a6694",
+                  "size": 266398
+                },
+                "mra": {
+                  "archive": "archive/fdabf19f466149d4081b6e0f3d3a03317ef6ec1dc19eef981697206ad1c6775f/cybots-restoration-rc1-mra.zip",
+                  "name": "cybots-restoration-rc1-mra.zip",
+                  "sha256": "fdabf19f466149d4081b6e0f3d3a03317ef6ec1dc19eef981697206ad1c6775f",
+                  "size": 70226
+                }
+              },
+              "game_contract_sha256": "20edf7899068e49b302ee3221b2aad6bb846d008e30f3f6cf002dcd94a432a89",
               "kind": "rom"
             }
           }
@@ -1128,14 +1153,14 @@
           }
         },
         "rc3": {
-          "current_revision": 1,
-          "date": "2026-11-14",
+          "current_revision": 2,
+          "date": "2026-12-15",
           "files": {
             "ips": {
-              "archive": "archive/8c7907357590e994c64fc8561c329385e029131308f6329c40a68afed6ba7177/hsf2-restoration-rc3-ips.zip",
+              "archive": "archive/fbe31b21f1549f71707a6b1116eac72d4dc54a8432016860cceada3b701501d2/hsf2-restoration-rc3-ips.zip",
               "name": "hsf2-restoration-rc3-ips.zip",
-              "sha256": "8c7907357590e994c64fc8561c329385e029131308f6329c40a68afed6ba7177",
-              "size": 230194
+              "sha256": "fbe31b21f1549f71707a6b1116eac72d4dc54a8432016860cceada3b701501d2",
+              "size": 232980
             },
             "mra": {
               "archive": "archive/c835bff050069eeef55eea60553b280ca705a987f88e55658186dfad0d946a26/hsf2-restoration-rc3-mra.zip",
@@ -1144,11 +1169,17 @@
               "size": 54320
             }
           },
+          "game_contract_sha256": "3d6234fe1b1ddcac8bf2842035cbb152c54d71d6d5a6d446b80c32bcb057b21d",
           "kind": "rom",
           "promotions": [
             {
               "reason": "migration",
               "revision": 1
+            },
+            {
+              "date": "2026-12-15",
+              "reason": "tooling update",
+              "revision": 2
             }
           ],
           "revisions": {
@@ -1168,6 +1199,25 @@
                   "size": 54320
                 }
               },
+              "kind": "rom"
+            },
+            "2": {
+              "date": "2026-12-15",
+              "files": {
+                "ips": {
+                  "archive": "archive/fbe31b21f1549f71707a6b1116eac72d4dc54a8432016860cceada3b701501d2/hsf2-restoration-rc3-ips.zip",
+                  "name": "hsf2-restoration-rc3-ips.zip",
+                  "sha256": "fbe31b21f1549f71707a6b1116eac72d4dc54a8432016860cceada3b701501d2",
+                  "size": 232980
+                },
+                "mra": {
+                  "archive": "archive/c835bff050069eeef55eea60553b280ca705a987f88e55658186dfad0d946a26/hsf2-restoration-rc3-mra.zip",
+                  "name": "hsf2-restoration-rc3-mra.zip",
+                  "sha256": "c835bff050069eeef55eea60553b280ca705a987f88e55658186dfad0d946a26",
+                  "size": 54320
+                }
+              },
+              "game_contract_sha256": "3d6234fe1b1ddcac8bf2842035cbb152c54d71d6d5a6d446b80c32bcb057b21d",
               "kind": "rom"
             }
           }
@@ -1216,14 +1266,14 @@
       "current": "rc1",
       "versions": {
         "rc1": {
-          "current_revision": 2,
-          "date": "2026-11-24",
+          "current_revision": 3,
+          "date": "2026-12-15",
           "files": {
             "kit": {
-              "archive": "archive/2e3e7a5cbc222c42cee40681d5c568b76e1b54f0e4c60cf7c75da4a8c1ebbbc7/msh-english-restoration-rc1-kit.zip",
+              "archive": "archive/d114187d9d751b05ac7aff33af3f923844e3352f48b7783c44e171d6fc8f4665/msh-english-restoration-rc1-kit.zip",
               "name": "msh-english-restoration-rc1-kit.zip",
-              "sha256": "2e3e7a5cbc222c42cee40681d5c568b76e1b54f0e4c60cf7c75da4a8c1ebbbc7",
-              "size": 268825
+              "sha256": "d114187d9d751b05ac7aff33af3f923844e3352f48b7783c44e171d6fc8f4665",
+              "size": 271563
             }
           },
           "game_contract_sha256": "e4805e4e81f19df879141591749b36cc41934f466f57ee62cccadde2923ddc11",
@@ -1237,6 +1287,11 @@
               "date": "2026-11-24",
               "reason": "tooling update",
               "revision": 2
+            },
+            {
+              "date": "2026-12-15",
+              "reason": "tooling update",
+              "revision": 3
             }
           ],
           "revisions": {
@@ -1260,6 +1315,19 @@
                   "name": "msh-english-restoration-rc1-kit.zip",
                   "sha256": "2e3e7a5cbc222c42cee40681d5c568b76e1b54f0e4c60cf7c75da4a8c1ebbbc7",
                   "size": 268825
+                }
+              },
+              "game_contract_sha256": "e4805e4e81f19df879141591749b36cc41934f466f57ee62cccadde2923ddc11",
+              "kind": "kit"
+            },
+            "3": {
+              "date": "2026-12-15",
+              "files": {
+                "kit": {
+                  "archive": "archive/d114187d9d751b05ac7aff33af3f923844e3352f48b7783c44e171d6fc8f4665/msh-english-restoration-rc1-kit.zip",
+                  "name": "msh-english-restoration-rc1-kit.zip",
+                  "sha256": "d114187d9d751b05ac7aff33af3f923844e3352f48b7783c44e171d6fc8f4665",
+                  "size": 271563
                 }
               },
               "game_contract_sha256": "e4805e4e81f19df879141591749b36cc41934f466f57ee62cccadde2923ddc11",
@@ -1755,14 +1823,14 @@
       "versions": {
         "rc1": {
           "additive_output": "fbneo",
-          "current_revision": 11,
-          "date": "2026-11-10",
+          "current_revision": 12,
+          "date": "2026-12-15",
           "files": {
             "ips": {
-              "archive": "archive/beec3b901571f53296168f3e0c06cf120d15bc6067e1aabd7f166c96e2f8a7a7/mshvsf-restoration-rc1-ips.zip",
+              "archive": "archive/457c789f3d3daf2d70fe572415db8dab39c60ee38f4f4c5ed3fcb3cc483a817d/mshvsf-restoration-rc1-ips.zip",
               "name": "mshvsf-restoration-rc1-ips.zip",
-              "sha256": "beec3b901571f53296168f3e0c06cf120d15bc6067e1aabd7f166c96e2f8a7a7",
-              "size": 254310
+              "sha256": "457c789f3d3daf2d70fe572415db8dab39c60ee38f4f4c5ed3fcb3cc483a817d",
+              "size": 258910
             },
             "mra": {
               "archive": "archive/1bbc7a50c928773ec41fb0b271d98e9afff031a06d73e5ed2e76ad7ad9227519/mshvsf-restoration-rc1-mra.zip",
@@ -1818,6 +1886,11 @@
               "date": "2026-11-10",
               "reason": "tooling update",
               "revision": 11
+            },
+            {
+              "date": "2026-12-15",
+              "reason": "tooling update",
+              "revision": 12
             }
           ],
           "revisions": {
@@ -1848,6 +1921,25 @@
                   "name": "mshvsf-restoration-rc1-ips.zip",
                   "sha256": "beec3b901571f53296168f3e0c06cf120d15bc6067e1aabd7f166c96e2f8a7a7",
                   "size": 254310
+                },
+                "mra": {
+                  "archive": "archive/1bbc7a50c928773ec41fb0b271d98e9afff031a06d73e5ed2e76ad7ad9227519/mshvsf-restoration-rc1-mra.zip",
+                  "name": "mshvsf-restoration-rc1-mra.zip",
+                  "sha256": "1bbc7a50c928773ec41fb0b271d98e9afff031a06d73e5ed2e76ad7ad9227519",
+                  "size": 55248
+                }
+              },
+              "game_contract_sha256": "461e8c2fa7d8866e3af37afe5a333446c1436afa3239bf8fc6ac0487a197a041",
+              "kind": "rom"
+            },
+            "12": {
+              "date": "2026-12-15",
+              "files": {
+                "ips": {
+                  "archive": "archive/457c789f3d3daf2d70fe572415db8dab39c60ee38f4f4c5ed3fcb3cc483a817d/mshvsf-restoration-rc1-ips.zip",
+                  "name": "mshvsf-restoration-rc1-ips.zip",
+                  "sha256": "457c789f3d3daf2d70fe572415db8dab39c60ee38f4f4c5ed3fcb3cc483a817d",
+                  "size": 258910
                 },
                 "mra": {
                   "archive": "archive/1bbc7a50c928773ec41fb0b271d98e9afff031a06d73e5ed2e76ad7ad9227519/mshvsf-restoration-rc1-mra.zip",
@@ -3120,14 +3212,14 @@
       "versions": {
         "rc2": {
           "additive_output": "fbneo",
-          "current_revision": 9,
-          "date": "2026-11-10",
+          "current_revision": 10,
+          "date": "2026-12-15",
           "files": {
             "ips": {
-              "archive": "archive/d9861af77468248d2d153a15ef96a5aaf6b11e76f485194db32ee9d8f683fd9e/sfa2-restoration-rc2-ips.zip",
+              "archive": "archive/571783cd916189e87ec99257e50e0c317a15c0a07f7d0f2a38fdc45ae3a925ea/sfa2-restoration-rc2-ips.zip",
               "name": "sfa2-restoration-rc2-ips.zip",
-              "sha256": "d9861af77468248d2d153a15ef96a5aaf6b11e76f485194db32ee9d8f683fd9e",
-              "size": 1454662
+              "sha256": "571783cd916189e87ec99257e50e0c317a15c0a07f7d0f2a38fdc45ae3a925ea",
+              "size": 1459261
             },
             "mra": {
               "archive": "archive/c777d4c5c330bd14b0aec714e514620a1328ccf1978582a397a82158ec81d05a/sfa2-restoration-rc2-mra.zip",
@@ -3182,6 +3274,11 @@
               "date": "2026-11-10",
               "reason": "tooling update",
               "revision": 9
+            },
+            {
+              "date": "2026-12-15",
+              "reason": "tooling update",
+              "revision": 10
             }
           ],
           "revisions": {
@@ -3195,6 +3292,25 @@
                   "size": 725877
                 }
               },
+              "kind": "rom"
+            },
+            "10": {
+              "date": "2026-12-15",
+              "files": {
+                "ips": {
+                  "archive": "archive/571783cd916189e87ec99257e50e0c317a15c0a07f7d0f2a38fdc45ae3a925ea/sfa2-restoration-rc2-ips.zip",
+                  "name": "sfa2-restoration-rc2-ips.zip",
+                  "sha256": "571783cd916189e87ec99257e50e0c317a15c0a07f7d0f2a38fdc45ae3a925ea",
+                  "size": 1459261
+                },
+                "mra": {
+                  "archive": "archive/c777d4c5c330bd14b0aec714e514620a1328ccf1978582a397a82158ec81d05a/sfa2-restoration-rc2-mra.zip",
+                  "name": "sfa2-restoration-rc2-mra.zip",
+                  "sha256": "c777d4c5c330bd14b0aec714e514620a1328ccf1978582a397a82158ec81d05a",
+                  "size": 725877
+                }
+              },
+              "game_contract_sha256": "d1ef2e7ce95752dbda005b3aa43649c6242c990c241ffdf9afac1ae79c9b7e8a",
               "kind": "rom"
             },
             "2": {
@@ -4012,14 +4128,14 @@
       "versions": {
         "rc2": {
           "additive_output": "fbneo",
-          "current_revision": 9,
-          "date": "2026-11-10",
+          "current_revision": 10,
+          "date": "2026-12-15",
           "files": {
             "ips": {
-              "archive": "archive/8d6c81765daf7722b9e55474c5cef8823b471c165a719bebef36ad9be518e507/sfz2al-restoration-rc2-ips.zip",
+              "archive": "archive/7da1cdfe60fbfd696b4dd5b953e7a3e16ded42ca81119086c813bad29a4d8cad/sfz2al-restoration-rc2-ips.zip",
               "name": "sfz2al-restoration-rc2-ips.zip",
-              "sha256": "8d6c81765daf7722b9e55474c5cef8823b471c165a719bebef36ad9be518e507",
-              "size": 344597
+              "sha256": "7da1cdfe60fbfd696b4dd5b953e7a3e16ded42ca81119086c813bad29a4d8cad",
+              "size": 349193
             },
             "mra": {
               "archive": "archive/b3c16c684899059c1fa5a9a5cd708b96face10d2a53b68dc5d784a0488f86293/sfz2al-restoration-rc2-mra.zip",
@@ -4074,6 +4190,11 @@
               "date": "2026-11-10",
               "reason": "tooling update",
               "revision": 9
+            },
+            {
+              "date": "2026-12-15",
+              "reason": "tooling update",
+              "revision": 10
             }
           ],
           "revisions": {
@@ -4087,6 +4208,25 @@
                   "size": 98724
                 }
               },
+              "kind": "rom"
+            },
+            "10": {
+              "date": "2026-12-15",
+              "files": {
+                "ips": {
+                  "archive": "archive/7da1cdfe60fbfd696b4dd5b953e7a3e16ded42ca81119086c813bad29a4d8cad/sfz2al-restoration-rc2-ips.zip",
+                  "name": "sfz2al-restoration-rc2-ips.zip",
+                  "sha256": "7da1cdfe60fbfd696b4dd5b953e7a3e16ded42ca81119086c813bad29a4d8cad",
+                  "size": 349193
+                },
+                "mra": {
+                  "archive": "archive/b3c16c684899059c1fa5a9a5cd708b96face10d2a53b68dc5d784a0488f86293/sfz2al-restoration-rc2-mra.zip",
+                  "name": "sfz2al-restoration-rc2-mra.zip",
+                  "sha256": "b3c16c684899059c1fa5a9a5cd708b96face10d2a53b68dc5d784a0488f86293",
+                  "size": 98724
+                }
+              },
+              "game_contract_sha256": "ba24295ff0062248e5067f78fd33553a5ab28cd6f49af9c3949bb4af2f16bbfb",
               "kind": "rom"
             },
             "2": {
@@ -4215,14 +4355,14 @@
       "current": "1.0",
       "versions": {
         "1.0": {
-          "current_revision": 7,
-          "date": "2026-11-10",
+          "current_revision": 8,
+          "date": "2026-12-15",
           "files": {
             "chd": {
-              "archive": "archive/16124090372f902aab382a01c187ad564d7feb15250c5f59561d593d484d7be7/sfz3ugd-multiregion-1.0-chd.zip",
+              "archive": "archive/1457875b7660030ef18d02374304cc0268b1d46100573e169ae24e0ecb8a6c26/sfz3ugd-multiregion-1.0-chd.zip",
               "name": "sfz3ugd-multiregion-1.0-chd.zip",
-              "sha256": "16124090372f902aab382a01c187ad564d7feb15250c5f59561d593d484d7be7",
-              "size": 134108
+              "sha256": "1457875b7660030ef18d02374304cc0268b1d46100573e169ae24e0ecb8a6c26",
+              "size": 138709
             }
           },
           "game_contract_sha256": "a6dfd75489b3a0dd6f416090e24b35abb988c6a759fbdebfde9a605cb80aa715",
@@ -4237,6 +4377,11 @@
               "date": "2026-11-10",
               "reason": "tooling update",
               "revision": 7
+            },
+            {
+              "date": "2026-12-15",
+              "reason": "tooling update",
+              "revision": 8
             }
           ],
           "revisions": {
@@ -4261,6 +4406,19 @@
                   "name": "sfz3ugd-multiregion-1.0-chd.zip",
                   "sha256": "16124090372f902aab382a01c187ad564d7feb15250c5f59561d593d484d7be7",
                   "size": 134108
+                }
+              },
+              "game_contract_sha256": "a6dfd75489b3a0dd6f416090e24b35abb988c6a759fbdebfde9a605cb80aa715",
+              "kind": "chd"
+            },
+            "8": {
+              "date": "2026-12-15",
+              "files": {
+                "chd": {
+                  "archive": "archive/1457875b7660030ef18d02374304cc0268b1d46100573e169ae24e0ecb8a6c26/sfz3ugd-multiregion-1.0-chd.zip",
+                  "name": "sfz3ugd-multiregion-1.0-chd.zip",
+                  "sha256": "1457875b7660030ef18d02374304cc0268b1d46100573e169ae24e0ecb8a6c26",
+                  "size": 138709
                 }
               },
               "game_contract_sha256": "a6dfd75489b3a0dd6f416090e24b35abb988c6a759fbdebfde9a605cb80aa715",
@@ -4784,14 +4942,14 @@
           }
         },
         "rc5": {
-          "current_revision": 1,
-          "date": "2026-11-14",
+          "current_revision": 2,
+          "date": "2026-12-15",
           "files": {
             "ips": {
-              "archive": "archive/149edf2f7d1853b373b2674e6022f4fb4dc384502f8da886ac925b03d2038f6a/ssf2t-gmc-rc5-ips.zip",
+              "archive": "archive/b2c5b806fe18c3216c8bc8f24d1d24655c521b9a0d89dd65bb84069171d2ac11/ssf2t-gmc-rc5-ips.zip",
               "name": "ssf2t-gmc-rc5-ips.zip",
-              "sha256": "149edf2f7d1853b373b2674e6022f4fb4dc384502f8da886ac925b03d2038f6a",
-              "size": 196458
+              "sha256": "b2c5b806fe18c3216c8bc8f24d1d24655c521b9a0d89dd65bb84069171d2ac11",
+              "size": 199227
             },
             "mra": {
               "archive": "archive/11a1bc5457fe989c66c460164a3addad4ec00775552c4f6cf32c415ffacf4195/ssf2t-gmc-rc5-mra.zip",
@@ -4800,11 +4958,17 @@
               "size": 31838
             }
           },
+          "game_contract_sha256": "12c134dd835f9b0a5a2006baabfa0843174872538b31c80b97aa9051cbc79968",
           "kind": "rom",
           "promotions": [
             {
               "reason": "migration",
               "revision": 1
+            },
+            {
+              "date": "2026-12-15",
+              "reason": "tooling update",
+              "revision": 2
             }
           ],
           "revisions": {
@@ -4824,6 +4988,25 @@
                   "size": 31838
                 }
               },
+              "kind": "rom"
+            },
+            "2": {
+              "date": "2026-12-15",
+              "files": {
+                "ips": {
+                  "archive": "archive/b2c5b806fe18c3216c8bc8f24d1d24655c521b9a0d89dd65bb84069171d2ac11/ssf2t-gmc-rc5-ips.zip",
+                  "name": "ssf2t-gmc-rc5-ips.zip",
+                  "sha256": "b2c5b806fe18c3216c8bc8f24d1d24655c521b9a0d89dd65bb84069171d2ac11",
+                  "size": 199227
+                },
+                "mra": {
+                  "archive": "archive/11a1bc5457fe989c66c460164a3addad4ec00775552c4f6cf32c415ffacf4195/ssf2t-gmc-rc5-mra.zip",
+                  "name": "ssf2t-gmc-rc5-mra.zip",
+                  "sha256": "11a1bc5457fe989c66c460164a3addad4ec00775552c4f6cf32c415ffacf4195",
+                  "size": 31838
+                }
+              },
+              "game_contract_sha256": "12c134dd835f9b0a5a2006baabfa0843174872538b31c80b97aa9051cbc79968",
               "kind": "rom"
             }
           }
@@ -4929,14 +5112,14 @@
       "current": "rc1",
       "versions": {
         "rc1": {
-          "current_revision": 15,
-          "date": "2026-11-10",
+          "current_revision": 16,
+          "date": "2026-12-15",
           "files": {
             "kit": {
-              "archive": "archive/489e6639a704091dfcffb6df04cbf97117cf8c9a96ec35ac9aecde1c69ef208a/strider-ex-rc1-kit.zip",
+              "archive": "archive/c00a81adaac79c2b60e6d654a20891659ea37b9b491c9accdad192ae067ea4ea/strider-ex-rc1-kit.zip",
               "name": "strider-ex-rc1-kit.zip",
-              "sha256": "489e6639a704091dfcffb6df04cbf97117cf8c9a96ec35ac9aecde1c69ef208a",
-              "size": 15551255
+              "sha256": "c00a81adaac79c2b60e6d654a20891659ea37b9b491c9accdad192ae067ea4ea",
+              "size": 15555898
             }
           },
           "game_contract_sha256": "518b47bd42ed6e83ebbe9a87c6bc793c3631d08cb41a45464a00f576fd6f8662",
@@ -4961,6 +5144,11 @@
               "date": "2026-11-10",
               "reason": "tooling update",
               "revision": 15
+            },
+            {
+              "date": "2026-12-15",
+              "reason": "tooling update",
+              "revision": 16
             }
           ],
           "removed_output": "definitions",
@@ -5012,6 +5200,19 @@
                   "name": "strider-ex-rc1-kit.zip",
                   "sha256": "489e6639a704091dfcffb6df04cbf97117cf8c9a96ec35ac9aecde1c69ef208a",
                   "size": 15551255
+                }
+              },
+              "game_contract_sha256": "518b47bd42ed6e83ebbe9a87c6bc793c3631d08cb41a45464a00f576fd6f8662",
+              "kind": "kit"
+            },
+            "16": {
+              "date": "2026-12-15",
+              "files": {
+                "kit": {
+                  "archive": "archive/c00a81adaac79c2b60e6d654a20891659ea37b9b491c9accdad192ae067ea4ea/strider-ex-rc1-kit.zip",
+                  "name": "strider-ex-rc1-kit.zip",
+                  "sha256": "c00a81adaac79c2b60e6d654a20891659ea37b9b491c9accdad192ae067ea4ea",
+                  "size": 15555898
                 }
               },
               "game_contract_sha256": "518b47bd42ed6e83ebbe9a87c6bc793c3631d08cb41a45464a00f576fd6f8662",
@@ -6708,14 +6909,14 @@
       "current": "rc1",
       "versions": {
         "rc1": {
-          "current_revision": 1,
-          "date": "2026-11-16",
+          "current_revision": 2,
+          "date": "2026-12-15",
           "files": {
             "ips": {
-              "archive": "archive/110f342cc4a2e6f33fd9ef696a8aea4a7bcf6ed12325d36d61728e817f42e678/xmvsf-restoration-rc1-ips.zip",
+              "archive": "archive/afadaddc7a94d72107a6aba1157ba22a9c3f54c655f3329da74dd2bc0ba03bfa/xmvsf-restoration-rc1-ips.zip",
               "name": "xmvsf-restoration-rc1-ips.zip",
-              "sha256": "110f342cc4a2e6f33fd9ef696a8aea4a7bcf6ed12325d36d61728e817f42e678",
-              "size": 200712
+              "sha256": "afadaddc7a94d72107a6aba1157ba22a9c3f54c655f3329da74dd2bc0ba03bfa",
+              "size": 203494
             },
             "mra": {
               "archive": "archive/9291cefd88e04a7a3f2a2ec12c73eb2e29663124e9d96476cdfd905d26254374/xmvsf-restoration-rc1-mra.zip",
@@ -6724,11 +6925,17 @@
               "size": 37197
             }
           },
+          "game_contract_sha256": "e554a983bc22fbc8f9e1524e1821c05e9427afb601f2c2a7832a222ba7ff6829",
           "kind": "rom",
           "promotions": [
             {
               "reason": "migration",
               "revision": 1
+            },
+            {
+              "date": "2026-12-15",
+              "reason": "tooling update",
+              "revision": 2
             }
           ],
           "revisions": {
@@ -6748,6 +6955,25 @@
                   "size": 37197
                 }
               },
+              "kind": "rom"
+            },
+            "2": {
+              "date": "2026-12-15",
+              "files": {
+                "ips": {
+                  "archive": "archive/afadaddc7a94d72107a6aba1157ba22a9c3f54c655f3329da74dd2bc0ba03bfa/xmvsf-restoration-rc1-ips.zip",
+                  "name": "xmvsf-restoration-rc1-ips.zip",
+                  "sha256": "afadaddc7a94d72107a6aba1157ba22a9c3f54c655f3329da74dd2bc0ba03bfa",
+                  "size": 203494
+                },
+                "mra": {
+                  "archive": "archive/9291cefd88e04a7a3f2a2ec12c73eb2e29663124e9d96476cdfd905d26254374/xmvsf-restoration-rc1-mra.zip",
+                  "name": "xmvsf-restoration-rc1-mra.zip",
+                  "sha256": "9291cefd88e04a7a3f2a2ec12c73eb2e29663124e9d96476cdfd905d26254374",
+                  "size": 37197
+                }
+              },
+              "game_contract_sha256": "e554a983bc22fbc8f9e1524e1821c05e9427afb601f2c2a7832a222ba7ff6829",
               "kind": "rom"
             }
           }
