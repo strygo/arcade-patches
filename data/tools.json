@@ -1,39 +1,40 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "features": [
-    "ArcadePatches now updates itself when it starts. Download it once; later versions arrive automatically, and your folders, selections and prepared packages carry over.",
-    "Use any Python from 3.12 to 3.15 on Windows, macOS and Linux. ArcadePatches finds a suitable Python you already have, so most players install nothing new. Newer Python versions also work but are untested until the next yearly update.",
+    "Tell it where your ROMs are. Files are recognized by their contents, so names don't matter, and ZIP and 7z files can stay zipped. Discs and audio can be in any supported lossless format.",
+    "Choose individual games, platforms and regions, or keep All selected so new ones are added automatically.",
+    "See what's missing without unzipping anything. If a disc isn't found, ArcadePatches says why. Ready games build while others wait for their files.",
+    "Patches, helper programs and Python packages are downloaded for you, without changing your own Python.",
+    "Run it again to pick up new releases. Finished games are sorted by platform, ready to copy.",
+    "ArcadePatches updates itself when it starts. Download it once; later versions arrive automatically, and your folders, choices and prepared packages carry over."
+  ],
+  "new_features": [
+    "Use any Python from 3.12 to 3.15 on Windows, macOS and Linux. ArcadePatches finds a suitable Python you already have, so most players install nothing new. A newer Python also works but may not have been tested yet.",
     "Windows on ARM can use native ARM64 Python 3.14 or newer for every game.",
-    "Create a desktop shortcut from the menu and start ArcadePatches without opening a terminal.",
-    "The game catalog is signed, so ArcadePatches uses only catalogs published by Arcade Patches.",
+    "Create a desktop shortcut from the menu and start ArcadePatches without opening a terminal. The shortcut keeps working after you update Python.",
     "Add or remove a game without retyping your whole list. Pick games, platforms and regions with the arrow keys and Space, or type +7 to add and -2 to remove.",
-    "Changing your games, platforms or regions no longer asks for your folders again. Option 2 now lets you change one setting at a time.",
+    "Option 2 lets you change one setting at a time, without entering your folders again.",
     "On Windows, a window started by double-clicking stays open after an error so you can read the message.",
-    "On Windows, Builder checks that it can load its private copy of NumPy before starting a kit that needs it. If the check fails, it explains how to try a shorter folder path.",
-    "When several targets need the same fix, you see one set of instructions with all affected targets listed together.",
-    "When your selected game has no output for the chosen platform or region, the builder explains which choices are available.",
-    "Point it at your ROM and media folders. Loose files, ZIPs and 7z archives are identified by content, without renaming them. Supported discs and audio can use equivalent containers and lossless formats.",
-    "Choose individual games, platforms and regions, or keep everything selected to include future catalog additions.",
-    "Check requirements without unpacking ROMs. Disc messages explain absent, unsupported and unmatched images; reports include candidate filenames and sizes. Ready games can update while others wait for missing media.",
-    "Reuses verified inputs during a build and skips media scans when the selected outputs are already current, reducing repeated reads from network storage.",
-    "Required patches, helpers and Python packages are downloaded and prepared privately when needed.",
-    "Run it again to pick up catalog updates. Completed output is grouped by platform, ready to copy."
+    "On Windows, ArcadePatches checks NumPy before building a game that needs it, and tells you how to fix a folder path that's too long.",
+    "Clearer messages throughout. Pasted or dragged folders are accepted, a wrong folder is asked for again, and an unplugged drive, a full drive, a blocked folder or an archive that needs extracting first is named plainly.",
+    "When several builds need the same file, you see the instruction once, with the ZIP names to look for where the game lists them. If a game has no build for your platform or region, ArcadePatches lists the ones it has.",
+    "ArcadePatches only uses game lists published by Arcade Patches."
   ],
   "publication_schema": 1,
   "requirements": [
-    "Install Python 3.12 or newer from python.org. Python 3.12 to 3.15 are tested with every game on Windows x64, Apple Silicon Macs and Linux; a newer Python also works but is untested. On Windows on ARM, use Python 3.14 or newer, or x64 Python. Python from the Microsoft Store also works on Windows.",
-    "On Linux x86-64 or ARM64, Python also needs venv support (on Debian or Ubuntu: sudo apt install python3-venv), glibc 2.28 or newer and the standard C++ runtime (libstdc++6 on Ubuntu/Debian). Keep the state/cache folder on local storage; your ROM and media folders can be on network storage.",
-    "You need your own canonical MAME-format arcade ROMs. Some games also need discs, firmware or other media. ArcadePatches names what is missing; it does not download source ROMs or private keys.",
-    "On Windows, keep the tool's state/cache folder on a local NTFS disk."
+    "Python 3.12 or newer from python.org (the Microsoft Store version also works). On Windows on ARM, use Python 3.14 or newer, or x64 Python.",
+    "On Linux, also install Python's venv package (Debian/Ubuntu: sudo apt install python3-venv). Linux needs glibc 2.28 or newer.",
+    "You need your own arcade ROMs as MAME ROM sets, and for some games your own discs or other files. ArcadePatches tells you exactly what's missing; it never downloads ROMs or keys.",
+    "On Windows, keep the ArcadePatches folder (in your user folder by default) on a local drive."
   ],
   "slug": "arcadepatches",
   "steps": [
-    "Extract the download and open a terminal in that folder. Launch it with the command for your system below. Later, start it from the desktop shortcut it can create for you.",
-    "Enter your ROM/media folders and an export folder. All games, platforms and regions are selected initially; option 2 lets you narrow them.",
-    "Choose Build (shown as Update after your first completed build). It checks your media and builds the ready games; a separate requirements check is optional. Follow the instructions for anything missing.",
-    "Read INSTALL.txt in the export folder and copy the platform folders to your device or emulator setup. Later launches check for new releases without scanning your ROM folders; choose Update when you want them."
+    "Extract the download and open a terminal in that folder. Start it with the command for your system below. Later, start it from the desktop shortcut it can create for you. QUICKSTART.txt explains how to open a terminal in a folder on each system.",
+    "Tell it where your ROMs are and where finished games should go. All games, platforms and regions are selected at first; option 2 lets you narrow them.",
+    "Choose Build (shown as Update after your first build). It checks your files and builds the ready games. Add anything it says is missing, then choose Build again.",
+    "Read INSTALL.txt in the output folder and copy the platform folders to your device or emulator. Later starts check for new releases without looking through your ROM folders; choose Update when you want them."
   ],
   "summary": "Build and update your Arcade Patches collection from media you own. Choose your games, platforms and regions, then copy the completed folders to your setup.",
   "title": "ArcadePatches",
-  "version": "0.2.1"
+  "version": "0.2.2"
 }
