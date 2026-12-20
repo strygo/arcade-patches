@@ -1261,7 +1261,7 @@
       }
     },
     "mk-trilogy": {
-      "current": "rc1",
+      "current": "rc2",
       "versions": {
         "rc1": {
           "current_revision": 2,
@@ -1311,6 +1311,39 @@
                 }
               },
               "game_contract_sha256": "9d976b559beca3e969589adb255b3b8642b34abfe966beb76349050f3333251f",
+              "kind": "kit"
+            }
+          }
+        },
+        "rc2": {
+          "current_revision": 1,
+          "date": "2026-12-20",
+          "files": {
+            "kit": {
+              "archive": "archive/1cd029ff9d3e5d8b0e57aee00d7d0ef26401786e7eea6cb1b8fec0ea45318a96/mk-trilogy-rc2-kit.zip",
+              "name": "mk-trilogy-rc2-kit.zip",
+              "sha256": "1cd029ff9d3e5d8b0e57aee00d7d0ef26401786e7eea6cb1b8fec0ea45318a96",
+              "size": 15503435
+            }
+          },
+          "kind": "kit",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-20",
+              "files": {
+                "kit": {
+                  "archive": "archive/1cd029ff9d3e5d8b0e57aee00d7d0ef26401786e7eea6cb1b8fec0ea45318a96/mk-trilogy-rc2-kit.zip",
+                  "name": "mk-trilogy-rc2-kit.zip",
+                  "sha256": "1cd029ff9d3e5d8b0e57aee00d7d0ef26401786e7eea6cb1b8fec0ea45318a96",
+                  "size": 15503435
+                }
+              },
               "kind": "kit"
             }
           }
