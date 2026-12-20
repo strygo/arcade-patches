@@ -49,8 +49,8 @@
 <a class="back" href="../">&larr; All patches</a>
 <h1>Street Fighter Alpha 3 MAX (CPS-2)</h1>
 <p class="subtitle">Arcade backport</p>
-<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc3</span><span class="badge plain">Capcom CPS-2 with the CPS+ core</span></div>
-<dl class="meta"><dt>Game</dt><dd>Street Fighter Alpha 3 MAX / Zero 3 Double Upper</dd><dt>Hardware</dt><dd>Capcom CPS-2 with the CPS+ core</dd><dt>MAME set</dt><dd>sfa3max / sfz3dup</dd><dt>Version</dt><dd>rc3</dd><dt>Updated</dt><dd>2026-12-14</dd></dl>
+<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc4</span><span class="badge plain">Capcom CPS-2 with the CPS+ core</span></div>
+<dl class="meta"><dt>Game</dt><dd>Street Fighter Alpha 3 MAX / Zero 3 Double Upper</dd><dt>Hardware</dt><dd>Capcom CPS-2 with the CPS+ core</dd><dt>MAME set</dt><dd>sfa3max / sfz3dup</dd><dt>Version</dt><dd>rc4</dd><dt>Updated</dt><dd>2026-12-20</dd></dl>
 <h2>Screenshots</h2>
 <figure class="shot"><div class="pair"><div><p class="label">Japan</p><img src="../img/sfa3-double-upper-cps2/00_before.png?v=9e465efc50" alt="Japan: The Japanese and USA title screens."></div><div><p class="label">USA</p><img src="../img/sfa3-double-upper-cps2/00_after.png?v=0de47dea72" alt="USA: The Japanese and USA title screens."></div></div><figcaption>The Japanese and USA title screens.</figcaption></figure>
 <figure class="shot single"><img src="../img/sfa3-double-upper-cps2/01_single.png?v=670ff8da4a" alt="Eagle, Maki, Yun and Ingrid join the Upper roster."><figcaption>Eagle, Maki, Yun and Ingrid join the Upper roster.</figcaption></figure>
@@ -70,14 +70,14 @@
 <li>USA (English) and Japan versions</li>
 </ul>
 <h2>Download</h2>
-<p>Tools updated 2026-12-18. Game version unchanged.</p>
+
 
 
 <div class="download">
   <div class="kind">Reconstruction kit, rebuilds from your own disc + romset</div>
-  <div class="file"><a href="../downloads/sfa3-double-upper-cps2-rc3-kit.zip?v=5f482beca9">sfa3-double-upper-cps2-rc3-kit.zip</a>
+  <div class="file"><a href="../downloads/sfa3-double-upper-cps2-rc4-kit.zip?v=732d4ae0fc">sfa3-double-upper-cps2-rc4-kit.zip</a>
   (15.0 MB)</div>
-  <div class="hash">SHA-256: 5f482beca9552c5c240930e1a8f51fb0d75b51e5cf1de20e64081f788af686d4</div>
+  <div class="hash">SHA-256: 732d4ae0fc2b08f4b81b0bffe11c2044778d760ebe73ac7a14952a4b69968bd9</div>
 </div>
 <p>The kit is our reconstruction code and a short list of byte patches.
 Everything else is rebuilt on your machine from files you already own.</p>
@@ -92,12 +92,27 @@ The kit remembers your choices and prepares required helpers and Python packages
 privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
 for the files to copy. Run the same command again to update.</p>
 <details><summary>Advanced command-line reference</summary><h2>How to build</h2>
-<pre><code>unzip sfa3-double-upper-cps2-rc3-kit.zip -d sfa3-double-upper-cps2
+<pre><code>unzip sfa3-double-upper-cps2-rc4-kit.zip -d sfa3-double-upper-cps2
 cd sfa3-double-upper-cps2
 python3 apply.py --rompath /path/to/roms --ps2-us /path/to/us.chd --ps2-jp /path/to/jp.chd --naomi-chd /path/to/gdl-0002.chd --naomi-pic /path/to/sfz3ugd.zip --psp-us /path/to/max-us.iso --psp-jp /path/to/double-upper-jp.iso --chdman /path/to/chdman --work /external/fresh-work --out-dir /external/fresh-output</code></pre>
 </details>
 
 <h2 id="history">Release history</h2>
+<h3>rc4 (2026-12-20)</h3><ul>
+<li>When the CPU wins a round, its whole win pose and quote now play before the next round starts, as on the PSP.</li>
+<li>Fixed T. Hawk, Guile, Fei Long and Dee Jay showing a jump animation instead of turning around after jumping over an opponent.</li>
+<li>The ending staff roll opens with MAX’s own title: ALPHA3 MAX STAFF in the USA version, ZERO3 DOUBLE UPPER STAFF in the Japan version.</li>
+<li>The Survival counter in the USA version shows English ordinals at every stage (1st, 2nd, 3rd … 21st, 22nd, 23rd) instead of Japanese text.</li>
+<li>In the USA version, a Custom Combo KO shows CUSTOM COMBO FINISH, as in the original USA release.</li>
+<li>Shin M. Bison now plays his special intro against Rose: she throws her Soul Spark and he knocks it away.</li>
+<li>Boss Balrog, Juli and Juni now have the orange Shadaloo life bar, like Shin M. Bison. Both bars show their ISM colors during the Juli and Juni intro instead of plain yellow.</li>
+<li>When Evil Ryu loses the final fight to Shin Akuma, the ending now tells M. Bison’s own story, as on the PSP, and Evil Ryu wears his dark gi.</li>
+<li>Maki’s slide kick shows its hit spark and plays its hit and guard sounds again.</li>
+<li>Ingrid’s special-move effects keep their colors in the attract demo and in the final fight against M. Bison.</li>
+<li>The see-through panel behind first place in the rankings is back, in a lighter gray, as on the PSP. The Normal and Turbo speed tabs stay white after a continue.</li>
+<li>Removed the UPPER CONFIGURATION page from the service menu. Configuration has the original four items.</li>
+<li>One of Balrog’s win poses holds as long as in the NAOMI version instead of cutting short.</li>
+</ul>
 <h3>rc3 (2026-12-14)</h3><ul>
 <li>Added an optional Mode Select screen with separate choices for each player. Moving the cursor, confirming a choice and letting time run out all play a sound.</li>
 <li>Updated to Upper RC6. Busy fights slow down less often. Fixed throw directions, the life bars in Las Vegas and the portrait glitch before Akuma fights Adon.</li>

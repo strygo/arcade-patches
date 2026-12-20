@@ -4665,7 +4665,7 @@
         "Added stages, arcade endings, voices and QSound music",
         "USA (English) and Japan versions"
       ],
-      "date": "2026-12-14",
+      "date": "2026-12-20",
       "description": [
         "Street Fighter Alpha 3 Upper comes to CPS-2 with Guile, Fei Long, Dee Jay, T. Hawk, Evil Ryu and Shin Akuma. The boxer, Juli and Juni have their own cells on the select screen.",
         "Guile, Fei Long, Dee Jay and T. Hawk bring their stages, music and arcade endings. The USA build includes the Street Fighter Alpha 3 English restoration; the Japan build keeps Japanese text and names.",
@@ -4700,6 +4700,21 @@
         }
       ],
       "release_history": [
+        {
+          "date": "2026-12-20",
+          "items": [
+            "Fixed T. Hawk, Guile, Fei Long and Dee Jay showing a jump animation instead of turning around after jumping over an opponent.",
+            "The Survival counter in the USA version shows English ordinals at every stage (1st, 2nd, 3rd \u2026 21st, 22nd, 23rd) instead of Japanese text.",
+            "In the USA version, a Custom Combo KO shows CUSTOM COMBO FINISH, as in the original USA release.",
+            "Shin M. Bison now plays his special intro against Rose, as in the NAOMI original: she throws her Soul Spark and he knocks it away.",
+            "Life bars for Shin M. Bison, boss Balrog, Juli and Juni now use the NAOMI version\u2019s orange Shadaloo colors. Both bars show their ISM colors during the Juli and Juni intro instead of plain yellow.",
+            "Fixed Evil Ryu\u2019s colors in the ending after he loses the final fight to Shin Akuma. He now wears his own dark gi.",
+            "Shin M. Bison picked with Start no longer shows an A-ISM label on the versus screen.",
+            "The see-through checkered panel behind first place in the rankings is a lighter gray, closer to the NAOMI version.",
+            "One of Balrog\u2019s win poses holds as long as in the NAOMI version instead of cutting short."
+          ],
+          "version": "rc7"
+        },
         {
           "date": "2026-12-14",
           "items": [
@@ -4814,7 +4829,7 @@
       "subtitle": "Arcade backport",
       "summary": "Upper on CPS-2, with Guile, Fei Long, Dee Jay, T. Hawk, Evil Ryu and Shin Akuma, in USA (English) and Japan builds.",
       "title": "Street Fighter Alpha 3 Upper (CPS-2)",
-      "version": "rc6"
+      "version": "rc7"
     },
     {
       "artifact": null,
@@ -4824,7 +4839,7 @@
         "Optional Mode Select for Normal, Mazi, Saikyo and Classic",
         "USA (English) and Japan versions"
       ],
-      "date": "2026-12-14",
+      "date": "2026-12-20",
       "description": [
         "Street Fighter Alpha 3 MAX comes to CPS-2 as an arcade game, built on Street Fighter Alpha 3 Upper (CPS-2). Eagle, Maki, Yun and Ingrid join Upper\u2019s roster with their own select cells, story scenes, endings and attract appearances.",
         "The USA build is Street Fighter Alpha 3 MAX in English. The Japan build is Street Fighter Zero 3 Double Upper and keeps Japanese text and names.",
@@ -4854,6 +4869,25 @@
         }
       ],
       "release_history": [
+        {
+          "date": "2026-12-20",
+          "items": [
+            "When the CPU wins a round, its whole win pose and quote now play before the next round starts, as on the PSP.",
+            "Fixed T. Hawk, Guile, Fei Long and Dee Jay showing a jump animation instead of turning around after jumping over an opponent.",
+            "The ending staff roll opens with MAX\u2019s own title: ALPHA3 MAX STAFF in the USA version, ZERO3 DOUBLE UPPER STAFF in the Japan version.",
+            "The Survival counter in the USA version shows English ordinals at every stage (1st, 2nd, 3rd \u2026 21st, 22nd, 23rd) instead of Japanese text.",
+            "In the USA version, a Custom Combo KO shows CUSTOM COMBO FINISH, as in the original USA release.",
+            "Shin M. Bison now plays his special intro against Rose: she throws her Soul Spark and he knocks it away.",
+            "Boss Balrog, Juli and Juni now have the orange Shadaloo life bar, like Shin M. Bison. Both bars show their ISM colors during the Juli and Juni intro instead of plain yellow.",
+            "When Evil Ryu loses the final fight to Shin Akuma, the ending now tells M. Bison\u2019s own story, as on the PSP, and Evil Ryu wears his dark gi.",
+            "Maki\u2019s slide kick shows its hit spark and plays its hit and guard sounds again.",
+            "Ingrid\u2019s special-move effects keep their colors in the attract demo and in the final fight against M. Bison.",
+            "The see-through panel behind first place in the rankings is back, in a lighter gray, as on the PSP. The Normal and Turbo speed tabs stay white after a continue.",
+            "Removed the UPPER CONFIGURATION page from the service menu. Configuration has the original four items.",
+            "One of Balrog\u2019s win poses holds as long as in the NAOMI version instead of cutting short."
+          ],
+          "version": "rc4"
+        },
         {
           "date": "2026-12-14",
           "items": [
@@ -4904,7 +4938,7 @@
       "subtitle": "Arcade backport",
       "summary": "Alpha 3 MAX on CPS-2: Eagle, Maki, Yun and Ingrid join the Upper roster, in USA (English) and Japan builds.",
       "title": "Street Fighter Alpha 3 MAX (CPS-2)",
-      "version": "rc3"
+      "version": "rc4"
     },
     {
       "artifact": {
