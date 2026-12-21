@@ -2,7 +2,7 @@
   "publication_schema": 1,
   "releases": {
     "cps-plus": {
-      "current": "1.8",
+      "current": "2.0",
       "versions": {
         "1.8": {
           "current_revision": 7,
@@ -126,6 +126,39 @@
                 }
               },
               "game_contract_sha256": "d5161a09b002cfc501804d175e05f46d797b596927e0bc8488907bd1811fc587",
+              "kind": "kit"
+            }
+          }
+        },
+        "2.0": {
+          "current_revision": 1,
+          "date": "2026-12-20",
+          "files": {
+            "kit": {
+              "archive": "archive/a7829ec3563da7cf61ae6702e334d8afdc0dfd377bed839c63acbcd9012c0150/cps-plus-2.0-kit.zip",
+              "name": "cps-plus-2.0-kit.zip",
+              "sha256": "a7829ec3563da7cf61ae6702e334d8afdc0dfd377bed839c63acbcd9012c0150",
+              "size": 6744869
+            }
+          },
+          "kind": "kit",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-20",
+              "files": {
+                "kit": {
+                  "archive": "archive/a7829ec3563da7cf61ae6702e334d8afdc0dfd377bed839c63acbcd9012c0150/cps-plus-2.0-kit.zip",
+                  "name": "cps-plus-2.0-kit.zip",
+                  "sha256": "a7829ec3563da7cf61ae6702e334d8afdc0dfd377bed839c63acbcd9012c0150",
+                  "size": 6744869
+                }
+              },
               "kind": "kit"
             }
           }
