@@ -290,7 +290,8 @@
     {
       "intro": [
         "CPS+ Audio adds a streaming player to CPS-1, CPS-1.5 and CPS-2. The game still decides when a song starts, changes or fades. For each command the host decides whether to play an external recording and whether the native sound CPU should receive the command. The native mixer remains active.",
-        "This specification covers the CPS+ 2.0 launcher and recording format. The optional 68000 control port reports version 0x0101. A game can use the host\u2019s soundtrack menu without probing the port or changing its sound driver. CPS-2+ ROM expansion is independent of this interface."
+        "This specification covers the CPS+ 2.0 launcher and recording format. The optional 68000 control port reports version 0x0101. A game can use the host\u2019s soundtrack menu without probing the port or changing its sound driver. CPS-2+ ROM expansion is independent of this interface.",
+        "This is the playback interface for an existing CPS machine. A MiSTer implementation starts with the launcher descriptor. A desktop implementation first derives the equivalent slot list from the recording headers. Both use the same admission checks, command rules and decoder. The conformance tests below use synthetic data and need no game ROMs."
       ],
       "related": [
         {
@@ -308,7 +309,8 @@
       "sections": [
         {
           "after": [
-            "A host must preserve the order of game writes, sound CPU writes, frame boundaries and audio samples. An emulator renders through the previous sample before applying a bus event. A core must know whether to forward the commit on that bus cycle. Cache the row action ahead of the handshake. Fetching audio from storage can take longer."
+            "A host must preserve the order of game writes, sound CPU writes, frame boundaries and audio samples. An emulator renders through the previous sample before applying a bus event. A core must know whether to forward the commit on that bus cycle. Cache the row action ahead of the handshake. Fetching audio from storage can take longer.",
+            "For QSound, map a Z80 byte at address Z in 0xC000\u20130xCFFF to the odd 68000 address B + 2 \u00d7 (Z \u2212 0xC000) + 1, where B is the family default base. Subtract the configured mailbox base only after this conversion. For example, Z80 0xC00F is 68000 0x61801F on CPS-2. With a relocated mailbox at 0x619C20, offset 0x17 corresponds to Z80 0xCE1B. Observe the low lane of 68000 word writes as well as byte writes."
           ],
           "anchor": "bus",
           "heading": "Host interface",
@@ -339,7 +341,7 @@
         },
         {
           "after": [
-            "Zero all unused fields and flags. An invalid descriptor leaves native audio in control. A missing individual file leaves its slot empty without renumbering the others.",
+            "Zero all unused fields and flags. An invalid descriptor leaves native audio in control. A missing individual file leaves its slot empty without renumbering the others. Count through the highest occupied slot, including holes. Empty slots have a zero flag byte. Check the descriptor family against the running board. On MiSTer, only a valid descriptor bound to its image can enable the port or suppress sound writes.",
             "Example from Hyper Street Fighter II (USA), 3DO & FM Towns. The first twelve bytes are 43 50 53 4D 20 03 02 00 24 00 29 00. The family is CPS-2. Menu keys 1 and 2 select recording IDs 0x24 and 0x29. If only FM Towns is installed, it remains key 2."
           ],
           "anchor": "launcher",
@@ -396,8 +398,9 @@
         {
           "after": [
             "Pages are 16,384 bytes numbered from zero at the start of the file. I is the data offset rounded up to a page boundary and divided by 16,384. Require I \u2265 1, 1 \u2264 A \u2212 I \u2264 8 and at least one byte of audio. R is 1\u20134608, at most the trigger count and at most 256 on CPS-1.",
-            "The index begins at I \u00d7 16,384. Store R consecutive 16-byte rows followed by a 32-bit CRC for each audio page from A onward. Zero-pad to the start of page A. Validate the index CRCs before accepting any row. Check audio pages when read, using only the actual bytes of the last page.",
-            "For example, an index at page 1 with 512 rows uses 8192 bytes for rows. The first audio CRC is at file offset 0x6000. It covers page A, even if that page is shorter than 16 KiB."
+            "The index begins at I \u00d7 16,384. Store R consecutive 16-byte rows followed by a 32-bit CRC for each audio page from A onward. Zero-pad to the start of page A. Validate the index CRCs before accepting any row. Check audio pages when read, using only the actual bytes of the last page. For F file bytes there are ceil((F \u2212 A \u00d7 16384) / 16384) audio pages. Reject if 16 \u00d7 R plus four bytes per audio page exceeds (A \u2212 I) \u00d7 16384, or if any index padding byte is nonzero. Audio CRC number j covers file page A + j, starting with j = 0.",
+            "For example, an index at page 1 with 512 rows uses 8192 bytes for rows. The first audio CRC is at file offset 0x6000. It covers page A, even if that page is shorter than 16 KiB.",
+            "Use the binary directory for binding. JSON supplies optional desktop ordering. Fields outside the listed header ranges belong to the authoring format and may contain nonzero data. Playback does not depend on the authoring tables or their checksums."
           ],
           "anchor": "file",
           "heading": "Recording file",
@@ -455,8 +458,9 @@
         },
         {
           "after": [
-            "Check the running board family, mailbox, recording ID, companion flag, set, profile and slot assignment. Slots sharing a launcher must agree on the command layout, idle value, hold offset and suppression owner. Reject an invalid file as a unit. Do not play a valid prefix of a malformed table.",
-            "Use mode 1 only with QSound and mode 2 only with a byte latch. QSound requires zero latch codes. On CPS-1 the native stop must fit in one byte and differ from idle."
+            "Check family, mailbox, recording ID, companion flag, set, profile and slot assignment. Validate the entire raw row table before applying any target rules. Reject the file on any failed check, even for a row the running game never uses.",
+            "Use mode 1 only with QSound and mode 2 only with a byte latch. QSound requires zero latch codes. On CPS-1 the native stop must fit in one byte and differ from idle.",
+            "Admit in ascending slot order. The first accepted file supplies the shared command offsets, handshake values, dialect, control boundary, fade law and constants, latch idle and block bytes, presentation length, hold address and suppression policy. Reject later slots whose record layout, handshake values, dialect, idle, hold or suppression policy differ. Keep row actions, control verbs, replay mode and native stop per slot. A failed file never renumbers surviving slots."
           ],
           "anchor": "directory",
           "heading": "Target directory",
@@ -506,14 +510,15 @@
         },
         {
           "after": [
-            "For CPS-1 the largest command is 0xFF. The same limit applies to QSound when the command high byte is absent. Otherwise it is 0xFFFF. The first control command must fit that range. Leave the two latch codes at zero on QSound.",
-            "Example with a QSound mailbox at 0x618000, offsets 1, 3 and 31, pending 0 and ready 0xFF. The game writes 0x00 to 0x618001, 0x23 to 0x618003, then 0x00 to 0x61801F. For a replacement at command 0x0023 the first two writes land. The last write starts the recording and leaves 0x61801F ready. A following sound effect on a leave row commits normally."
+            "For CPS-1 the largest command is 0xFF. The same limit applies to QSound when the command high byte is absent. Otherwise it is 0xFFFF. The first control command must fit that range. Leave the two latch codes at zero on QSound. For format 1 infer the dialect from the board. For format 2 require the matching dialect. A zero native stop disables injection.",
+            "Example with a QSound mailbox at 0x618000, offsets 1, 3 and 31, pending 0 and ready 0xFF. The game writes 0x00 to 0x618001, 0x23 to 0x618003, then 0x00 to 0x61801F. For a replacement at command 0x0023 the first two writes land. The last write starts the recording and leaves 0x61801F ready. A following sound effect on a leave row commits normally. If the next command is forwarded, the Z80 acknowledges it by writing 0xFF at 0xC00F. This makes the mailbox ready without adding a byte to the next game record."
           ],
           "anchor": "commands",
           "heading": "Command capture",
           "paragraphs": [
-            "For QSound, track all writes from both CPUs in the same shared RAM. Keep the latest game write to each record offset in order of last write. A game write of the pending value to the handshake commits the command. Form the command from the current high and low bytes, using zero for an absent high byte. If the row suppresses delivery, withhold only the commit write. The remaining bytes still reach RAM.",
-            "For CPS-1, track the last byte written by the game separately from the value seen by the Z80. Repeated writes of that byte do nothing. A change to the idle value ends a presentation without issuing a command. When a command is blocked, expose the block byte immediately. The Z80 must never see the suppressed value, even for one cycle."
+            "Maintain a 32-byte QSound shadow initialized to zero with the handshake set to ready. Separately keep a list of game writes since the previous commit. For each game write except the handshake, update the shadow, remove any older entry at that offset and append the new offset and byte. Sound CPU writes and host injections change shared RAM and the shadow only. A non-pending game handshake write updates RAM and the shadow without committing.",
+            "A game write of pending to the handshake commits. Read the command from the high and low bytes of the shadow, using zero for an absent high byte. Save the ordered list for this command and clear the list even if delivery is suppressed. Forward a permitted handshake to RAM and the shadow. Suppression withholds only that write. All earlier bytes still reach the sound CPU.",
+            "For CPS-1, track the last byte written by the game separately from the value seen by the Z80. Repeated writes of that byte do nothing. A change to the idle value ends a presentation without issuing a command. When a command is blocked, expose the block byte immediately. The Z80 must never see the suppressed value, even for one cycle. Initialize the latch to idle. A changed game value cancels an injected presentation before processing the new byte."
           ],
           "table": {
             "columns": [
@@ -546,7 +551,7 @@
         },
         {
           "after": [
-            "A song command is one that at least one healthy slot maps to replace, overlay or release. Remember it even if the selected slot leaves it to the native driver. Sound effects must not displace that cue. Repeating a playing row with the same slot and audio offset continues playback and retains the original cue. A stop, end, fade or held fade level allows a fresh start."
+            "A song command is one that at least one healthy slot maps to replace, overlay or release after target rules. Test this across the entire admitted menu, including host-only entries. Original behaves as leave for ordinary commands. Dispatch controls before row lookup."
           ],
           "anchor": "rows",
           "heading": "Command rows",
@@ -597,6 +602,60 @@
                 "Yes",
                 "01",
                 "Withhold and start the recording."
+              ]
+            ]
+          }
+        },
+        {
+          "after": [
+            "Example using the supplied testqa files. On Original, commit 0x0001 and wait for ready. Selecting slot 1 injects 0xFF00 and starts song 1. Repeat from reset but let the game commit 0xFF00 and receive ready before selecting 1. The selection now changes in silence, with no injection."
+          ],
+          "anchor": "cue",
+          "heading": "Remembering the current song",
+          "paragraphs": [
+            "Track the selected key, applied key, playing recording and live cue separately. The cue holds the song command, the ordered game writes for that command and whether the native commit was suppressed. Begin without a cue. Cancel any outstanding replay or native stop before dispatching each new game command."
+          ],
+          "table": {
+            "columns": [
+              "Event",
+              "Effect on the cue"
+            ],
+            "rows": [
+              [
+                "Replace or overlay",
+                "Save the new song and mark it suppressed only for replace. Start at sample zero, clear hold and any previous fade, and set both levels to unity."
+              ],
+              [
+                "Repeated playing row",
+                "For the same slot and absolute audio offset, keep position and the original cue if playback has not ended, no fade is running and the frame level is 32. Still apply the new row\u2019s delivery bit."
+              ],
+              [
+                "Leave or block",
+                "Only a song replaces the cue. Save its actual suppression bit. A sound effect leaves the cue alone."
+              ],
+              [
+                "Release",
+                "Stop the recording and remember this command as a live native song."
+              ],
+              [
+                "Stop row or stop verb",
+                "Stop the recording and forget the cue."
+              ],
+              [
+                "One-shot or finite stream ends",
+                "Retire the cue if it still names that song. A switch cannot restart it."
+              ],
+              [
+                "Fade out or master fade",
+                "Retire the cue at silence. Fade and keep looping retains the cue even at zero."
+              ],
+              [
+                "Original playing native audio alone",
+                "If any healthy slot maps a game control to stop, fade out or master fade, retire the native cue immediately. Forward the control."
+              ],
+              [
+                "Host injection",
+                "Never dispatch it as a game command. Replay marks the cue native. A native stop followed by a replacement marks it suppressed."
               ]
             ]
           }
@@ -685,22 +744,22 @@
           "anchor": "mix",
           "heading": "Looping and mixing",
           "paragraphs": [
-            "Capture both predictor histories immediately before decoding the first sample at loop start. Restore them on each wrap. For a crossfade, require stereo, a 7200-sample window and 8100 bytes of continuation after loop end. The loop body must exceed 8100 bytes.",
-            "At a wrap, decode the continuation with the end history and the loop head with the saved start history. For k from 0 to N \u2212 1, with N = 7200, let \u03b8 = (k + 0.5) \u00d7 \u03c0 / (2N). Round 32768 \u00d7 cos \u03b8 and 32768 \u00d7 sin \u03b8 to the nearest integers. Multiply tail and head by those weights respectively. Add 16384, shift the sum right by 15 and clip to signed 16 bits. Continue at loop start + N samples with the head decoder\u2019s history. This preserves the loop period.",
-            "The desktop reference player converts rates by linear interpolation. At each output sample add the source rate to a phase accumulator initially zero. While phase \u2265 output rate, subtract the output rate and decode one source sample. At equal rates use the current sample. Otherwise interpolate from the previous sample to the current sample by phase / output rate. The FPGA player drains a FIFO at the source rate.",
-            "Apply the combined gain floor(track \u00d7 row \u00d7 16384 / 16129) with a 14-bit right shift. Both gains at 127 give unity. Apply the fade level with a 15-bit right shift, then the recording volume (100%, 125%, 150% or 75%). Saturate the recording and the sum with native audio to signed 16 bits. Leave native gain unchanged."
+            "Save both predictor histories immediately before the first sample at loop start. Restore them on each wrap. A crossfade requires stereo and a header window of 7200 source samples per channel. With start, end and length in encoded bytes, require end \u2212 start > 8100 and length \u2212 end \u2265 8100. The window occupies 225 stereo blocks of 36 bytes each. A longer outro is legal.",
+            "At a wrap, decode the continuation with the end history and the loop head with the saved start history. For k from 0 to N \u2212 1, with N = 7200, let \u03b8 = (k + 0.5) \u00d7 \u03c0 / (2N). Use at least 16 unsigned bits for each weight. Round 32768 \u00d7 cos \u03b8 and 32768 \u00d7 sin \u03b8 to the nearest integers. Multiply tail and head by those weights respectively. Add 16384, shift the sum right by 15 and clip to signed 16 bits. Continue at loop start + N samples with the head decoder\u2019s history. This preserves the loop period. Blend only on a wrap. Once the requested number of wraps has occurred, decode through the exclusive loop end without wrapping or blending and play the entire outro to length. For example, start = 36, end = 8208, length = 16380 and one wrap produce (16380 + 8208 \u2212 36) / 36 \u00d7 32 = 21824 stereo sample pairs.",
+            "For a sample comparison, take the signed stereo decoder output after loop blending, before rate conversion or gain. The FPGA consumes it at the source rate. The desktop reference converts to output rate O. Initialize phase, previous and current to zero. For each output pair add the source rate to phase. While phase \u2265 O, subtract O, copy current to previous and decode the next pair into current. Stop if this asks for a sample past the stream. At equal rates use current. Otherwise compute (previous \u00d7 (O \u2212 phase) + current \u00d7 phase) / O per channel, truncating the final quotient toward zero.",
+            "Use wide signed intermediates. All right shifts are arithmetic and round down. Let G = floor(track \u00d7 row \u00d7 16384 / 16129). Both gains at 127 give unity. After rate conversion, form x = (sample \u00d7 G) >> 14, then y = (x \u00d7 applied level) >> 15. For volume steps 0\u20133 multiply y by 256, 320, 384 or 192 respectively and shift right 8. This is 100%, 125%, 150% or 75%. At 125%, \u22121 gives \u22122. Clip the recording to signed 16 bits, add the unmodified native sample and clip again."
           ]
         },
         {
           "after": [
-            "The frame level runs from 0 to 32. Fade out and master fade stop playback at silence. Verb 4 holds the final level, taking the separate argument byte clamped to 32 for law 1 and zero otherwise. Restore takes eight frames. For elapsed frame t of T, use start + floor((target \u2212 start) \u00d7 t / T). A zero duration takes effect immediately.",
-            "The sample-level target is the frame level \u00d7 1024. Move the applied level toward it by at most 32 per output sample. A start takes the current level immediately. A stop cuts the output immediately. Pause and hold freeze the sample position and applied level."
+            "The frame level runs from 0 to 32. Fade out and master fade stop playback at silence. Verb 4 holds the final level, taking the separate argument byte clamped to 32 for law 1 and zero otherwise. Restore takes eight frames. For elapsed frame t of T, use start + floor((target \u2212 start) \u00d7 t / T). A zero duration takes effect immediately. A new fade or restore replaces any running ramp and starts from the current frame level. A stop resets the frame level to 32.",
+            "Before multiplying each output sample, move the applied level toward frame level \u00d7 1024 by at most 32. A fresh start sets the applied level to 32768 immediately. Stop cuts output immediately. Host pause and game hold both silence the recording and freeze the sample position and applied level. Pause suspends the frame fade. Hold lets the frame fade advance, including a stop at silence. On resume glide toward the current target."
           ],
           "anchor": "controls",
           "heading": "Controls and fades",
           "paragraphs": [
-            "At or above the control boundary, forward the command and apply its verb to the playing recording. Verbs are 0 no action, 2 stop, 3 fade out, 4 fade and keep looping, 5 restore, 6 master fade, 7 resume and 15 hold. Unlisted controls pass through.",
-            "Use the argument bytes written for this command. Treat an unwritten byte as zero. Let D be the argument word with a minimum of 1. Division below rounds down."
+            "At or above the control boundary, forward the command and apply its verb to the playing recording. Verbs are 0 no action, 2 stop, 3 fade out, 4 fade and keep looping, 5 restore, 6 master fade, 7 resume and 15 hold. Unlisted controls pass through. Use the applied slot\u2019s map unless a previous slot is still playing through a deferred switch. In that case keep using the playing slot\u2019s map, even after selecting Original. Hold and resume set and clear the same state as the hold byte.",
+            "Take arguments only from this command\u2019s saved game writes. An absent or unwritten byte contributes zero. When the argument low offset exists, D = max(1, 256 \u00d7 high + low). Otherwise D = 1. Use the separate argument byte only for the target level. Division in the table rounds down."
           ],
           "table": {
             "columns": [
@@ -732,11 +791,15 @@
           }
         },
         {
+          "after": [
+            "If an index or audio read fails during play, never undo a suppression decision. For example, the first page of a replacement may fail after the game handshake has been blocked. Remove that slot, stop its stream and replay the blocked record once at idle if replay is enabled. Other healthy slots remain available. A failure during initial admission simply leaves a hole."
+          ],
           "anchor": "switching",
           "heading": "Live switching",
           "paragraphs": [
-            "Keep the selected slot, playing slot and live cue separate. A switch to a different recording starts its version of the current cue at the beginning. A one-shot can switch immediately. Once it ends, let the next song command start playback.",
-            "Switching from a native song to a replacement requires the pack\u2019s native stop command. Post it when the mailbox is idle, then start the replacement. If no stop is defined, wait for the next song. When returning to Original or to a slot without a playable row, stop the recording. Replay a live suppressed cue only if its replay mode allows it."
+            "Queue a selection for the next frame. The selected key is the accepted request. The applied key follows it immediately unless paused or held. The effective key is the applied key if healthy, otherwise Original. An unchanged effective key does nothing. With no live cue, stop the recording and wait for the next song.",
+            "For a live cue, look up the same command in the new slot. A playable row starts from the beginning, including for a one-shot. Switching from a native cue to replace first requires the destination\u2019s native stop. Stop the old recording and wait for an idle interface. With no stop defined, wait for the next song. An overlay needs no native stop. Switching to Original or a nonplaying row stops the recording. Replay a suppressed cue using the departing slot\u2019s replay mode, if enabled.",
+            "For a native stop on QSound, write only command high if present, command low and then pending. For the latch, present the stop byte. Start the replacement as soon as the stop is posted. Keep injected writes visible to the sound CPU. Do not add them to the game record. Retry a waiting injection when the mailbox becomes idle, on resume and at frame boundaries."
           ],
           "table": {
             "columns": [
@@ -750,7 +813,7 @@
               ],
               [
                 "Latch replay",
-                "Wait for idle. Present the byte for the configured frame count. A change by the game ends presentation immediately. An unchanged rewrite leaves it intact."
+                "Idle means the game latch holds its idle value and no presentation is active. Present the injected byte for the configured number of frame ticks, using one tick for a native stop if the length is zero. A changed game write ends presentation immediately. An unchanged rewrite leaves it intact."
               ],
               [
                 "New command",
@@ -758,7 +821,7 @@
               ],
               [
                 "Pause or hold",
-                "Defer switches and replay until resume. A QSound hold byte is an odd offset below 0x2000 from the family default base, outside the record. Forward the write. Nonzero holds, zero resumes."
+                "Defer switches and injections until both pause and hold are clear. A QSound hold byte is an odd offset below 0x2000 from the family default base, outside the record. Forward the game write. Nonzero holds, zero resumes. Apply the waiting switch after handling the resume write."
               ],
               [
                 "Fade in progress",
@@ -774,13 +837,13 @@
         {
           "after": [
             "Read SEQ before and after the status words. Use the snapshot only when both reads give the same nonzero even value. Each changed snapshot advances SEQ by two, wrapping past zero to 2. A new snapshot invalidates the query result.",
-            "Process SELECT on the next video frame. A simultaneous host menu selection wins. An invalid game request sets STATUS bit 2 until the next accepted selection. QUERY only inspects the applied slot and never starts playback. To query a cue, wait for no pending switch, write QUERY and check both QUERY_CUE and RESULT under the same SEQ.",
+            "Latch the last SELECT before the next video tick. A host menu request wins over all game requests in that interval. Check game keys against the published AVAILABLE mask. An invalid request leaves the choice unchanged and sets STATUS bit 2 until the next accepted selection. QUERY latches QUERY_CUE immediately and never starts playback. Return RESULT 0 if a request is queued or selected differs from applied, even when the published PENDING still says idle. Otherwise return 3 for replace or overlay on the effective slot and 2 for all other cases.",
             "Example with slots 1 and 3 installed. AVAILABLE reads 0x0000 then 0x000B. Selecting key 2 fails and leaves ACTIVE unchanged. Selecting key 3 succeeds. If all device files are missing on a configured launcher, the port remains present, with AVAILABLE = 1 and STATUS = 0x0011 when ready."
           ],
           "anchor": "registers",
           "heading": "68000 control port",
           "paragraphs": [
-            "A nonzero launcher profile enables discovery once per reset. Use aligned 16-bit data cycles (function code 1 or 5) at 0xFF0000. Preserve the work RAM word before probing and restore it afterwards. Write 0x4350, write 0x2B3F, read 0x4155, then read 0x4421. A mismatched access to that word interrupts the sequence. The detector disarms after one successful exchange until reset. Only the complete response opens the port. On a machine without the device the reads return ordinary RAM.",
+            "A nonzero launcher profile enables discovery once per reset. Use aligned 16-bit data cycles (function code 1 or 5) at 0xFF0000. Preserve the work RAM word before probing and restore it afterwards. Write 0x4350, write 0x2B3F, read 0x4155, then read 0x4421. A mismatched access to that word interrupts the sequence. The detector disarms after one successful exchange until reset. Only the complete response opens the port. On a machine without the device the reads return ordinary RAM. Both probe writes still reach work RAM. The two successful reads override the RAM data. A new 0x4350 word write can start a fresh sequence until discovery completes.",
             "The port occupies 0x680000\u20130x68001F. Before discovery, word reads return 0xFFFF and writes have no effect. Byte reads return 0xFF and byte writes have no effect. The table gives hexadecimal byte offsets from the port base. After discovery, unassigned reads return zero."
           ],
           "table": {
@@ -859,21 +922,173 @@
           }
         },
         {
-          "anchor": "hosts",
-          "heading": "MiSTer and desktop launch",
+          "anchor": "frames",
+          "heading": "Frame order and register reads",
           "paragraphs": [
+            "Publish an initial snapshot when ready. At the start of vertical blank (falling LVBL on the reference cores), process the queued selection first. Record any media loss and decrement the latch presentation count, ending it at zero. Unless paused, advance the frame fade, retire an ended stream when unheld and retry waiting injections. Publish the resulting status last. A tick decrements even a latch presentation posted during that tick\u2019s selection step.",
+            "Publish CAPS, AVAILABLE, ACTIVE, PENDING and STATUS together only if they change. ACTIVE reports the effective key. PENDING reports an accepted but deferred selection, otherwise a queued key or 0xFFFF. Busy follows PENDING. A publication clears RESULT to zero. QUERY itself never advances SEQ. Read QUERY_CUE and RESULT between matching SEQ reads and retry after a frame on result zero. Start SEQ at 2 for the first published snapshot, with QUERY_CUE and RESULT zero. SELECT alone does not clear the last query. Read a new result only after issuing QUERY.",
+            "Example in hexadecimal with the two testqa device files and a fresh desktop session. Probe the port, then write QUERY 1 just before each of the first three reads. The last three rows read without querying again."
+          ],
+          "table": {
+            "columns": [
+              "Read point",
+              "SEQ",
+              "ACTIVE",
+              "PENDING",
+              "STATUS",
+              "RESULT"
+            ],
+            "rows": [
+              [
+                "Original",
+                "2",
+                "0",
+                "FFFF",
+                "1",
+                "2"
+              ],
+              [
+                "SELECT 1, before tick",
+                "2",
+                "0",
+                "FFFF",
+                "1",
+                "0"
+              ],
+              [
+                "After tick",
+                "4",
+                "1",
+                "FFFF",
+                "1",
+                "3"
+              ],
+              [
+                "Play 1, set hold, SELECT 2, tick",
+                "6",
+                "1",
+                "2",
+                "3",
+                "0"
+              ],
+              [
+                "Clear hold before tick",
+                "6",
+                "1",
+                "2",
+                "3",
+                "0"
+              ],
+              [
+                "Next tick",
+                "8",
+                "2",
+                "FFFF",
+                "1",
+                "0"
+              ]
+            ]
+          }
+        },
+        {
+          "anchor": "hosts",
+          "heading": "MiSTer boot and media timing",
+          "paragraphs": [
+            "After a valid descriptor and image bind, hold game execution until native hardware is ready and slot admission finishes. Allow requested disks to mount. Start admission when all requested slots have appeared or the mount wait expires. Always try the lowest mounted, requested slot still untested. Check its header and index before accepting its actions. Include arrivals while admitting other slots. Close the list when no eligible slot remains. Ignore later mounts until relaunch. Release the game even with no admitted slots.",
+            "Enable interception only after admission. Before the first video tick a normal launcher uses Original. Queue the starting key for that tick. A healthy automatic companion uses key 1 immediately and ignores the saved choice on launch. If it is absent use Original. A first command follows the key effective at its commit, even during a storage delay. Gate on the commit cycle, allow the replacement channel to remain silent during prefill, then start at sample zero. Never stall native audio for prefill.",
             "MiSTer uses the slot numbers in the MRA. For a normal launcher at the first frame, select a saved Original or a saved healthy slot. Otherwise select the lowest healthy slot, falling back to Original. Status bits 73\u201371 store the key. Bit 74 marks a saved choice, including Original. Accept an earlier nonzero saved key even with bit 74 clear. Only the host menu writes these bits.",
-            "An emulator derives the menu from the 4 KiB headers of loose files in soundtracks/. Match the running set and board family. For a nonzero profile keep the assigned keys, including gaps. Reject both claimants to a duplicate key. The lowest key determines the profile and mailbox. Reject conflicting entries.",
-            "Profile-zero recordings can span several MiSTer menus. On desktop, list them by the top-level JSON integer order (1\u201365535), then recording ID. The order field must occur exactly once and contain decimal digits in a valid UTF-8 JSON object, with at most 64 levels of nesting. Entries without a valid order follow by key, then ID. Reject duplicate recording IDs. With no device keys, start at 1. Otherwise append these entries after the device slots and exclude them from AVAILABLE. ACTIVE or PENDING reads 0xFFFE for a host-only choice.",
-            "The desktop menu allows 31 recordings plus Original. Reject entries past that limit. Default to Original and persist user choices by recording ID. An automatic companion starts in slot 1 on either host and takes no extra slots. Key 0 turns it off."
-          ]
+            "The reference MiSTer design allows 192,000,000 clocks for mounts after native readiness and 768,000,000 clocks for an outstanding disk read (2 and 8 seconds at 96 MHz). A delayed reply still belongs to the current request. A timeout on this shared untagged transport invalidates all slots. During boot start with no media. During play fall back to Original and report media loss. Drain any late reply before reusing the channel. Independent transports can isolate a failed slot."
+          ],
+          "table": {
+            "columns": [
+              "Two requested slots, saved key 2",
+              "At admission close",
+              "After the first tick"
+            ],
+            "rows": [
+              [
+                "Only slot 2 mounts at 1.5 s",
+                "Wait until 2 s, validate slot 2 and release. Original is active.",
+                "AVAILABLE = 0x0005, ACTIVE = 2. A replace row now blocks its commit."
+              ],
+              [
+                "Neither mounts",
+                "Release after the mount wait. Keep the configured port.",
+                "AVAILABLE = 1, ACTIVE = 0, STATUS = 0x0011. Forward all sound writes."
+              ],
+              [
+                "Slot 2 appears after the list closes empty",
+                "Leave the slot absent.",
+                "Remain on Original until relaunch."
+              ]
+            ]
+          }
+        },
+        {
+          "after": [
+            "An empty directory gives testqa no device. A valid 4096-byte header from qs1.cpk with the rest of the file missing establishes profile 0x5401. Size validation then fails, so the port is present with AVAILABLE = 1 and STATUS = 0x0011.",
+            "Default to Original and persist choices by recording ID. A healthy automatic companion starts at key 1. Key 0 turns it off. For example, with the complete catalog hsf2ex uses profile 0x4801, three device slots and nine host choices. AVAILABLE is 0x000F and Ultra is key 2. For hsf2 the desktop catalog places Ultra at key 3."
+          ],
+          "anchor": "desktop",
+          "heading": "Desktop discovery and admission",
+          "paragraphs": [
+            "Scan loose .cpk files in soundtracks/ for the exact running set. Derive one launcher from headers before admitting any file. File names and directory order have no priority. Preserve assigned positions through admission.",
+            "Profile-zero recordings can span several MiSTer menus. On desktop, list them by the top-level JSON integer order (1\u201365535), then recording ID. The order field must occur exactly once and contain decimal digits in a valid UTF-8 JSON object, with at most 64 levels of nesting. Entries without a valid order follow by key, then ID. Invalid JSON or an invalid order field removes the sort hint only. Binary directory and CRC checks still apply."
+          ],
+          "table": {
+            "columns": [
+              "Step",
+              "Desktop rule"
+            ],
+            "rows": [
+              [
+                "1. Collect claims",
+                "Read exactly the first 4096 bytes. Require CP2A magic, CPS3 magic and locator CRC, a valid CPMD prefix and binary directory, and a matching set. Take the recording ID, companion flag and mailbox from the header and the key and profile from that set\u2019s target."
+              ],
+              [
+                "2. Resolve device slots",
+                "If any claim has a nonzero profile, reserve profile-zero claims for step 4. Group device claims by key and discard every claimant to a repeated key. Use the lowest surviving key\u2019s profile and mailbox. Discard conflicts. Keep holes through the highest surviving key. With no survivor, expose no launcher."
+              ],
+              [
+                "3. Catalog only",
+                "If all claims have profile zero, discard all copies of duplicate recording IDs, sort as above and keep only claims matching the first mailbox. Assign slots 1\u201331 in that order, ignoring the original target keys. There is no control port."
+              ],
+              [
+                "4. Append host choices",
+                "With device claims, sort the remaining profile-zero claims as above. Reject all copies of repeated extra IDs, recordings already claimed by a device slot, mailbox mismatches, companions and any extra beside an automatic launcher. Append after the highest device key through slot 31. Never fill holes. Exclude extras from AVAILABLE and report 0xFFFE for ACTIVE or PENDING when it denotes an extra."
+              ],
+              [
+                "5. Bind the board",
+                "Infer family from the chosen mailbox range. If it does not match the machine, discard the launcher. Without a launcher, leave the probe word as normal work RAM."
+              ],
+              [
+                "6. Admit files",
+                "Run the full header, binding and index checks for each assigned slot. Match the device key only on device slots. Catalog-only and appended entries must have profile zero. Rejected files leave holes. Keep a derived nonzero profile even if all files fail admission."
+              ]
+            ]
+          }
         },
         {
           "anchor": "reset",
           "heading": "Reset and save states",
           "paragraphs": [
-            "A machine reset clears media loss, restores previously admitted slots, closes the port and rearms discovery. Retain the selection when valid. A new launch rereads the files and checks them again.",
-            "A save state should restore the command bytes and write order, pending injection, live cue, selected and playing slots, device snapshot, fade, stream position, predictor histories and sample phase. Include both histories during a crossfade. A save after a start and before the first audio callback must still start at the first sample on restore. If the installed recordings differ, discard the old stream state."
+            "A machine reset clears media loss, restores previously admitted slots, closes the port and rearms discovery. Retain the selection when valid. A new launch rereads the files and checks them again. Initialize command capture, cue, playback and status as on launch. Reapply a retained choice on the first tick. If it is unavailable, use the normal start rule.",
+            "A save state should restore the command bytes and write order, pending injection, live cue, selected and playing slots, device snapshot, fade, stream position, predictor histories and sample phase. Include both histories during a crossfade. A save after a start and before the first audio callback must still start at the first sample on restore. If the installed recordings differ, discard the old stream state. Match recordings by identity and content before resuming. If they differ, initialize playback from the installed set and wait for the next song."
+          ]
+        },
+        {
+          "anchor": "conformance",
+          "attachment": {
+            "label": "CPS+ Audio 2.0 conformance suite \u00b7 19 cases",
+            "sha256": "6f7d76c557a62c0179e77a52393e90df94e86498cf31874e0af932e28bc2960a",
+            "size": 116145,
+            "zipname": "cps-plus-audio-2.0-tests.zip"
+          },
+          "heading": "Conformance tests",
+          "paragraphs": [
+            "Use the synthetic recordings, launcher bytes and ordered traces to test a new implementation. Start with the two Original-to-pack cases, then try the latch, register, mount and read-failure cases. Compare the complete finite-loop output before rate conversion. The desktop test also checks interpolation and signed volume rounding.",
+            "Extract the archive and run python3 check.py to verify its contents. Drive your implementation with tests.json, then run python3 check.py --actual captures to compare your output with the expected traces and signed stereo PCM. README.txt defines the event format and how to run a single case. The comparator uses only the Python standard library.",
+            "The archive has 16 event traces and three audio comparisons. For the first-tick test, mount both files and save slot 1. Before the first tick, issue song 1 and acknowledge it. The game commit reaches the native driver. The first tick then posts the native stop and starts slot 1."
           ]
         },
         {
