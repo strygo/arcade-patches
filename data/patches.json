@@ -1026,8 +1026,11 @@
         },
         {
           "after": [
+            "Desktop launchers are derived in memory. The unique recording IDs and singleton companion required for a binary CPSM descriptor apply only to that descriptor. In both device and catalog-only lists, keep the companion flag per slot. A companion can sit beside a normal recording. Before appending extras, mark the list automatic only if it is nonempty and every position through the highest key is a companion. A hole or a normal recording prevents automatic start. On a device, CAPS bit 3 still reports any healthy companion.",
+            "For example, device keys 1 and 2 with ID 1 give slots [1, 1]. Both appear in AVAILABLE if admitted. If two files claim key 1, discard both. A surviving key 2 with ID 2 and a catalog entry with ID 1 then give [0, 2, 1]. The catalog entry is a host choice only.",
             "An empty directory gives testqa no device. A valid 4096-byte header from qs1.cpk with the rest of the file missing establishes profile 0x5401. Size validation then fails, so the port is present with AVAILABLE = 1 and STATUS = 0x0011.",
-            "Default to Original and persist choices by recording ID. A healthy automatic companion starts at key 1. Key 0 turns it off. For example, with the complete catalog hsf2ex uses profile 0x4801, three device slots and nine host choices. AVAILABLE is 0x000F and Ultra is key 2. For hsf2 the desktop catalog places Ultra at key 3."
+            "Default to Original and persist choices by recording ID. When restoring a preference, scan admitted slots in ascending key order and select the first matching ID. If none matches, use Original. A saved ID alone cannot distinguish two keys with that ID. An automatic launcher ignores the preference and starts key 1 if healthy. Key 0 turns it off.",
+            "With the complete catalog hsf2ex uses profile 0x4801, three device slots and nine host choices. AVAILABLE is 0x000F and Ultra is key 2. For hsf2 the desktop catalog places Ultra at key 3."
           ],
           "anchor": "desktop",
           "heading": "Desktop discovery and admission",
@@ -1047,7 +1050,7 @@
               ],
               [
                 "2. Resolve device slots",
-                "If any claim has a nonzero profile, reserve profile-zero claims for step 4. Group device claims by key and discard every claimant to a repeated key. Use the lowest surviving key\u2019s profile and mailbox. Discard conflicts. Keep holes through the highest surviving key. With no survivor, expose no launcher."
+                "If any claim has a nonzero profile, reserve profile-zero claims for step 4. Group device claims by key and discard every claimant to a repeated key. Use the lowest surviving key\u2019s profile and mailbox. Discard conflicts. Keep holes through the highest surviving key. With no survivor, expose no launcher. Distinct surviving keys may share a recording ID. Keep both slots and admit each file separately."
               ],
               [
                 "3. Catalog only",
@@ -1055,7 +1058,7 @@
               ],
               [
                 "4. Append host choices",
-                "With device claims, sort the remaining profile-zero claims as above. Reject all copies of repeated extra IDs, recordings already claimed by a device slot, mailbox mismatches, companions and any extra beside an automatic launcher. Append after the highest device key through slot 31. Never fill holes. Exclude extras from AVAILABLE and report 0xFFFE for ACTIVE or PENDING when it denotes an extra."
+                "With device claims, sort the profile-zero claims as above. Reject all copies of repeated extra IDs, IDs held by surviving device slots, mailbox mismatches, companions and any extra beside an automatic launcher. Claims discarded in step 2 reserve no ID. A surviving slot reserves its ID even if admission later fails. Append after the highest device key through slot 31. Never fill holes. Exclude extras from AVAILABLE and report 0xFFFE for ACTIVE or PENDING when it denotes an extra."
               ],
               [
                 "5. Bind the board",
@@ -1079,16 +1082,18 @@
         {
           "anchor": "conformance",
           "attachment": {
-            "label": "CPS+ Audio 2.0 conformance suite \u00b7 19 cases",
-            "sha256": "6f7d76c557a62c0179e77a52393e90df94e86498cf31874e0af932e28bc2960a",
-            "size": 116145,
+            "label": "CPS+ Audio 2.0 conformance suite \u00b7 37 cases",
+            "sha256": "d2455612670091c7c683344f068bf5a4a54dd45024e9b274453d62180f993799",
+            "size": 158863,
             "zipname": "cps-plus-audio-2.0-tests.zip"
           },
           "heading": "Conformance tests",
           "paragraphs": [
             "Use the synthetic recordings, launcher bytes and ordered traces to test a new implementation. Start with the two Original-to-pack cases, then try the latch, register, mount and read-failure cases. Compare the complete finite-loop output before rate conversion. The desktop test also checks interpolation and signed volume rounding.",
             "Extract the archive and run python3 check.py to verify its contents. Drive your implementation with tests.json, then run python3 check.py --actual captures to compare your output with the expected traces and signed stereo PCM. README.txt defines the event format and how to run a single case. The comparator uses only the Python standard library.",
-            "The archive has 16 event traces and three audio comparisons. For the first-tick test, mount both files and save slot 1. Before the first tick, issue song 1 and acknowledge it. The game commit reaches the native driver. The first tick then posts the native stop and starts slot 1.",
+            "The archive has 32 event traces and five standalone PCM comparisons. The original 19 cases retain their inputs and expected outputs. The added traces check image and descriptor binding, index CRC, raw row validation, target actions, desktop ordering and slot conflicts, replay during a partial game write and SELECT before discovery. The PCM cases cover all four ADX rates.",
+            "The live-mix trace starts playback through a game command. For each mix step, run the active mixer at 48000 Hz for the requested number of stereo pairs with the specified volume step and native left and right samples. Return the final signed samples in the JSON trace. During host pause, pass native audio through unchanged and keep the decoder position. The caps step reads the capability word at port offset 4.",
+            "For the first-tick test, mount both files and save slot 1. Before the first tick, issue song 1 and acknowledge it. The game commit reaches the native driver. The first tick then posts the native stop and starts slot 1.",
             "In the trace adapter, observe QSound commits even when no file was admitted. For these fixtures read the command from mailbox offsets 1 and 3, high byte first. Log a commit on a game write of zero to offset 31. With no player, report forwarded = 1 and leave the bus untouched. This convention lets no-slot and closed-list check the native path."
           ]
         },
