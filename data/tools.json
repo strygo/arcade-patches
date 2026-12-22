@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-22",
   "features": [
     "Tell it where your ROMs are. Files are recognized by their contents, so names don't matter, and ZIP and 7z files can stay zipped. Discs and audio can be in any supported lossless format.",
     "Choose individual games, platforms and regions, or keep All selected so new ones are added automatically.",
@@ -9,6 +9,7 @@
     "ArcadePatches updates itself when it starts. Download it once; later versions arrive automatically, and your folders, choices and prepared packages carry over."
   ],
   "new_features": [
+    "Use older CHDs made from supported PlayStation 2 DVDs without converting them to ISO yourself. ArcadePatches checks the disc before offering a build and tells you when a CHD doesn't match the required edition or region.",
     "Use any Python from 3.12 to 3.15 on Windows, macOS and Linux. ArcadePatches finds a suitable Python you already have, so most players install nothing new. A newer Python also works but may not have been tested yet.",
     "Windows on ARM can use native ARM64 Python 3.14 or newer for every game.",
     "Create a desktop shortcut from the menu and start ArcadePatches without opening a terminal. The shortcut keeps working after you update Python.",
@@ -36,5 +37,5 @@
   ],
   "summary": "Build and update your Arcade Patches collection from media you own. Choose your games, platforms and regions, then copy the completed folders to your setup.",
   "title": "ArcadePatches",
-  "version": "0.2.3"
+  "version": "0.2.4"
 }

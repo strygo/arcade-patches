@@ -131,21 +131,27 @@
           }
         },
         "2.0": {
-          "current_revision": 1,
-          "date": "2026-12-20",
+          "current_revision": 2,
+          "date": "2026-12-22",
           "files": {
             "kit": {
-              "archive": "archive/a7829ec3563da7cf61ae6702e334d8afdc0dfd377bed839c63acbcd9012c0150/cps-plus-2.0-kit.zip",
+              "archive": "archive/ee0c8877f90f25c3a9eb33d56fcb122f251685a2228c432e27aa2790c6b01a8e/cps-plus-2.0-kit.zip",
               "name": "cps-plus-2.0-kit.zip",
-              "sha256": "a7829ec3563da7cf61ae6702e334d8afdc0dfd377bed839c63acbcd9012c0150",
-              "size": 6744869
+              "sha256": "ee0c8877f90f25c3a9eb33d56fcb122f251685a2228c432e27aa2790c6b01a8e",
+              "size": 6779169
             }
           },
+          "game_contract_sha256": "1baaae05f541dd17a30e22da5d985bb5f7bca96ea33d3f56e17fe3e1de65aad2",
           "kind": "kit",
           "promotions": [
             {
               "reason": "migration",
               "revision": 1
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "tooling update",
+              "revision": 2
             }
           ],
           "revisions": {
@@ -159,6 +165,19 @@
                   "size": 6744869
                 }
               },
+              "kind": "kit"
+            },
+            "2": {
+              "date": "2026-12-22",
+              "files": {
+                "kit": {
+                  "archive": "archive/ee0c8877f90f25c3a9eb33d56fcb122f251685a2228c432e27aa2790c6b01a8e/cps-plus-2.0-kit.zip",
+                  "name": "cps-plus-2.0-kit.zip",
+                  "sha256": "ee0c8877f90f25c3a9eb33d56fcb122f251685a2228c432e27aa2790c6b01a8e",
+                  "size": 6779169
+                }
+              },
+              "game_contract_sha256": "1baaae05f541dd17a30e22da5d985bb5f7bca96ea33d3f56e17fe3e1de65aad2",
               "kind": "kit"
             }
           }
