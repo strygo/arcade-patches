@@ -32,7 +32,7 @@
 <link rel="icon" href="../favicon.png" type="image/png" sizes="64x64">
 <link rel="alternate icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../style.css?v=3c47e56187">
+<link rel="stylesheet" href="../style.css?v=51221ef952">
 </head>
 <body>
 <header class="site">
@@ -42,15 +42,15 @@
       <span><span class="home">Arcade Patches</span>
       <span class="tagline">Translations, restorations and arranged soundtracks for classic arcade games.</span></span>
     </a>
-    <nav><a href="../tools/">Tools</a><a href="../about/">About</a><a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Forum</a><a href="https://x.com/ArcadePatches">X</a></nav>
+    <nav><a href="../how-to-build/">How to build</a><a href="../tools/">Tools</a><a href="../about/">About</a><a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Forum</a><a href="https://x.com/ArcadePatches">X</a></nav>
   </div>
 </header>
 <main>
 <a class="back" href="../">&larr; All patches</a>
 <h1>Ultra Street Fighter II</h1>
 <p class="subtitle">Arcade backport</p>
-<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc9</span><span class="badge plain">Capcom CPS-2 with the CPS+ core</span></div>
-<dl class="meta"><dt>Game</dt><dd>Ultra Street Fighter II: The Final Challengers (Nintendo Switch)</dd><dt>Hardware</dt><dd>Capcom CPS-2 with the CPS+ core</dd><dt>Version</dt><dd>rc9</dd><dt>Updated</dt><dd>2026-12-12</dd></dl>
+<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc10</span><span class="badge plain">Capcom CPS-2 with the CPS+ core</span></div>
+<dl class="meta"><dt>Game</dt><dd>Ultra Street Fighter II: The Final Challengers (Nintendo Switch)</dd><dt>Hardware</dt><dd>Capcom CPS-2 with the CPS+ core</dd><dt>Version</dt><dd>rc10</dd><dt>Updated</dt><dd>2026-12-27</dd></dl>
 <h2>The two builds</h2>
 <div class="build-gallery"><figure class="build"><img src="../img/usf2-backport/title_us.png?v=d51560ab09" alt="Ultra Street Fighter II (USA) title screen"><figcaption><strong>Ultra Street Fighter II</strong><br>USA · <code>usf2u</code></figcaption></figure><figure class="build"><img src="../img/usf2-backport/title_jp.png?v=3be5692b08" alt="Ultra Street Fighter II (Japan) title screen"><figcaption><strong>Ultra Street Fighter II</strong><br>Japan · <code>usf2j</code></figcaption></figure></div>
 <h2>About</h2>
@@ -71,6 +71,7 @@
 <li>MODERN command inputs with more forgiving motions, or CLASSIC inputs, selected in ULTRA CONFIGURATION</li>
 <li>Console mode: coin-free Arcade, Versus with handicap and a results tally, Training and Options, with pause</li>
 <li>Configurable game speed, an optional player speed choice and a shared match-length setting for Arcade and Versus</li>
+<li>The stray dot beside Ken at the end of his overhead kick is gone, for Violent Ken too</li>
 <li>USA (English) and Japan builds</li>
 </ul>
 <h2>Screenshots</h2>
@@ -80,7 +81,7 @@
 <h2>How it's distributed</h2>
 <p>Each build is put together on your own machine from files you already own.
 You need:</p>
-<ul><li>your own Nintendo Switch base game files: a supported USA or Japanese NSP or XCI matching the selected region</li><li>your own Switch prod.keys</li><li>your own arcade romset ssf2xj (with its parent ssf2t if yours is a split set) and the QSound firmware (qsound)</li><li>Python 3.10 or newer; extraction and audio tools download automatically</li></ul>
+<ul><li>your own copy of Ultra Street Fighter II for Nintendo Switch, as an NSP or XCI file; a USA copy builds the USA game and a Japanese copy the Japanese one</li><li>your own Switch prod.keys</li><li>your own MAME ROMs: ssf2xj.zip, ssf2t.zip and qsound.zip</li><li>Python 3.12 or newer; extraction and audio tools download automatically</li></ul>
 <p>A small tool opens your Switch game files with your own keys, combines them with your arcade romsets, and writes out the finished MAME and HBMAME sets, the MiSTer files, and the music pack.</p>
 <h3>The builds</h3>
 <table>
@@ -93,30 +94,50 @@ You need:</p>
 
 <div class="download">
   <div class="kind">Reconstruction kit, rebuilds from your own disc + romset</div>
-  <div class="file"><a href="../downloads/usf2-backport-rc9-kit.zip?v=a6e85e9dd5">usf2-backport-rc9-kit.zip</a>
-  (22.6 MB)</div>
-  <div class="hash">SHA-256: a6e85e9dd591f77e627bebadbdf1497cf31b874a3b72b8723999b5ef78a9f586</div>
+  <div class="file"><a href="../downloads/usf2-backport-rc10-kit.zip?v=f22a6b6c42">usf2-backport-rc10-kit.zip</a>
+  (24.9 MB)</div>
+  <div class="hash">SHA-256: f22a6b6c426d35d9232d3cab154f185c14795451a44219c0179642bcc8b7024d</div>
 </div>
 <p>The kit is our reconstruction code and a short list of byte patches.
 Everything else is rebuilt on your machine from files you already own.</p>
 <h3>What you supply</h3>
-<ul><li>your own Nintendo Switch base game files: a supported USA or Japanese NSP or XCI matching the selected region</li><li>your own Switch prod.keys</li><li>your own arcade romset ssf2xj (with its parent ssf2t if yours is a split set) and the QSound firmware (qsound)</li><li>Python 3.10 or newer; extraction and audio tools download automatically</li></ul>
+<ul><li>your own copy of Ultra Street Fighter II for Nintendo Switch, as an NSP or XCI file; a USA copy builds the USA game and a Japanese copy the Japanese one</li><li>your own Switch prod.keys</li><li>your own MAME ROMs: ssf2xj.zip, ssf2t.zip and qsound.zip</li><li>Python 3.12 or newer; extraction and audio tools download automatically</li></ul>
 <h2>Build or update</h2>
-<p>Extract the kit, open a terminal in its folder, and run:</p>
-<pre><code>python3 apply.py</code></pre>
-<p>On Windows, use <code>py -3.13 apply.py</code>. Choose <strong>Build or update</strong>,
-then select your media folders and available outputs. Your media can stay where it is.
-The kit remembers your choices and prepares required helpers and Python packages
-privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
-for the files to copy. Run the same command again to update.</p>
+<p>New to this? <a href="../how-to-build/">How to build a kit</a> goes through every step with pictures.</p>
+<ol>
+<li>You need Python 3.12 or newer from <a href="https://www.python.org/downloads/">python.org</a>.</li>
+<li>Put your own game files in one folder. ROM ZIPs can stay zipped.</li>
+<li>Extract the kit, open a terminal in its folder and run:
+<pre><code># Windows
+py apply.py
+
+# Mac and Linux
+python3 apply.py</code></pre></li>
+<li>Choose <strong>Build or update</strong>, enter the folder with your game files and answer the questions.</li>
+<li>When it says Done, open the output folder it shows. <code>INSTALL.txt</code> there says what to copy.</li>
+</ol>
+<p>Building more than one game? <a href="../arcadepatches/">ArcadePatches</a> builds and updates them all from one menu.</p>
 <details><summary>Advanced command-line reference</summary><h2>How to build</h2>
-<pre><code>unzip usf2-backport-rc9-kit.zip -d usf2-backport
+<pre><code>unzip usf2-backport-rc10-kit.zip -d usf2-backport
 cd usf2-backport
 python3 apply.py</code></pre>
 </details>
 <h3>Darksoft CPS-2</h3>
 <p>The kit can build Darksoft CPS-2 flash files. Build them with <code>--platform darksoft --out-dir out</code>, then copy the selected game folder from <code>out/darksoft/games/</code> to the card's <code>games/</code> folder. Keep its flash files, key and NAME together. Follow the kit readme for build choices. Darksoft uses native music; the streamed arrangements require CPS+ on MiSTer.</p>
 <h2 id="history">Release history</h2>
+<h3>rc10 (2026-12-27)</h3><ul>
+<li>Fixed music slowing down during fights, adjusted subtitle timing and restored Cammy’s Modern super calls.</li>
+<li>Fixed Arcade challenges using Versus rules after a reset during Versus. Console mode also handles credits and continues more reliably.</li>
+<li>Corrected throw breaks and made it clearer when you are picking a computer opponent or setting each player’s handicap.</li>
+<li>The Versus Results screen no longer returns to the title when you press LK or insert a coin; choose QUIT to leave.</li>
+<li>A MUSIC change now takes effect after you quit a paused game or open the service menu from pause.</li>
+<li>With SOUND EFFECTS on ORIGINAL, the announcer now calls Akuma, Shin Akuma, Evil Ryu, Violent Ken and Russia in the same voice as everyone else.</li>
+<li>The announcer’s words no longer click when calling the winner.</li>
+<li>Ken and Violent Ken no longer show a stray dot beside them at the end of the overhead kick.</li>
+<li>Fast music now starts at 30% health when the opponent is one win away from taking the match.</li>
+<li>CPS+ 2.0 follows the Classic or Modern soundtrack you choose in the game.</li>
+<li>The kit accepts any full USA or Japanese copy of the Switch game, as an NSP or XCI file, and tells you what is wrong when it cannot use one.</li>
+</ul>
 <h3>rc9 (2026-12-12)</h3><ul>
 <li>New: Console mode. Set GAME MODE to CONSOLE in ULTRA CONFIGURATION to play without coins; Start opens a title menu with Arcade, Versus, Training and Options.</li>
 <li>New: Console Versus against a human or the computer, with speed and handicap choices, a Results screen that keeps each fighter’s wins, losses and draws, and CONTINUE for a rematch on the same stage.</li>
@@ -249,7 +270,7 @@ python3 apply.py</code></pre>
 <h2>Related projects</h2><ul><li><a href="../ssf2t-gmc/">Super Street Fighter II Turbo: Grand Master Challenge</a>, the English restoration of the game Ultra is built on</li><li><a href="../ssf2-ex/">Super Street Fighter II EX</a>, another enhanced Super Turbo</li><li><a href="../cps2-plus/">CPS-2+ specification</a>, hardware reference for the CPS+ core used on MiSTer</li><li><a href="https://newlegacy.fr/credits.html">Super Street Fighter II Turbo: New Legacy</a>, Tyrone&#x27;s Akuma artwork comes from this project</li></ul>
 <h2>Notes</h2><ul class="notes">
 <li>USA and Japan use the same game configuration with selectable ORIGINAL, CLASSIC and MODERN sound. In unmodified MAME they run as hsf2 (USA) and hsf2j (Japan); no custom MAME build is needed. Choose the sound in ULTRA CONFIGURATION. Keep the generated ZIPs separate from original Hyper Street Fighter II ROMs. Checksum warnings are expected. HBMAME needs a build that includes the Ultra Street Fighter II sets.</li>
-<li>Installation: install Python 3.10 or newer, extract the kit and run apply.py with your arcade ROMs, Switch game files and prod.keys. The region follows the game files you supply. Scratch and output folders are selected automatically unless you specify them. The installer checks paths before downloading tools, reports setup errors without a traceback, and groups the finished files and instructions by target. No compiler, Git, CMake, NumPy or separate FFmpeg installation is needed. For offline setup, keep cpsplus-tools-v2-offline.zip zipped and add --tools-bundle cpsplus-tools-v2-offline.zip --offline. Optional 7z inputs still need 7-Zip.</li>
+<li>Installation: install Python 3.12 or newer, extract the kit and run apply.py with your arcade ROMs, Switch game files and prod.keys. It asks where your files are and what you play on, then builds the game. The full Switch game is needed, not just an update. Everything else downloads by itself.</li>
 <li>Credits: Akuma&#x27;s imported artwork is Tyrone&#x27;s, from Super Street Fighter II Turbo: New Legacy.</li>
 <li>Special thanks to Gachichan! for bug reports and improvements to the Evil Ryu and Violent Ken profile pictures.</li>
 <li>This is a fan backport, unaffiliated with Capcom. The sets are built from game files you already own; the kit contains patches and tools, plus the CPS+ core and its license information.</li>
@@ -260,7 +281,7 @@ python3 apply.py</code></pre>
     <p>These are free, unofficial fan patches. This site is not affiliated with or endorsed
     by Capcom. All game titles, characters, and artwork remain the property of their
     respective owners. No ROMs or other copyrighted game data are hosted here.</p>
-    <p><a href="../about/">About</a> · <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Support forum</a> · <a href="https://x.com/ArcadePatches">@ArcadePatches on X</a> · <a href="../legal.html">Legal &amp; disclaimers</a></p>
+    <p><a href="../how-to-build/">How to build</a> · <a href="../about/">About</a> · <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Support forum</a> · <a href="https://x.com/ArcadePatches">@ArcadePatches on X</a> · <a href="../legal.html">Legal &amp; disclaimers</a></p>
   </div>
 </footer>
 </body>
