@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "features": [
     "Tell it where your ROMs are. Files are recognized by their contents, so names don't matter, and ZIP and 7z files can stay zipped. Discs and audio can be in any supported lossless format.",
     "Choose individual games, platforms and regions, or keep All selected so new ones are added automatically.",
@@ -8,8 +8,14 @@
     "Run it again to pick up new releases. Finished games are sorted by platform, ready to copy.",
     "ArcadePatches updates itself when it starts. Download it once; later versions arrive automatically, and your folders, choices and prepared packages carry over."
   ],
+  "markup": true,
   "new_features": [
-    "Use older CHDs made from supported PlayStation 2 DVDs without converting them to ISO yourself. ArcadePatches checks the disc before offering a build and tells you when a CHD doesn't match the required edition or region.",
+    "Add or remove a ROM folder without typing the others again. Choose 2, then ROM folders: type a folder to add it, or -2 to remove folder 2. Suggested by calil_bfr.",
+    "A soundtrack you don't have the disc for is now marked Optional, with what to add if you want it. The game is complete without it.",
+    "When ROMs are missing, ArcadePatches names only the ZIPs you still need to add.",
+    "A new, more detailed icon, drawn by calil_bfr.",
+    "Keep your PSP disc as a CSO or CHD for Street Fighter Alpha 3 MAX and Zero 3 Double Upper. ArcadePatches converts it for you.",
+    "Use a CHD of any supported PlayStation 2 DVD, however it was compressed, without converting it to ISO yourself. ArcadePatches checks the disc before offering a build and tells you when a CHD doesn't match the required edition or region.",
     "Use any Python from 3.12 to 3.15 on Windows, macOS and Linux. ArcadePatches finds a suitable Python you already have, so most players install nothing new. A newer Python also works but may not have been tested yet.",
     "Windows on ARM can use native ARM64 Python 3.14 or newer for every game.",
     "Create a desktop shortcut from the menu and start ArcadePatches without opening a terminal. The shortcut keeps working after you update Python.",
@@ -22,20 +28,214 @@
     "ArcadePatches only uses game lists published by Arcade Patches."
   ],
   "publication_schema": 1,
-  "requirements": [
-    "Python 3.12 or newer from python.org (the Microsoft Store version also works). On Windows on ARM, use Python 3.14 or newer, or x64 Python.",
-    "On Linux, also install Python's venv package (Debian/Ubuntu: sudo apt install python3-venv). Linux needs glibc 2.28 or newer.",
-    "You need your own arcade ROMs as MAME ROM sets, and for some games your own discs or other files. ArcadePatches tells you exactly what's missing; it never downloads ROMs or keys.",
-    "On Windows, keep the ArcadePatches folder (in your user folder by default) on a local drive."
+  "sections": [
+    {
+      "anchor": "need",
+      "heading": "What you need",
+      "list": [
+        "**ArcadePatches**, from the download above. You don't need the separate kits.",
+        "**Your own game files.** Arcade ROMs must be MAME ROM sets: the ZIP files MAME uses, such as `sfa3.zip`. Leave them zipped. Some games also need a disc or other files. ArcadePatches tells you exactly what's missing; it never downloads ROMs or keys.",
+        "**Python 3.12 or newer.** It's a free program that runs ArcadePatches."
+      ]
+    },
+    {
+      "anchor": "python",
+      "heading": "1. Install Python",
+      "list": [
+        "**Mac:** install Python before you type `python3` in Terminal. Without it, macOS offers to install its own developer tools, which takes a long time and gives you an older Python.",
+        "**Windows on ARM:** use Python 3.14 or newer.",
+        "**Linux:** your system probably has Python already. On Debian and Ubuntu, also run `sudo apt install python3-venv`."
+      ],
+      "paragraphs": [
+        "Get it from [python.org](https://www.python.org/downloads/) and run the installer with its usual settings. If you already have 3.12 or newer, skip this step."
+      ]
+    },
+    {
+      "after": [
+        "ArcadePatches only reads your game files; it never changes them."
+      ],
+      "anchor": "files",
+      "heading": "2. Get your files ready",
+      "steps": [
+        "Put your game files in one or more folders, such as `ROMs`. File names don't matter: ArcadePatches recognizes files by what's inside them.",
+        "Extract the download into its own folder. On Windows, right-click the ZIP and choose **Extract All**. Keep `arcadepatches.py` and the `arcadepatches-impl` ZIP together."
+      ]
+    },
+    {
+      "after": [
+        "Then type the command for your system and press Enter:"
+      ],
+      "anchor": "start",
+      "heading": "3. Start ArcadePatches",
+      "list": [
+        "**Windows:** open the folder in File Explorer, click the address bar at the top, type `cmd` and press Enter.",
+        "**Mac:** open Terminal (in Applications, Utilities). Type `cd` and a space, drag the folder onto the window and press Enter.",
+        "**Linux:** right-click inside the folder and choose **Open in Terminal**."
+      ],
+      "paragraphs": [
+        "The first time, start it from a terminal, a window where you type commands. Open one in the folder you extracted, the one with `arcadepatches.py` in it:"
+      ]
+    },
+    {
+      "table": {
+        "columns": [
+          "System",
+          "Command"
+        ],
+        "rows": [
+          [
+            "Windows",
+            "`py arcadepatches.py`"
+          ],
+          [
+            "Mac and Linux",
+            "`python3 arcadepatches.py`"
+          ]
+        ]
+      }
+    },
+    {
+      "after": [
+        "To add another ROM folder later, choose **2**, then **ROM folders**, and type it. The folders you already have stay on the list.",
+        "Choose **S** in the menu once to make a desktop shortcut. After that, you can start ArcadePatches without a terminal."
+      ],
+      "anchor": "choose",
+      "heading": "4. Choose your games",
+      "steps": [
+        "Tell it where your game files are, then where finished games should go. Type each path, or drag the folder onto the window. The output folder can't be inside a ROM folder.",
+        {
+          "shot": "menu",
+          "text": "The main menu opens. To start with, all games, platforms and regions are selected."
+        },
+        {
+          "shot": "regions",
+          "text": "To build less, choose **2** and pick your games, platforms and regions. Use the arrow keys and Space, then press Enter to save. If you keep All, new ones are added automatically."
+        }
+      ]
+    },
+    {
+      "after": [
+        "Green means done, yellow means something needs attention, and red means it failed. You can stop at any time: finished games are kept, and the next run skips them."
+      ],
+      "anchor": "build",
+      "heading": "5. Build",
+      "steps": [
+        "Choose **1. Build**. ArcadePatches checks your files, downloads the patches and tools it needs, and builds every game that's ready.",
+        {
+          "shot": "missing",
+          "text": "If a game needs something, ArcadePatches names it and builds the others. Add the missing files to your ROM folder and choose **1** again. Option **3** lists what's missing without building."
+        }
+      ]
+    },
+    {
+      "after": [
+        "Don't unzip the game ZIPs.",
+        "**Starting the game in MAME:** MAME's own menu won't start a patched game. Open a terminal in your MAME folder and type `mame` and the name of the game's ZIP or folder, such as `mame vampj`. MAME warns about wrong checksums. That's expected, and the game runs normally.",
+        "**Soundtracks:** ArcadePatches builds arranged soundtracks for MiSTer. To add one in HBMAME or FBNeo, use the kit from the game's page. Some soundtracks need the original game already installed; `INSTALL.txt` says which."
+      ],
+      "anchor": "copy",
+      "heading": "6. Copy your games",
+      "paragraphs": [
+        "Open the output folder. It has one folder for each platform, and `INSTALL.txt` with the steps for your games. ArcadePatches doesn't copy anything to your devices."
+      ],
+      "table": {
+        "columns": [
+          "You play on",
+          "What to copy"
+        ],
+        "rows": [
+          [
+            "MiSTer",
+            "Everything inside the `MiSTer` folder goes to the root of your SD card. Its folders, such as `_Arcade` and `games`, merge with the ones already there. Your games appear under Arcade, _Arcade Patches."
+          ],
+          [
+            "HBMAME",
+            "What's inside `HBMAME/roms` goes in your HBMAME `roms` folder."
+          ],
+          [
+            "FBNeo",
+            "What's inside `FBNeo/roms` goes in your FBNeo `roms` folder."
+          ],
+          [
+            "RetroArch (FBNeo core)",
+            "What's inside `FBNeo/roms` goes in the folder you load FBNeo games from."
+          ],
+          [
+            "MAME",
+            "`MAME-profiles` has a folder for each version of a game. Choose one version, and copy what's inside its `roms` folder to your MAME `roms` folder. It replaces the original game there, so keep a copy of your own ZIP."
+          ],
+          [
+            "Darksoft",
+            "The folders inside `Darksoft/games` go in your card's `games` folder."
+          ]
+        ]
+      }
+    },
+    {
+      "after": [
+        "Your folders and choices are saved. ArcadePatches also updates itself when it starts, so you only download it once. It doesn't run in the background, and changing your choices never deletes games you already built."
+      ],
+      "anchor": "later",
+      "heading": "Update later",
+      "steps": [
+        {
+          "shot": "updates",
+          "text": "Start ArcadePatches the same way. It shows new games, new versions and anything that now needs different files."
+        },
+        "Choose **1** to update, then copy the platform folders again. Only games whose files changed are rebuilt."
+      ]
+    },
+    {
+      "after": [
+        "Still stuck? Ask on the [forum](https://www.arcade-projects.com/forums/strygo-conversions.125/) and include the last lines from the window. `build-report.json` in the output folder is safe to share: it leaves out your folder names and keys.",
+        "`QUICKSTART.txt` in the download covers command-line options, offline use and storage. To build just one game, use the kit on its page and follow [How to build a kit](../how-to-build/)."
+      ],
+      "anchor": "problems",
+      "heading": "If something goes wrong",
+      "table": {
+        "columns": [
+          "What you see",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "`py` isn't recognized",
+            "Python isn't installed, or the window was open before you installed it. Open a new terminal window and try again. If it still isn't found, try `python arcadepatches.py`."
+          ],
+          [
+            "It can't open `arcadepatches.py`",
+            "The terminal is in another folder. Open it in the folder that has `arcadepatches.py` in it."
+          ],
+          [
+            "A file is missing",
+            "Check that it's in one of your ROM folders and that it's the right version of the game. Extract RAR files first; ArcadePatches can't read them."
+          ],
+          [
+            "A disc isn't recognized",
+            "Check that it's the region the message asks for. Keep a CUE sheet and its BIN files together."
+          ],
+          [
+            "No builds match your choices",
+            "Choose **2** and pick one of the combinations it lists. MAME and HBMAME are separate platforms."
+          ],
+          [
+            "No suitable Python",
+            "ArcadePatches names the versions that work. Install one from [python.org](https://www.python.org/downloads/) and start it again."
+          ],
+          [
+            "Windows can't load NumPy",
+            "Usually the folder path is too long. Start it with `py arcadepatches.py --home C:\\AP` and choose a new output folder. Keep using that command."
+          ],
+          [
+            "A folder can't be found",
+            "If it's on a drive that isn't connected, connect it and start again. Otherwise choose **2** to change it."
+          ]
+        ]
+      }
+    }
   ],
   "slug": "arcadepatches",
-  "steps": [
-    "Extract the download and open a terminal in that folder. Start it with the command for your system below. Later, start it from the desktop shortcut it can create for you. QUICKSTART.txt explains how to open a terminal in a folder on each system.",
-    "Tell it where your ROMs are and where finished games should go. All games, platforms and regions are selected at first; option 2 lets you narrow them.",
-    "Choose Build (shown as Update after your first build). It checks your files and builds the ready games. Add anything it says is missing, then choose Build again.",
-    "Read INSTALL.txt in the output folder and copy the platform folders to your device or emulator. Later starts check for new releases without looking through your ROM folders; choose Update when you want them."
-  ],
   "summary": "Build and update your Arcade Patches collection from media you own. Choose your games, platforms and regions, then copy the completed folders to your setup.",
   "title": "ArcadePatches",
-  "version": "0.2.4"
+  "version": "0.2.8"
 }

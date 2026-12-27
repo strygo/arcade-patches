@@ -399,6 +399,12 @@ section.changelog .more { margin: 0.4rem 0 0; }
 
 /* Terminal captures keep their native proportions and smooth text. */
 .card.tool .thumb { image-rendering: auto; object-fit: contain; aspect-ratio: auto; height: auto; }
-.tool-shots .shot.single img { image-rendering: auto; width: 100%; max-width: 100%; height: auto; aspect-ratio: auto; }
+.tool-shots .shot.single img,
+.shot.terminal.single img { image-rendering: auto; width: 100%; max-width: 100%; height: auto; aspect-ratio: auto; }
 .tool-shots .shot { max-width: 100%; }
 header.site nav { flex-wrap: wrap; }
+
+/* Guide pages: numbered steps with code and terminal pictures. */
+main ol > li { margin: 0.6rem 0; }
+main ol pre { margin: 0.6rem 0; }
+main ol figure.shot { margin: 14px 0 18px; }
