@@ -32,7 +32,7 @@
 <link rel="icon" href="../favicon.png" type="image/png" sizes="64x64">
 <link rel="alternate icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../style.css?v=3c47e56187">
+<link rel="stylesheet" href="../style.css?v=51221ef952">
 </head>
 <body>
 <header class="site">
@@ -42,17 +42,17 @@
       <span><span class="home">Arcade Patches</span>
       <span class="tagline">Translations, restorations and arranged soundtracks for classic arcade games.</span></span>
     </a>
-    <nav><a href="../tools/">Tools</a><a href="../about/">About</a><a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Forum</a><a href="https://x.com/ArcadePatches">X</a></nav>
+    <nav><a href="../how-to-build/">How to build</a><a href="../tools/">Tools</a><a href="../about/">About</a><a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Forum</a><a href="https://x.com/ArcadePatches">X</a></nav>
   </div>
 </header>
 <main>
 <a class="back" href="../">&larr; All patches</a>
 <h1>Street Fighter Alpha 2 EX</h1>
 <p class="subtitle">Enhanced version</p>
-<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc6</span><span class="badge plain">Capcom CPS-2</span></div>
-<dl class="meta"><dt>Game</dt><dd>Street Fighter Alpha 2 Gold / Zero 2 Dash (2006 PlayStation 2 anthology revision)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>Version</dt><dd>rc6</dd><dt>Updated</dt><dd>2026-12-11</dd></dl>
+<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc7</span><span class="badge plain">Capcom CPS-2</span></div>
+<dl class="meta"><dt>Game</dt><dd>Street Fighter Alpha 2 Gold / Zero 2 Dash (2006 PlayStation 2 anthology revision)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>Version</dt><dd>rc7</dd><dt>Updated</dt><dd>2026-12-27</dd></dl>
 <h2>The two builds</h2>
-<div class="build-gallery"><figure class="build"><img src="../img/sfa2-ex/title_us.png?v=e5528e478e" alt="Street Fighter Alpha 2 EX (USA) title screen"><figcaption><strong>Street Fighter Alpha 2 EX</strong><br>USA · <code>sfa2ex</code></figcaption></figure><figure class="build"><img src="../img/sfa2-ex/title_jp.png?v=355727033c" alt="Street Fighter Zero 2 EX (Japan) title screen"><figcaption><strong>Street Fighter Zero 2 EX</strong><br>Japan · <code>sfz2ex</code></figcaption></figure></div>
+<div class="build-gallery"><figure class="build"><img src="../img/sfa2-ex/title_us.png?v=e5528e478e" alt="Street Fighter Alpha 2 EX (USA) title screen"><figcaption><strong>Street Fighter Alpha 2 EX</strong><br>USA · <code>sfa2ex</code></figcaption></figure><figure class="build"><img src="../img/sfa2-ex/title_jp.png?v=355727033c" alt="Street Fighter Zero 2 EX (Japan) title screen"><figcaption><strong>Street Fighter Zero 2 EX</strong><br>Japan · <code>sfz2exj</code></figcaption></figure></div>
 <h2>About</h2>
 
 <p>Street Fighter Alpha 2 EX builds on our Street Fighter Alpha 2 Gold backport. Every Gold fighter plays exactly as in Gold. EX adds the menus, modes and forms the arcade game kept behind codes or never had, and every secret starts unlocked.</p>
@@ -98,34 +98,41 @@ carries the same audio at full quality, for HBMAME and MiSTer (Jotego's <code>jt
 <h3>The builds</h3>
 <table>
 <tr><th>Region</th><th>Title</th><th>HBMAME / MiSTer (8&nbsp;MB)</th><th>Hardware / MAME (4&nbsp;MB)</th><th>FBNeo</th></tr>
-<tr><td>USA</td><td>Street Fighter Alpha 2 EX</td><td class="mono">sfa2ex</td><td class="mono">sfz2al</td><td class="mono">sfa2ex</td></tr><tr><td>Japan</td><td>Street Fighter Zero 2 EX</td><td class="mono">sfz2ex</td><td class="mono">sfz2alj</td><td class="mono">sfz2exj</td></tr>
+<tr><td>USA</td><td>Street Fighter Alpha 2 EX</td><td class="mono">sfa2ex</td><td class="mono">sfz2al</td><td class="mono">sfa2ex</td></tr><tr><td>Japan</td><td>Street Fighter Zero 2 EX</td><td class="mono">sfz2exj</td><td class="mono">sfz2alj</td><td class="mono">sfz2exj</td></tr>
 </table>
 <p>The HBMAME builds are official <a href="https://github.com/Robbbert/hbmame">HBMAME</a>
-sets, <code>sfa2ex</code> and <code>sfz2ex</code> (<a href="https://github.com/Robbbert/hbmame/pull/56">merged upstream</a>), so full HBMAME collections may already carry them.</p>
+sets, <code>sfa2ex</code> and <code>sfz2exj</code> (<a href="https://github.com/Robbbert/hbmame/pull/56">merged upstream</a>), so full HBMAME collections may already carry them.</p>
 <h2>Download</h2>
 
 <p><strong>FBNeo.</strong> The kit also writes the complete sets <code>sfa2ex</code>, <code>sfz2exj</code> under <code>out/fbneo/</code>, preserving their FBNeo ZIP and ROM filenames. Copy those ZIPs to your FBNeo ROM folder. Use an FBNeo version with definitions matching this game release. To build only these sets, add <code>--platform fbneo</code> to the build command.</p>
 
 <div class="download">
   <div class="kind">Reconstruction kit, rebuilds from your own disc + romset</div>
-  <div class="file"><a href="../downloads/sfa2-ex-rc6-kit.zip?v=461ab652cd">sfa2-ex-rc6-kit.zip</a>
-  (1.1 MB)</div>
-  <div class="hash">SHA-256: 461ab652cd60efddb5dfa85eacc50bb2251c9018abdf7b3d35159ee2073f2809</div>
+  <div class="file"><a href="../downloads/sfa2-ex-rc7-kit.zip?v=efa454addd">sfa2-ex-rc7-kit.zip</a>
+  (3.1 MB)</div>
+  <div class="hash">SHA-256: efa454adddd56989316214de9ff9e4a31705dd6f2db0969f6cf57f8426b3189d</div>
 </div>
 <p>The kit is our reconstruction code and a short list of byte patches.
 Everything else is rebuilt on your machine from files you already own.</p>
 <h3>What you supply</h3>
 <ul><li>your own PlayStation 2 anthology disc image: Street Fighter Alpha Anthology for the USA set, or Street Fighter Zero — Fighter&#x27;s Generation for the Japan set</li><li>your own arcade Street Fighter Zero 2 Alpha romset: sfz2al for the USA set, sfz2alj for the Japan set</li></ul>
 <h2>Build or update</h2>
-<p>Extract the kit, open a terminal in its folder, and run:</p>
-<pre><code>python3 apply.py</code></pre>
-<p>On Windows, use <code>py -3.13 apply.py</code>. Choose <strong>Build or update</strong>,
-then select your media folders and available outputs. Your media can stay where it is.
-The kit remembers your choices and prepares required helpers and Python packages
-privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
-for the files to copy. Run the same command again to update.</p>
+<p>New to this? <a href="../how-to-build/">How to build a kit</a> goes through every step with pictures.</p>
+<ol>
+<li>You need Python 3.12 or newer from <a href="https://www.python.org/downloads/">python.org</a>.</li>
+<li>Put your own game files in one folder. ROM ZIPs can stay zipped.</li>
+<li>Extract the kit, open a terminal in its folder and run:
+<pre><code># Windows
+py apply.py
+
+# Mac and Linux
+python3 apply.py</code></pre></li>
+<li>Choose <strong>Build or update</strong>, enter the folder with your game files and answer the questions.</li>
+<li>When it says Done, open the output folder it shows. <code>INSTALL.txt</code> there says what to copy.</li>
+</ol>
+<p>Building more than one game? <a href="../arcadepatches/">ArcadePatches</a> builds and updates them all from one menu.</p>
 <details><summary>Advanced command-line reference</summary><h2>How to build</h2>
-<pre><code>unzip sfa2-ex-rc6-kit.zip -d sfa2-ex
+<pre><code>unzip sfa2-ex-rc7-kit.zip -d sfa2-ex
 cd sfa2-ex
 python3 apply.py --iso &quot;Street Fighter Alpha Anthology.iso&quot; \
                  --romset sfz2al.zip --region us --out-dir out</code></pre>
@@ -133,6 +140,11 @@ python3 apply.py --iso &quot;Street Fighter Alpha Anthology.iso&quot; \
 <h3>Darksoft CPS-2</h3>
 <p>The kit can build Darksoft CPS-2 flash files. Build them with <code>--platform darksoft --out-dir out</code>, then copy the selected game folder from <code>out/darksoft/games/</code> to the card's <code>games/</code> folder. Keep its flash files, key and NAME together. Follow the kit readme for build choices. The Darksoft export uses the 8 MB version with full-quality native sound.</p>
 <h2 id="history">Release history</h2>
+<h3>rc7 (2026-12-27)</h3><ul>
+<li>Choose the original arcade music or the Saturn arrangements in Options or the service menu with the optional CPS+ 2.0 recording installed.</li>
+<li>Fixed the 1P and 2P labels turning into strings of numbers when moving the pause cursor in FBNeo.</li>
+<li>Restored the colors of start prompts, opponent markers and ranking portraits.</li>
+</ul>
 <h3>rc6 (2026-12-11)</h3><ul>
 <li>Added a stage select after character selection in Console Versus and Training.</li>
 <li>Stage music follows the stage in every mode: Cammy’s theme plays on her own stage, other fighters’ stages keep their music when Cammy is player 2 or the computer opponent, and Sagat’s alternate stage plays its own music.</li>
@@ -197,7 +209,7 @@ python3 apply.py --iso &quot;Street Fighter Alpha Anthology.iso&quot; \
     <p>These are free, unofficial fan patches. This site is not affiliated with or endorsed
     by Capcom. All game titles, characters, and artwork remain the property of their
     respective owners. No ROMs or other copyrighted game data are hosted here.</p>
-    <p><a href="../about/">About</a> · <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Support forum</a> · <a href="https://x.com/ArcadePatches">@ArcadePatches on X</a> · <a href="../legal.html">Legal &amp; disclaimers</a></p>
+    <p><a href="../how-to-build/">How to build</a> · <a href="../about/">About</a> · <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Support forum</a> · <a href="https://x.com/ArcadePatches">@ArcadePatches on X</a> · <a href="../legal.html">Legal &amp; disclaimers</a></p>
   </div>
 </footer>
 </body>
