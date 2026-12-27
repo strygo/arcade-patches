@@ -32,7 +32,7 @@
 <link rel="icon" href="../favicon.png" type="image/png" sizes="64x64">
 <link rel="alternate icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../style.css?v=3c47e56187">
+<link rel="stylesheet" href="../style.css?v=51221ef952">
 </head>
 <body>
 <header class="site">
@@ -42,7 +42,7 @@
       <span><span class="home">Arcade Patches</span>
       <span class="tagline">Translations, restorations and arranged soundtracks for classic arcade games.</span></span>
     </a>
-    <nav><a href="../tools/">Tools</a><a href="../about/">About</a><a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Forum</a><a href="https://x.com/ArcadePatches">X</a></nav>
+    <nav><a href="../how-to-build/">How to build</a><a href="../tools/">Tools</a><a href="../about/">About</a><a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Forum</a><a href="https://x.com/ArcadePatches">X</a></nav>
   </div>
 </header>
 <main>
@@ -64,12 +64,12 @@
 <h2>Get started</h2>
 <div class="download">
   <div class="kind">NG+ MiSTer kit: the core and the image builder</div>
-  <div class="file"><a href="../downloads/ng-plus-1.1-kit.zip?v=a4f6cf3925">ng-plus-1.1-kit.zip</a>
+  <div class="file"><a href="../downloads/ng-plus-1.1-kit.zip?v=3cfea66c02">ng-plus-1.1-kit.zip</a>
   (1.8 MB)</div>
-  <div class="hash">SHA-256: a4f6cf39256ea87b9e9685d8e55081cbb71ae704a4dd0f3749e9da84d769cc6c</div>
+  <div class="hash">SHA-256: 3cfea66c025a01cc6b8622f9e446194d26baf7dda3b9a0937025e13a19517cb6</div>
 </div>
 <ol>
-<li>Download and extract the kit, then run python3 apply.py in its folder (Windows: py -3.13 apply.py).</li>
+<li>Download and extract the kit, then run python3 apply.py in its folder (Windows: py apply.py).</li>
 <li>Choose Build or update and point it at your existing arcade ROM, Neo Geo CD and BIOS folders. Choose the available games; your folders and selections are remembered.</li>
 <li>Required supported helpers are prepared privately. The readme retains advanced TOML and command-line workflows for scripts and manual setup.</li>
 <li>Read INSTALL.txt in the completed output and copy its MiSTer folders to your SD card. Run apply.py again to update.</li>
@@ -188,7 +188,7 @@
 <p>The command tables come from the Neo Geo CD versions&#x27; own sound drivers and were checked against the cartridge programs, down to the loop points and fades.</p>
 <p>The kit builds one image per game from your cartridge ROMs, your Neo Geo CD rip and your Neo Geo BIOS set, and a launcher that starts it in the NG+ core. Each image is checked against a published hash.</p>
 <h2>FAQ</h2>
-<details class="faq"><summary>What do I need installed to build the images?</summary><p>Python 3.11 or newer and ffmpeg on your PATH. A .chd disc also needs chdman, which comes with MAME. On Windows, python.org&#x27;s installer and a release ffmpeg build work; run py builder\make_ngplus.py.</p><p>Nothing is installed on the MiSTer itself. The kit is plain files copied to the SD card.</p></details>
+<details class="faq"><summary>What do I need installed to build the images?</summary><p>Python 3.12 or newer. Run apply.py; it prepares NumPy, FFmpeg and the other tools it needs by itself.</p><p>Nothing is installed on the MiSTer itself. The kit is plain files copied to the SD card.</p></details>
 <details class="faq"><summary>What ROM and disc formats does the builder accept?</summary><p>For the cartridge: a MAME-named zip, a Darksoft folder or zip, or a .neo file. For the disc: its .cue sheet with the images beside it, a .zip holding them, or a .chd. The BIOS is neogeo.zip, or a folder with its files.</p></details>
 <details class="faq"><summary>Does it change how the game plays?</summary><p>No. The game runs from its cartridge ROMs as it did in the arcade. Only the music source changes.</p></details>
 <details class="faq"><summary>Where do my settings and saves go?</summary><p>Each game keeps its own button map and settings, under its set name, and its saves go to saves/NG+ on the card.</p></details>
@@ -217,7 +217,7 @@
     <p>These are free, unofficial fan patches. This site is not affiliated with or endorsed
     by Capcom. All game titles, characters, and artwork remain the property of their
     respective owners. No ROMs or other copyrighted game data are hosted here.</p>
-    <p><a href="../about/">About</a> · <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Support forum</a> · <a href="https://x.com/ArcadePatches">@ArcadePatches on X</a> · <a href="../legal.html">Legal &amp; disclaimers</a></p>
+    <p><a href="../how-to-build/">How to build</a> · <a href="../about/">About</a> · <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Support forum</a> · <a href="https://x.com/ArcadePatches">@ArcadePatches on X</a> · <a href="../legal.html">Legal &amp; disclaimers</a></p>
   </div>
 </footer>
 </body>

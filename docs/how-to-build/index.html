@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-14XT5KXKKH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-14XT5KXKKH');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to build a kit · Arcade Patches</title>
+<meta name="description" content="How to turn an Arcade Patches download into a finished game: installing Python, running the kit and copying the game to your MiSTer, emulator or Darksoft card.">
+<link rel="canonical" href="https://arcadepatches.com/how-to-build/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Arcade Patches">
+<meta property="og:title" content="How to build a kit">
+<meta property="og:description" content="How to turn an Arcade Patches download into a finished game: installing Python, running the kit and copying the game to your MiSTer, emulator or Darksoft card.">
+<meta property="og:url" content="https://arcadepatches.com/how-to-build/">
+<meta property="og:image" content="https://arcadepatches.com/img/social/arcade-patches-2a11f7cf31.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to build a kit">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@ArcadePatches">
+<meta name="twitter:title" content="How to build a kit">
+<meta name="twitter:description" content="How to turn an Arcade Patches download into a finished game: installing Python, running the kit and copying the game to your MiSTer, emulator or Darksoft card.">
+<meta name="twitter:image" content="https://arcadepatches.com/img/social/arcade-patches-2a11f7cf31.png">
+<link rel="icon" href="../favicon.png" type="image/png" sizes="64x64">
+<link rel="alternate icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css?v=51221ef952">
+</head>
+<body>
+<header class="site">
+  <div class="inner">
+    <a class="brand" href="../">
+      <img class="logo" src="../logo.png" width="48" height="48" alt="">
+      <span><span class="home">Arcade Patches</span>
+      <span class="tagline">Translations, restorations and arranged soundtracks for classic arcade games.</span></span>
+    </a>
+    <nav><a href="../how-to-build/">How to build</a><a href="../tools/">Tools</a><a href="../about/">About</a><a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Forum</a><a href="https://x.com/ArcadePatches">X</a></nav>
+  </div>
+</header>
+<main>
+<a class="back" href="../">&larr; All patches</a>
+<h1>How to build a kit</h1>
+<p class="subtitle">From download to playing, one step at a time</p>
+<p>Arcade Patches downloads are <strong>kits</strong>. A kit has no game in it: it makes the finished game from ROMs and discs you own. Every kit works the same way, so once you have built one, you know them all.</p>
+<p>Want more than one or two games? <a href="../arcadepatches/">ArcadePatches</a> builds and updates all of them from one menu. It starts the same way as a kit.</p>
+<nav aria-label="On this page"><a href="#need">What you need</a> · <a href="#python">1. Install Python</a> · <a href="#files">2. Get your files ready</a> · <a href="#start">3. Start the kit</a> · <a href="#menu">4. Answer the questions</a> · <a href="#copy">5. Copy the game</a> · <a href="#problems">If something goes wrong</a></nav>
+<h2 id="need">What you need</h2>
+<ul><li><strong>The kit</strong>, from the game&#x27;s page on this site.</li><li><strong>Your own game files.</strong> The game&#x27;s page lists them. Arcade ROMs must be MAME ROM sets: the ZIP files MAME uses, such as <code>vampj.zip</code>. Leave them zipped. Some games also need a disc.</li><li><strong>Python 3.12 or newer.</strong> It&#x27;s a free program that runs the kit.</li></ul>
+<h2 id="python">1. Install Python</h2>
+<p>Get it from <a href="https://www.python.org/downloads/">python.org</a> and run the installer with its usual settings. Any version from 3.12 up works with every kit, so if you already have one, skip this step.</p>
+<ul><li><strong>Mac:</strong> install Python before you type <code>python3</code> in Terminal. Without it, macOS offers to install its own developer tools, which takes a long time and gives you an older Python.</li><li><strong>Windows on ARM:</strong> use Python 3.14 or newer.</li><li><strong>Linux:</strong> your system probably has Python already. On Debian and Ubuntu, also run <code>sudo apt install python3-venv</code>.</li></ul>
+<h2 id="files">2. Get your files ready</h2>
+<ol><li>Make a folder for your game files, such as <code>ROMs</code>, and put them in it. File names don&#x27;t matter: the kit recognizes files by what&#x27;s inside them.</li><li>Extract the kit into its own folder. On Windows, right-click the ZIP and choose <strong>Extract All</strong>, and pick a short folder such as <code>C:\Kits</code>.</li></ol>
+<p>Keep the two folders apart. The kit only reads your game files; it never changes them.</p>
+<h2 id="start">3. Start the kit</h2>
+<p>You start a kit from a terminal, a window where you type commands. Open one in the folder you extracted, the one with <code>apply.py</code> in it:</p>
+<ul><li><strong>Windows:</strong> open the folder in File Explorer, click the address bar at the top, type <code>cmd</code> and press Enter.</li><li><strong>Mac:</strong> open Terminal (in Applications, Utilities). Type <code>cd</code> and a space, drag the folder onto the window and press Enter.</li><li><strong>Linux:</strong> right-click inside the folder and choose <strong>Open in Terminal</strong>.</li></ul>
+<p>Then type the command for your system and press Enter:</p>
+<table class="compare"><thead><tr><th>System</th><th>Command</th></tr></thead><tbody><tr><th scope="row">Windows</th><td><code>py apply.py</code></td></tr><tr><th scope="row">Mac and Linux</th><td><code>python3 apply.py</code></td></tr></tbody></table>
+<h2 id="menu">4. Answer the questions</h2>
+<ol><li>Press Enter to choose <strong>1. Build or update</strong>. Then give it the folder with your game files: type the path, or drag the folder onto the window. The pictures here show Darkstalkers EX.<figure class="shot single terminal"><a href="../img/how-to-build/00_single.png?v=a075d86558"><img src="../img/how-to-build/00_single.png?v=a075d86558" alt="The menu, and the question about your game files"></a><figcaption>The menu, and the question about your game files</figcaption></figure></li><li>Choose what you play on and which version you want. Type a number and press Enter.<figure class="shot single terminal"><a href="../img/how-to-build/01_single.png?v=6f0f7ac8ba"><img src="../img/how-to-build/01_single.png?v=6f0f7ac8ba" alt="Choosing a platform and a version"></a><figcaption>Choosing a platform and a version</figcaption></figure></li><li>Wait for <strong>Done</strong>. The kit checks your files, builds the game and shows where it put it.<figure class="shot single terminal"><a href="../img/how-to-build/02_single.png?v=91cc06953d"><img src="../img/how-to-build/02_single.png?v=91cc06953d" alt="The finished build and where to find it"></a><figcaption>The finished build and where to find it</figcaption></figure></li></ol>
+<p>If a file is missing, the kit names it: add it to your folder and start the kit again. It remembers your answers.</p>
+<h2 id="copy">5. Copy the game</h2>
+<p>Open the output folder the kit showed. It has one folder for each platform you chose, and <code>INSTALL.txt</code> with the steps for your build.</p>
+<table class="compare"><thead><tr><th>You play on</th><th>What to copy</th></tr></thead><tbody><tr><th scope="row">MiSTer</th><td>Everything inside the <code>MiSTer</code> folder goes to the root of your SD card. Its folders, such as <code>_Arcade</code> and <code>games</code>, merge with the ones already there. The game appears under Arcade, _Arcade Patches.</td></tr><tr><th scope="row">HBMAME</th><td>What&#x27;s inside <code>HBMAME/roms</code> goes in your HBMAME <code>roms</code> folder. If there&#x27;s a <code>soundtracks</code> folder, copy it into your HBMAME folder, beside <code>roms</code>.</td></tr><tr><th scope="row">FBNeo</th><td>What&#x27;s inside <code>FBNeo/roms</code> goes in your FBNeo <code>roms</code> folder. If there&#x27;s a <code>soundtracks</code> folder, its contents go in FBNeo&#x27;s OST folder.</td></tr><tr><th scope="row">RetroArch (FBNeo core)</th><td>What&#x27;s inside <code>FBNeo/roms</code> goes in the folder you load FBNeo games from. Soundtracks go in <code>system/fbneo/ost</code>.</td></tr><tr><th scope="row">MAME</th><td>The <code>MAME-profiles</code> or <code>mame</code> folder has a folder for each version. What&#x27;s inside its <code>roms</code> folder goes in your MAME <code>roms</code> folder. It replaces the original game there, so keep a copy of your own ZIP.</td></tr><tr><th scope="row">Darksoft</th><td>The folders inside <code>Darksoft/games</code> go in your card&#x27;s <code>games</code> folder.</td></tr></tbody></table>
+<p>Don&#x27;t unzip the game ZIPs.</p>
+<p><strong>Soundtracks:</strong> some kits add an arranged soundtrack. It plays on MiSTer, and in HBMAME and FBNeo builds that support CPS+ 2.0. Other builds play the game&#x27;s own music.</p>
+<p><strong>Starting the game in MAME:</strong> MAME&#x27;s own menu won&#x27;t start a patched game. Open a terminal in your MAME folder and type <code>mame</code> and the name of the game&#x27;s ZIP or folder, such as <code>mame vampj</code>. MAME warns about wrong checksums. That&#x27;s expected, and the game runs normally.</p>
+<h2 id="problems">If something goes wrong</h2>
+<table class="compare"><thead><tr><th>What you see</th><th>What to do</th></tr></thead><tbody><tr><th scope="row"><code>py</code> isn&#x27;t recognized</th><td>Python isn&#x27;t installed, or the window was open before you installed it. Open a new terminal window and try again. If it still isn&#x27;t found, try <code>python apply.py</code>.</td></tr><tr><th scope="row">It can&#x27;t open <code>apply.py</code></th><td>The terminal is in another folder. Open it in the folder that has <code>apply.py</code> in it.</td></tr><tr><th scope="row">A file is missing</th><td>The kit names the file it needs. Check that it&#x27;s in your folder and that it&#x27;s the right version of the game. Extract RAR files first; kits can&#x27;t read them.</td></tr><tr><th scope="row">A disc isn&#x27;t recognized</th><td>Check that it&#x27;s the region the game&#x27;s page asks for. Keep a CUE sheet and its BIN files together.</td></tr><tr><th scope="row">This Python is too old</th><td>Install the current one from <a href="https://www.python.org/downloads/">python.org</a>, open a new terminal window and start the kit again.</td></tr><tr><th scope="row">Windows can&#x27;t load NumPy</th><td>Usually the folder path is too long. Move the kit to a short folder such as <code>C:\Kits</code>.</td></tr><tr><th scope="row">Antivirus removes a file</th><td>Extract the kit again from the ZIP you downloaded here, then restore the file from your antivirus history. You don&#x27;t need to turn your antivirus off.</td></tr></tbody></table>
+<p>Still stuck? Ask on the <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">forum</a> and include the last lines from the terminal window.</p>
+
+</main>
+<footer class="site">
+  <div class="inner">
+    <p>These are free, unofficial fan patches. This site is not affiliated with or endorsed
+    by Capcom. All game titles, characters, and artwork remain the property of their
+    respective owners. No ROMs or other copyrighted game data are hosted here.</p>
+    <p><a href="../how-to-build/">How to build</a> · <a href="../about/">About</a> · <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Support forum</a> · <a href="https://x.com/ArcadePatches">@ArcadePatches on X</a> · <a href="../legal.html">Legal &amp; disclaimers</a></p>
+  </div>
+</footer>
+</body>
+</html>

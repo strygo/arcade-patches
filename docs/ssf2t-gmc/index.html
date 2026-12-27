@@ -32,7 +32,7 @@
 <link rel="icon" href="../favicon.png" type="image/png" sizes="64x64">
 <link rel="alternate icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../style.css?v=3c47e56187">
+<link rel="stylesheet" href="../style.css?v=51221ef952">
 </head>
 <body>
 <header class="site">
@@ -42,7 +42,7 @@
       <span><span class="home">Arcade Patches</span>
       <span class="tagline">Translations, restorations and arranged soundtracks for classic arcade games.</span></span>
     </a>
-    <nav><a href="../tools/">Tools</a><a href="../about/">About</a><a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Forum</a><a href="https://x.com/ArcadePatches">X</a></nav>
+    <nav><a href="../how-to-build/">How to build</a><a href="../tools/">Tools</a><a href="../about/">About</a><a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Forum</a><a href="https://x.com/ArcadePatches">X</a></nav>
   </div>
 </header>
 <main>
@@ -80,12 +80,12 @@
 something this one still doesn't, whether a line of text, a scene, a screen or a small detail,
 please <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">let us know</a>. Anything you find goes into the next release.</p>
 <h2>Downloads</h2>
-<p>Tools updated 2026-12-15. Game version unchanged.</p>
+<p>Tools updated 2026-12-25. Game version unchanged.</p>
 <div class="download">
   <div class="kind">Patch kit for MAME, HBMAME, FBNeo, MiSTer and original hardware</div>
-  <div class="file"><a href="../downloads/ssf2t-gmc-rc5-ips.zip?v=b2c5b806fe">ssf2t-gmc-rc5-ips.zip</a>
-  (195 KB)</div>
-  <div class="hash">SHA-256: b2c5b806fe18c3216c8bc8f24d1d24655c521b9a0d89dd65bb84069171d2ac11</div>
+  <div class="file"><a href="../downloads/ssf2t-gmc-rc5-ips.zip?v=04ee151dde">ssf2t-gmc-rc5-ips.zip</a>
+  (224 KB)</div>
+  <div class="hash">SHA-256: 04ee151dde9580068521a45432869cab115526ed989fa42226e05e712410085a</div>
 </div>
 <div class="download">
   <div class="kind">MiSTer MRA only</div>
@@ -97,13 +97,20 @@ please <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">
 set <code>ssf2xj.zip</code>.
 Each zip includes a <code>readme.txt</code> with full instructions.</p>
 <h2>Build or update</h2>
-<p>Extract the kit, open a terminal in its folder, and run:</p>
-<pre><code>python3 apply.py</code></pre>
-<p>On Windows, use <code>py -3.13 apply.py</code>. Choose <strong>Build or update</strong>,
-then select your media folders and available outputs. Your media can stay where it is.
-The kit remembers your choices and prepares required helpers and Python packages
-privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
-for the files to copy. Run the same command again to update.</p>
+<p>New to this? <a href="../how-to-build/">How to build a kit</a> goes through every step with pictures.</p>
+<ol>
+<li>You need Python 3.12 or newer from <a href="https://www.python.org/downloads/">python.org</a>.</li>
+<li>Put your own game files in one folder. ROM ZIPs can stay zipped.</li>
+<li>Extract the kit, open a terminal in its folder and run:
+<pre><code># Windows
+py apply.py
+
+# Mac and Linux
+python3 apply.py</code></pre></li>
+<li>Choose <strong>Build or update</strong>, enter the folder with your game files and answer the questions.</li>
+<li>When it says Done, open the output folder it shows. <code>INSTALL.txt</code> there says what to copy.</li>
+</ol>
+<p>Building more than one game? <a href="../arcadepatches/">ArcadePatches</a> builds and updates them all from one menu.</p>
 <p>For MiSTer only, the separate MRA download can be used with your stock ROMs. The guided kit builds complete platform folders.</p><details><summary>Advanced command-line reference</summary><h2>How to apply</h2>
 <pre><code>unzip ssf2t-gmc-rc5-ips.zip -d ssf2xj-patch
 cd ssf2xj-patch
@@ -196,7 +203,7 @@ so if you use CPS+, copy the <code>games</code> folder from <code>out/mister/</c
     <p>These are free, unofficial fan patches. This site is not affiliated with or endorsed
     by Capcom. All game titles, characters, and artwork remain the property of their
     respective owners. No ROMs or other copyrighted game data are hosted here.</p>
-    <p><a href="../about/">About</a> · <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Support forum</a> · <a href="https://x.com/ArcadePatches">@ArcadePatches on X</a> · <a href="../legal.html">Legal &amp; disclaimers</a></p>
+    <p><a href="../how-to-build/">How to build</a> · <a href="../about/">About</a> · <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Support forum</a> · <a href="https://x.com/ArcadePatches">@ArcadePatches on X</a> · <a href="../legal.html">Legal &amp; disclaimers</a></p>
   </div>
 </footer>
 </body>

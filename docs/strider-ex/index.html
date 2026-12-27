@@ -32,7 +32,7 @@
 <link rel="icon" href="../favicon.png" type="image/png" sizes="64x64">
 <link rel="alternate icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../style.css?v=3c47e56187">
+<link rel="stylesheet" href="../style.css?v=51221ef952">
 </head>
 <body>
 <header class="site">
@@ -42,7 +42,7 @@
       <span><span class="home">Arcade Patches</span>
       <span class="tagline">Translations, restorations and arranged soundtracks for classic arcade games.</span></span>
     </a>
-    <nav><a href="../tools/">Tools</a><a href="../about/">About</a><a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Forum</a><a href="https://x.com/ArcadePatches">X</a></nav>
+    <nav><a href="../how-to-build/">How to build</a><a href="../tools/">Tools</a><a href="../about/">About</a><a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Forum</a><a href="https://x.com/ArcadePatches">X</a></nav>
   </div>
 </header>
 <main>
@@ -73,27 +73,34 @@
 <li>Longer reading time for cinematic captions and a pause after high-score initials</li>
 </ul>
 <h2>Download</h2>
-<p>Tools updated 2026-12-15. Game version unchanged.</p>
+<p>Tools updated 2026-12-25. Game version unchanged.</p>
 
 
 <div class="download">
   <div class="kind">Reconstruction kit, rebuilds from your own disc + romset</div>
-  <div class="file"><a href="../downloads/strider-ex-rc1-kit.zip?v=c00a81adaa">strider-ex-rc1-kit.zip</a>
-  (14.8 MB)</div>
-  <div class="hash">SHA-256: c00a81adaac79c2b60e6d654a20891659ea37b9b491c9accdad192ae067ea4ea</div>
+  <div class="file"><a href="../downloads/strider-ex-rc1-kit.zip?v=5e831514a5">strider-ex-rc1-kit.zip</a>
+  (14.9 MB)</div>
+  <div class="hash">SHA-256: 5e831514a5ed7f5abda5630e06dcdee27bae4e42ffda651627488bc078a1c765</div>
 </div>
 <p>The kit is our reconstruction code and a short list of byte patches.
 Everything else is rebuilt on your machine from files you already own.</p>
 <h3>What you supply</h3>
-<ul><li>your own canonical MAME USA (striderua) and Japan (striderjr) arcade ROMs (ZIP, 7z or loose files); split sets also need the shared files in their strider parent archive</li><li>your own complete Strider Hiryuu (Japan) PC Engine CD, as matching split or merged CUE/BIN tracks or a supported ZIP/7z archive; filenames may differ</li><li>Python on a supported system; guided setup prepares required NumPy, SciPy and verified media helpers privately</li><li>your own matching Strider Hiryuu X68000 System disk, as a loose image or ZIP</li><li>For the full guided workflow, use Python 3.12 on an Apple Silicon Mac or x64 Python 3.13 on Windows</li><li>MAME, the PC Engine System Card BIOS, Pillow and an assembler are not required</li></ul>
+<ul><li>your own canonical MAME USA (striderua) and Japan (striderjr) arcade ROMs (ZIP, 7z or loose files); split sets also need the shared files in their strider parent archive</li><li>your own complete Strider Hiryuu (Japan) PC Engine CD, as matching split or merged CUE/BIN tracks or a supported ZIP/7z archive; filenames may differ</li><li>Python on a supported system; guided setup prepares required NumPy, SciPy and verified media helpers privately</li><li>your own matching Strider Hiryuu X68000 System disk, as a loose image or ZIP</li><li>Python 3.12 or newer</li><li>MAME, the PC Engine System Card BIOS, Pillow and an assembler are not required</li></ul>
 <h2>Build or update</h2>
-<p>Extract the kit, open a terminal in its folder, and run:</p>
-<pre><code>python3 apply.py</code></pre>
-<p>On Windows, use <code>py -3.13 apply.py</code>. Choose <strong>Build or update</strong>,
-then select your media folders and available outputs. Your media can stay where it is.
-The kit remembers your choices and prepares required helpers and Python packages
-privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
-for the files to copy. Run the same command again to update.</p>
+<p>New to this? <a href="../how-to-build/">How to build a kit</a> goes through every step with pictures.</p>
+<ol>
+<li>You need Python 3.12 or newer from <a href="https://www.python.org/downloads/">python.org</a>.</li>
+<li>Put your own game files in one folder. ROM ZIPs can stay zipped.</li>
+<li>Extract the kit, open a terminal in its folder and run:
+<pre><code># Windows
+py apply.py
+
+# Mac and Linux
+python3 apply.py</code></pre></li>
+<li>Choose <strong>Build or update</strong>, enter the folder with your game files and answer the questions.</li>
+<li>When it says Done, open the output folder it shows. <code>INSTALL.txt</code> there says what to copy.</li>
+</ol>
+<p>Building more than one game? <a href="../arcadepatches/">ArcadePatches</a> builds and updates them all from one menu.</p>
 <details><summary>Advanced command-line reference</summary><h2>How to build</h2>
 <pre><code>unzip strider-ex-rc1-kit.zip -d strider-ex
 cd strider-ex
@@ -116,7 +123,7 @@ python3 apply.py</code></pre>
     <p>These are free, unofficial fan patches. This site is not affiliated with or endorsed
     by Capcom. All game titles, characters, and artwork remain the property of their
     respective owners. No ROMs or other copyrighted game data are hosted here.</p>
-    <p><a href="../about/">About</a> · <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Support forum</a> · <a href="https://x.com/ArcadePatches">@ArcadePatches on X</a> · <a href="../legal.html">Legal &amp; disclaimers</a></p>
+    <p><a href="../how-to-build/">How to build</a> · <a href="../about/">About</a> · <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Support forum</a> · <a href="https://x.com/ArcadePatches">@ArcadePatches on X</a> · <a href="../legal.html">Legal &amp; disclaimers</a></p>
   </div>
 </footer>
 </body>

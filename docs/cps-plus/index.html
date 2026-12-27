@@ -32,7 +32,7 @@
 <link rel="icon" href="../favicon.png" type="image/png" sizes="64x64">
 <link rel="alternate icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../style.css?v=3c47e56187">
+<link rel="stylesheet" href="../style.css?v=51221ef952">
 </head>
 <body>
 <header class="site">
@@ -42,7 +42,7 @@
       <span><span class="home">Arcade Patches</span>
       <span class="tagline">Translations, restorations and arranged soundtracks for classic arcade games.</span></span>
     </a>
-    <nav><a href="../tools/">Tools</a><a href="../about/">About</a><a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Forum</a><a href="https://x.com/ArcadePatches">X</a></nav>
+    <nav><a href="../how-to-build/">How to build</a><a href="../tools/">Tools</a><a href="../about/">About</a><a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Forum</a><a href="https://x.com/ArcadePatches">X</a></nav>
   </div>
 </header>
 <main>
@@ -64,12 +64,12 @@
 <h2>Get started</h2>
 <div class="download">
   <div class="kind">CPS+ 2.0 kit: cores, MRAs and the soundtrack builder</div>
-  <div class="file"><a href="../downloads/cps-plus-2.0-kit.zip?v=ee0c8877f9">cps-plus-2.0-kit.zip</a>
+  <div class="file"><a href="../downloads/cps-plus-2.0-kit.zip?v=7f26bec464">cps-plus-2.0-kit.zip</a>
   (6.5 MB)</div>
-  <div class="hash">SHA-256: ee0c8877f90f25c3a9eb33d56fcb122f251685a2228c432e27aa2790c6b01a8e</div>
+  <div class="hash">SHA-256: 7f26bec4645a7bc65fcc7819b03e89cb5f0d6985f155571376113dc56fd123d0</div>
 </div>
 <ol>
-<li>Download and extract the kit, then run python3 apply.py in its folder (Windows: py -3.13 apply.py).</li>
+<li>Download and extract the kit, then run python3 apply.py in its folder (Windows: py apply.py).</li>
 <li>Choose Build or update and point it at your media folders: discs, albums, or the CPS+ 1.8 packs you already built. Select the soundtracks and regions; your choices are remembered.</li>
 <li>Required Python packages and verified prebuilt helpers are prepared privately on supported systems. The PlayStation Strider and X68000 FM recording paths still need MAME and your own BIOS files; see the questions below.</li>
 <li>Copy the MiSTer folders from the output to your SD card. Arcade ROMs stay in their normal locations. Run apply.py again to add soundtracks.</li>
@@ -262,7 +262,7 @@
 <p>Community packs are a first-class goal, so the format is documented and the tools ship in the kit. build_pack.py init &lt;game&gt; starts a project; you supply the tracks and say which sound command triggers each one; build_pack.py build produces the pack, which you can listen through, check, and point an MRA at.</p>
 <p>Any QSound CPS-2 title is a potential target, and CPS-1 and CPS-1.5 games work too. PACK_FORMAT.md in the kit covers the trigger contract, the pack layout, and how to author one.</p>
 <h2>FAQ</h2>
-<details class="faq"><summary>What do I need installed to build the soundtracks?</summary><p>For guided builds, use Python 3.12 on an Apple Silicon Mac or x64 Python 3.13 on Windows. Run apply.py; the numerical packages, FFmpeg and supported prebuilt helpers are prepared privately, and those helper paths need no compiler. Elsewhere, Python 3.11 or newer with numpy (and SciPy for Strider PC Engine and Super Street Fighter II MS-DOS FM) works from the command line. Some recording paths still need MAME and your own BIOS files, as described below.</p><p>Nothing is installed on the MiSTer itself. The kit is plain files copied to the SD card, and a stock MiSTer runs them as-is.</p></details>
+<details class="faq"><summary>What do I need installed to build the soundtracks?</summary><p>Python 3.12 or newer. Run apply.py; it prepares NumPy, FFmpeg and the other tools it needs by itself. Some recording paths still need MAME and your own BIOS files, as described below.</p><p>Nothing is installed on the MiSTer itself. The kit is plain files copied to the SD card, and a stock MiSTer runs them as-is.</p></details>
 <details class="faq"><summary>What disc rip formats does the builder accept?</summary><p>A .cue sheet with its .bin files beside it, a .mds/.mdf pair, or a .zip/.7z archive containing exactly one cue sheet. For the PlayStation 2 sources, point it at the .iso, a zip containing it, or a .chd. The two CD-audio sources (the Final Fight OST and the Area 88 soundtrack) are folders of .flac or .wav files instead of a disc image. The X68000 games are a zip of their .dim or .xdf floppy images. The two album sources are the downloads themselves: Capcom&#x27;s Double Impact zip, as downloaded or unpacked, and the OC ReMix folder holding the FLACs. The MS-DOS game is its installed folder, or a .zip/.7z of it; the disc image alone (.cue or .chd) builds the CD soundtrack, but the FM, Sound Canvas and MT-32 packs need the installed game. The USF2 Remix pack reads a supported USA base-game NSP or XCI; the required Program content is verified independently of its outer container.</p><p>Most CD sources also take a .chd, which the builder turns back into a cue sheet and image with MAME&#x27;s chdman. The PlayStation 2 discs are read from their DVD .chd the same way. Strider PC Engine accepts the matching Japanese disc as a CUE/BIN rip or repacked archive, including renamed tracks and equivalent split or merged images. The required track contents are verified.</p></details>
 <details class="faq"><summary>A soundtrack failed verification. What now?</summary><p>It almost always means the disc isn&#x27;t one of the supported releases listed above, or the rip is damaged. Check which release you have, re-rip if in doubt, and run the builder again; --check-inputs shows which tracks of an album or CD rip differ. A nonstandard ffmpeg build can also encode slightly differently; the stock Homebrew or distro ffmpeg matches.</p><p>The builder installs only a soundtrack that matches the accepted one, so a bad rip can&#x27;t reach your SD card.</p></details>
 <details class="faq"><summary>What do the X68000 soundtracks need, and why are they different?</summary><p>The X68000 ports of Ghouls&#x27;n Ghosts, Street Fighter II&#x27; Champion Edition and Super Street Fighter II shipped their music as MIDI, meant for a Roland SC-55 on the desk next to the computer. There is no recording to copy, so the kit renders one on your machine, the same way the published packs were made: your disk images, your SC-55 ROM set, and a cycle-accurate SC-55 emulator built from source at a pinned revision.</p><p>The supported prebuilt renderers are downloaded and verified privately, so no compiler is needed for those paths. Rendering can take ten minutes to an hour per game. The finished soundtrack is checked against the accepted one. The kit&#x27;s X68000.md covers the required disk images, instrument firmware and advanced source-build options.</p><p>If a renderer produces different audio, the builder stops at that check rather than installing it.</p><p>The Super Street Fighter II FM soundtrack is the other half of that port&#x27;s music: what the X68000&#x27;s own FM chip played. The kit records it by booting your disk images in MAME, opening the game&#x27;s music test and playing each of its songs. It needs the same disk images, MAME, and MAME&#x27;s x68000 BIOS set (x68000.zip), but no SC-55 ROMs. Allow several GB of free space. Recording time depends on your computer. The kit&#x27;s X68000.md has the details.</p></details>
@@ -372,7 +372,7 @@
     <p>These are free, unofficial fan patches. This site is not affiliated with or endorsed
     by Capcom. All game titles, characters, and artwork remain the property of their
     respective owners. No ROMs or other copyrighted game data are hosted here.</p>
-    <p><a href="../about/">About</a> · <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Support forum</a> · <a href="https://x.com/ArcadePatches">@ArcadePatches on X</a> · <a href="../legal.html">Legal &amp; disclaimers</a></p>
+    <p><a href="../how-to-build/">How to build</a> · <a href="../about/">About</a> · <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Support forum</a> · <a href="https://x.com/ArcadePatches">@ArcadePatches on X</a> · <a href="../legal.html">Legal &amp; disclaimers</a></p>
   </div>
 </footer>
 </body>
