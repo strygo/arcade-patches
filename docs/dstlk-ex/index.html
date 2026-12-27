@@ -32,7 +32,7 @@
 <link rel="icon" href="../favicon.png" type="image/png" sizes="64x64">
 <link rel="alternate icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../style.css?v=3c47e56187">
+<link rel="stylesheet" href="../style.css?v=51221ef952">
 </head>
 <body>
 <header class="site">
@@ -42,15 +42,15 @@
       <span><span class="home">Arcade Patches</span>
       <span class="tagline">Translations, restorations and arranged soundtracks for classic arcade games.</span></span>
     </a>
-    <nav><a href="../tools/">Tools</a><a href="../about/">About</a><a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Forum</a><a href="https://x.com/ArcadePatches">X</a></nav>
+    <nav><a href="../how-to-build/">How to build</a><a href="../tools/">Tools</a><a href="../about/">About</a><a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Forum</a><a href="https://x.com/ArcadePatches">X</a></nav>
   </div>
 </header>
 <main>
 <a class="back" href="../">&larr; All patches</a>
 <h1>Darkstalkers: The Night Warriors EX</h1>
 <p class="subtitle">Enhanced version</p>
-<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc1</span><span class="badge plain">Capcom CPS-2</span></div>
-<dl class="meta"><dt>Game</dt><dd>Vampire: The Night Warriors (Japan 940705)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>MAME set</dt><dd>vampj</dd><dt>Version</dt><dd>rc1</dd><dt>Updated</dt><dd>2026-12-04</dd></dl>
+<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc2</span><span class="badge plain">Capcom CPS-2</span></div>
+<dl class="meta"><dt>Game</dt><dd>Vampire: The Night Warriors (Japan 940705)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>MAME set</dt><dd>vampj</dd><dt>Version</dt><dd>rc2</dd><dt>Updated</dt><dd>2026-12-27</dd></dl>
 <h2>Screenshots</h2>
 <figure class="shot single"><img src="../img/dstlk-ex/title.png?v=2af78ff3a1" alt="Title screen."><figcaption>Title screen.</figcaption></figure>
 <figure class="shot single"><img src="../img/dstlk-ex/00_single.png?v=fdfa20b263" alt="Vampire EX, the Japanese edition."><figcaption>Vampire EX, the Japanese edition.</figcaption></figure>
@@ -78,15 +78,15 @@
 
 <div class="download">
   <div class="kind">Patch kit for MAME, HBMAME, FBNeo, MiSTer and original hardware, all 2 builds</div>
-  <div class="file"><a href="../downloads/dstlk-ex-rc1-ips.zip?v=68868afba7">dstlk-ex-rc1-ips.zip</a>
-  (13.6 MB)</div>
-  <div class="hash">SHA-256: 68868afba7a8a82cd4f1a21a3c4ebeb6d14bc50c4e2d406a217be9f3b5e89e90</div>
+  <div class="file"><a href="../downloads/dstlk-ex-rc2-ips.zip?v=d575eca65f">dstlk-ex-rc2-ips.zip</a>
+  (13.7 MB)</div>
+  <div class="hash">SHA-256: d575eca65f12a261fec439f886d7efd82c1189ecfb02eb64542d566cde06ef39</div>
 </div>
 <div class="download">
   <div class="kind">MiSTer MRAs only, all 2 builds</div>
-  <div class="file"><a href="../downloads/dstlk-ex-rc1-mra.zip?v=e452bc96c2">dstlk-ex-rc1-mra.zip</a>
-  (7.6 MB)</div>
-  <div class="hash">SHA-256: e452bc96c20a1e3087572dc552501fb5724913170c5d606b69567d1b2d71c3c4</div>
+  <div class="file"><a href="../downloads/dstlk-ex-rc2-mra.zip?v=162daea6b9">dstlk-ex-rc2-mra.zip</a>
+  (7.7 MB)</div>
+  <div class="hash">SHA-256: 162daea6b90f49195c1f2357723031e28e8c88b4eb3baf6d2abc2b9ab04f23d7</div>
 </div>
 <p>You need your own dump of <strong>Vampire: The Night Warriors (Japan 940705)</strong> as the MAME
 set <code>vampj.zip</code>. Every build is made from that one set.
@@ -97,15 +97,22 @@ Each zip includes a <code>readme.txt</code> with full instructions.</p>
 <tr><td>USA (English)</td><td class="mono">usa</td><td class="mono">dstlkex</td><td class="mono">dstlkex</td><td class="mono">dstlkex</td></tr><tr><td>Japan (Japanese)</td><td class="mono">japan</td><td class="mono">vampireex</td><td class="mono">dstlkexj</td><td class="mono">dstlkexj</td></tr>
 </table>
 <h2>Build or update</h2>
-<p>Extract the kit, open a terminal in its folder, and run:</p>
-<pre><code>python3 apply.py</code></pre>
-<p>On Windows, use <code>py -3.13 apply.py</code>. Choose <strong>Build or update</strong>,
-then select your media folders and available outputs. Your media can stay where it is.
-The kit remembers your choices and prepares required helpers and Python packages
-privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
-for the files to copy. Run the same command again to update.</p>
+<p>New to this? <a href="../how-to-build/">How to build a kit</a> goes through every step with pictures.</p>
+<ol>
+<li>You need Python 3.12 or newer from <a href="https://www.python.org/downloads/">python.org</a>.</li>
+<li>Put your own game files in one folder. ROM ZIPs can stay zipped.</li>
+<li>Extract the kit, open a terminal in its folder and run:
+<pre><code># Windows
+py apply.py
+
+# Mac and Linux
+python3 apply.py</code></pre></li>
+<li>Choose <strong>Build or update</strong>, enter the folder with your game files and answer the questions.</li>
+<li>When it says Done, open the output folder it shows. <code>INSTALL.txt</code> there says what to copy.</li>
+</ol>
+<p>Building more than one game? <a href="../arcadepatches/">ArcadePatches</a> builds and updates them all from one menu.</p>
 <p>For MiSTer only, the separate MRA download can be used with your stock ROMs. The guided kit builds complete platform folders.</p><details><summary>Advanced command-line reference</summary><h2>How to apply</h2>
-<pre><code>unzip dstlk-ex-rc1-ips.zip -d vampj-patch
+<pre><code>unzip dstlk-ex-rc2-ips.zip -d vampj-patch
 cd vampj-patch
 python3 apply.py /path/to/vampj.zip --out-dir out</code></pre>
 <p>The script checks every file against the checksums below, applies the patches,
@@ -127,7 +134,7 @@ files. MAME's game menu won't start a set with patched ROMs, so start it from th
 game runs normally. To start it from a menu, use the HBMAME build.</p>
 <p><strong>HBMAME.</strong> Put the zip from <code>out/hbmame/</code> in HBMAME's
 <code>roms/</code> folder together with <code>qsound.zip</code>; it holds the complete set. It loads with no checksum
-warnings. The <a href="https://github.com/Robbbert/hbmame">HBMAME</a> set definition (<code>dstlkex</code> and <code>dstlkexj</code>) is generated with the edition; an upstream submission is pending, so for now you add it to your own HBMAME build.</p>
+warnings. This edition's builds are official <a href="https://github.com/Robbbert/hbmame">HBMAME</a> sets, <code>dstlkex</code> and <code>dstlkexj</code>, so full HBMAME collections may already carry them.</p>
 <p><strong>FBNeo.</strong> The kit produces the sets <code>dstlkex</code>, <code>dstlkexj</code>.
 Put the ZIPs from <code>out/fbneo/</code> in your FBNeo ROM folder, keeping their ZIP and ROM filenames.
 These contain the complete game ROMs. Use an FBNeo version with definitions matching this game release.
@@ -178,14 +185,14 @@ The MiSTer-only download holds the same MRAs, ready to copy.</p>
 <p><code>vamj.03a</code> (512 KB, original CRC32 <code>f55d3722</code>) differs per build:</p>
 <table>
 <tr><th>Build</th><th>Patched CRC32</th></tr>
-<tr><td>USA (English)</td><td class="mono">4632ccd9</td></tr>
-<tr><td>Japan (Japanese)</td><td class="mono">390fc7b4</td></tr>
+<tr><td>USA (English)</td><td class="mono">24f95fc3</td></tr>
+<tr><td>Japan (Japanese)</td><td class="mono">a5ca9907</td></tr>
 </table>
 <p><code>vamj.04b</code> (512 KB, original CRC32 <code>4d9c43c4</code>) differs per build:</p>
 <table>
 <tr><th>Build</th><th>Patched CRC32</th></tr>
-<tr><td>USA (English)</td><td class="mono">02ff804f</td></tr>
-<tr><td>Japan (Japanese)</td><td class="mono">88689ec0</td></tr>
+<tr><td>USA (English)</td><td class="mono">413deabe</td></tr>
+<tr><td>Japan (Japanese)</td><td class="mono">cbaaf431</td></tr>
 </table>
 <p><code>vamj.09a</code> (512 KB, original CRC32 <code>fc0a4aac</code>) differs per build:</p>
 <table>
@@ -196,12 +203,18 @@ The MiSTer-only download holds the same MRAs, ready to copy.</p>
 <p><code>vamj.10a</code> (512 KB, original CRC32 <code>9270c26b</code>) differs per build:</p>
 <table>
 <tr><th>Build</th><th>Patched CRC32</th></tr>
-<tr><td>USA (English)</td><td class="mono">74d3dcc8</td></tr>
-<tr><td>Japan (Japanese)</td><td class="mono">69246ff0</td></tr>
+<tr><td>USA (English)</td><td class="mono">e3ff152a</td></tr>
+<tr><td>Japan (Japanese)</td><td class="mono">fe08a612</td></tr>
 </table></details>
 <h3>Darksoft CPS-2</h3>
 <p>The kit can build Darksoft CPS-2 flash files. Build them with <code>--platform darksoft --out-dir out</code>, then copy the selected game folder from <code>out/darksoft/games/</code> to the card's <code>games/</code> folder. Keep its flash files, key and NAME together. Follow the kit readme for build choices.</p>
 <h2 id="history">Release history</h2>
+<h3>rc2 (2026-12-27)</h3><ul>
+<li>TURBO SPEED in Console mode now runs from slowest to fastest. In RC1 the first setting was the fastest. If you saved a speed in RC1, check it in Options.</li>
+<li>Training now refills the entire Special gauge after a super when set to Full.</li>
+<li>Several Night Warriors colors now have matching special effects, including Demitri’s Chaos Flare and Demon Cradle.</li>
+<li>The EX logo now stays on the title screen after you insert a coin in Arcade mode.</li>
+</ul>
 <h3>rc1 (2026-12-04)</h3><ul>
 <li>Added full Console mode with Arcade, Versus, Training, and Options. Versus supports human and CPU opponents, stage selection, handicaps, and match records. Training has a configurable dummy, gauges, and quick restart.</li>
 <li>Made Huitzil and Pyron playable in all modes, including complete Arcade endings with their Vampire Hunter themes.</li>
@@ -220,7 +233,7 @@ The MiSTer-only download holds the same MRAs, ready to copy.</p>
     <p>These are free, unofficial fan patches. This site is not affiliated with or endorsed
     by Capcom. All game titles, characters, and artwork remain the property of their
     respective owners. No ROMs or other copyrighted game data are hosted here.</p>
-    <p><a href="../about/">About</a> · <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Support forum</a> · <a href="https://x.com/ArcadePatches">@ArcadePatches on X</a> · <a href="../legal.html">Legal &amp; disclaimers</a></p>
+    <p><a href="../how-to-build/">How to build</a> · <a href="../about/">About</a> · <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Support forum</a> · <a href="https://x.com/ArcadePatches">@ArcadePatches on X</a> · <a href="../legal.html">Legal &amp; disclaimers</a></p>
   </div>
 </footer>
 </body>
