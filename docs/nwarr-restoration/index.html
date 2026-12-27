@@ -32,7 +32,7 @@
 <link rel="icon" href="../favicon.png" type="image/png" sizes="64x64">
 <link rel="alternate icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../style.css?v=3c47e56187">
+<link rel="stylesheet" href="../style.css?v=51221ef952">
 </head>
 <body>
 <header class="site">
@@ -42,15 +42,15 @@
       <span><span class="home">Arcade Patches</span>
       <span class="tagline">Translations, restorations and arranged soundtracks for classic arcade games.</span></span>
     </a>
-    <nav><a href="../tools/">Tools</a><a href="../about/">About</a><a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Forum</a><a href="https://x.com/ArcadePatches">X</a></nav>
+    <nav><a href="../how-to-build/">How to build</a><a href="../tools/">Tools</a><a href="../about/">About</a><a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Forum</a><a href="https://x.com/ArcadePatches">X</a></nav>
   </div>
 </header>
 <main>
 <a class="back" href="../">&larr; All patches</a>
 <h1>Night Warriors: Darkstalkers&#x27; Revenge</h1>
 <p class="subtitle">English restoration</p>
-<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc2</span><span class="badge plain">Capcom CPS-2</span></div>
-<dl class="meta"><dt>Game</dt><dd>Vampire Hunter: Darkstalkers&#x27; Revenge (Japan 950316)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>MAME set</dt><dd>vhuntj</dd><dt>Version</dt><dd>rc2</dd><dt>Updated</dt><dd>2026-12-01</dd></dl>
+<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc3</span><span class="badge plain">Capcom CPS-2</span></div>
+<dl class="meta"><dt>Game</dt><dd>Vampire Hunter: Darkstalkers&#x27; Revenge (Japan 950316)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>MAME set</dt><dd>vhuntj</dd><dt>Version</dt><dd>rc3</dd><dt>Updated</dt><dd>2026-12-27</dd></dl>
 <h2>Screenshots</h2>
 <figure class="shot single"><img src="../img/nwarr-restoration/title.png?v=b8878b9296" alt="Title screen."><figcaption>Title screen.</figcaption></figure>
 <figure class="shot single"><img src="../img/nwarr-restoration/00_single.png?v=01b37f5aa7" alt="Morrigan&#x27;s epilogue, one of the 14 that every export version skipped."><figcaption>Morrigan&#x27;s epilogue, one of the 14 that every export version skipped.</figcaption></figure>
@@ -78,35 +78,42 @@ please <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">
 
 <div class="download">
   <div class="kind">Patch kit for MAME, HBMAME, FBNeo, MiSTer and original hardware</div>
-  <div class="file"><a href="../downloads/nwarr-restoration-rc2-ips.zip?v=d9b1b423c2">nwarr-restoration-rc2-ips.zip</a>
-  (236 KB)</div>
-  <div class="hash">SHA-256: d9b1b423c268f5f757ee7b49609c458951bb2330d6f813b30781078cc1d184c5</div>
+  <div class="file"><a href="../downloads/nwarr-restoration-rc3-ips.zip?v=6d58597d47">nwarr-restoration-rc3-ips.zip</a>
+  (275 KB)</div>
+  <div class="hash">SHA-256: 6d58597d471d1d94e21f1f729e15fa538e753aeda69f1241de8bf08cf36c2ee8</div>
 </div>
 <div class="download">
   <div class="kind">MiSTer MRA only</div>
-  <div class="file"><a href="../downloads/nwarr-restoration-rc2-mra.zip?v=4e1cca92fb">nwarr-restoration-rc2-mra.zip</a>
-  (57 KB)</div>
-  <div class="hash">SHA-256: 4e1cca92fb87b6062472270b85dee773eaa857f3a1550c505137e0a101b409d6</div>
+  <div class="file"><a href="../downloads/nwarr-restoration-rc3-mra.zip?v=e04281005b">nwarr-restoration-rc3-mra.zip</a>
+  (62 KB)</div>
+  <div class="hash">SHA-256: e04281005b8e76ec361da55b8118f48cda55f15a77def9cefc6781ed49819966</div>
 </div>
 <p>You need your own dump of <strong>Vampire Hunter: Darkstalkers&#x27; Revenge (Japan 950316)</strong> as the MAME
 set <code>vhuntj.zip</code>.
 Each zip includes a <code>readme.txt</code> with full instructions.</p>
 <h2>Build or update</h2>
-<p>Extract the kit, open a terminal in its folder, and run:</p>
-<pre><code>python3 apply.py</code></pre>
-<p>On Windows, use <code>py -3.13 apply.py</code>. Choose <strong>Build or update</strong>,
-then select your media folders and available outputs. Your media can stay where it is.
-The kit remembers your choices and prepares required helpers and Python packages
-privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
-for the files to copy. Run the same command again to update.</p>
+<p>New to this? <a href="../how-to-build/">How to build a kit</a> goes through every step with pictures.</p>
+<ol>
+<li>You need Python 3.12 or newer from <a href="https://www.python.org/downloads/">python.org</a>.</li>
+<li>Put your own game files in one folder. ROM ZIPs can stay zipped.</li>
+<li>Extract the kit, open a terminal in its folder and run:
+<pre><code># Windows
+py apply.py
+
+# Mac and Linux
+python3 apply.py</code></pre></li>
+<li>Choose <strong>Build or update</strong>, enter the folder with your game files and answer the questions.</li>
+<li>When it says Done, open the output folder it shows. <code>INSTALL.txt</code> there says what to copy.</li>
+</ol>
+<p>Building more than one game? <a href="../arcadepatches/">ArcadePatches</a> builds and updates them all from one menu.</p>
 <p>For MiSTer only, the separate MRA download can be used with your stock ROMs. The guided kit builds complete platform folders.</p><details><summary>Advanced command-line reference</summary><h2>How to apply</h2>
-<pre><code>unzip nwarr-restoration-rc2-ips.zip -d vhuntj-patch
+<pre><code>unzip nwarr-restoration-rc3-ips.zip -d vhuntj-patch
 cd vhuntj-patch
 python3 apply.py /path/to/vhuntj.zip --out-dir out</code></pre>
 <p>The script checks every file against the checksums below, applies the patches,
 checks the result, and writes the files for every platform in one go:</p>
 <pre><code>out/mame/vhuntj.zip
-out/hbmame/nwarrru.zip
+out/hbmame/nwarrre.zip
 out/fbneo/nwarrre.zip
 out/mister/_Arcade/_Arcade Patches/_Restorations/Night Warriors Darkstalkers&#x27; Revenge (USA) [English Restoration].mra</code></pre>
 <p><strong>MAME and original hardware.</strong> Put the zip from <code>out/mame/</code> ahead of the
@@ -116,7 +123,7 @@ files. MAME's game menu won't start a set with patched ROMs, so start it from th
 game runs normally. To start it from a menu, use the HBMAME build.</p>
 <p><strong>HBMAME.</strong> Put the zip from <code>out/hbmame/</code> in HBMAME's
 <code>roms/</code> folder together with <code>qsound.zip</code>; it holds the complete set. It loads with no checksum
-warnings. This restoration is an official <a href="https://github.com/Robbbert/hbmame">HBMAME</a> set, <code>nwarrru</code> (<a href="https://github.com/Robbbert/hbmame/pull/56">merged upstream</a>), so full HBMAME collections may already carry it.</p>
+warnings. This restoration is an official <a href="https://github.com/Robbbert/hbmame">HBMAME</a> set, <code>nwarrre</code> (<a href="https://github.com/Robbbert/hbmame/pull/56">merged upstream</a>), so full HBMAME collections may already carry it.</p>
 <p><strong>FBNeo.</strong> The kit produces the sets <code>nwarrre</code>.
 Put the ZIPs from <code>out/fbneo/</code> in your FBNeo ROM folder, keeping their ZIP and ROM filenames.
 These contain the complete game ROMs. Use an FBNeo version with definitions matching this game release.
@@ -139,15 +146,18 @@ The MiSTer-only download holds the same MRAs, ready to copy.</p>
 <tr><td class="mono">vph.18m</td><td>4.0 MB</td><td class="mono">64498eed</td><td class="mono">0fad6420</td></tr>
 <tr><td class="mono">vph.19m</td><td>4.0 MB</td><td class="mono">9ff60250</td><td class="mono">d3789851</td></tr>
 <tr><td class="mono">vph.20m</td><td>4.0 MB</td><td class="mono">17f2433f</td><td class="mono">05bd7f57</td></tr>
-<tr><td class="mono">vphj.03f</td><td>512 KB</td><td class="mono">3de2e333</td><td class="mono">6b0dc5c2</td></tr>
+<tr><td class="mono">vphj.03f</td><td>512 KB</td><td class="mono">3de2e333</td><td class="mono">5403b5ba</td></tr>
 <tr><td class="mono">vphj.04c</td><td>512 KB</td><td class="mono">c95cf304</td><td class="mono">949779aa</td></tr>
 <tr><td class="mono">vphj.05d</td><td>512 KB</td><td class="mono">50de5ddd</td><td class="mono">ca91a84e</td></tr>
 <tr><td class="mono">vphj.09b</td><td>512 KB</td><td class="mono">823d6d99</td><td class="mono">d39f8352</td></tr>
-<tr><td class="mono">vphj.10b</td><td>512 KB</td><td class="mono">32c7d8f0</td><td class="mono">36e38766</td></tr>
+<tr><td class="mono">vphj.10b</td><td>512 KB</td><td class="mono">32c7d8f0</td><td class="mono">36a9ed52</td></tr>
 </table></details>
 <h3>Darksoft CPS-2</h3>
 <p>The kit can build Darksoft CPS-2 flash files. Build them with <code>--platform darksoft --out-dir out</code>, then copy the selected game folder from <code>out/darksoft/games/</code> to the card's <code>games/</code> folder. Keep its flash files, key and NAME together. Follow the kit readme for build choices.</p>
 <h2 id="history">Release history</h2>
+<h3>rc3 (2026-12-27)</h3><ul>
+<li>The scrolling epilogues now use natural letter spacing, keeping words together through all 14 endings.</li>
+</ul>
 <h3>rc2 (2026-12-01)</h3><ul>
 <li>Ending text and win quotes use the large arcade lettering with natural letter spacing. Ending pages need fewer, tidier lines and sit centered under each picture.</li>
 <li>Lei-Lei&#x27;s ending is easier to read: her text moves into the clear space above the artwork, with a shadow where it has to cross the art.</li>
@@ -159,7 +169,7 @@ The MiSTer-only download holds the same MRAs, ready to copy.</p>
 </ul>
 <h2>Related projects</h2><ul><li><a href="../dstlk-restoration/">Darkstalkers: The Night Warriors</a>, the first game, restored in English the same way</li><li><a href="../vsav-restoration/">Vampire Savior</a>, the third game, restored in English the same way</li><li><a href="../vhunt2-english/">Night Warriors 2</a>, the Japan-only follow-up, translated into English</li></ul>
 <h2>Notes</h2><ul class="notes">
-<li>MAME shows checksum warnings for the patched files. That’s expected; the game plays normally. HBMAME with the nwarrru set definition loads it without them.</li>
+<li>MAME shows checksum warnings for the patched files. That’s expected; the game plays normally. HBMAME with the nwarrre set definition loads it without them.</li>
 <li>Fan work, unaffiliated with Capcom. The patch contains no ROM data; you need your own dump of the Japanese set.</li>
 </ul>
 </main>
@@ -168,7 +178,7 @@ The MiSTer-only download holds the same MRAs, ready to copy.</p>
     <p>These are free, unofficial fan patches. This site is not affiliated with or endorsed
     by Capcom. All game titles, characters, and artwork remain the property of their
     respective owners. No ROMs or other copyrighted game data are hosted here.</p>
-    <p><a href="../about/">About</a> · <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Support forum</a> · <a href="https://x.com/ArcadePatches">@ArcadePatches on X</a> · <a href="../legal.html">Legal &amp; disclaimers</a></p>
+    <p><a href="../how-to-build/">How to build</a> · <a href="../about/">About</a> · <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Support forum</a> · <a href="https://x.com/ArcadePatches">@ArcadePatches on X</a> · <a href="../legal.html">Legal &amp; disclaimers</a></p>
   </div>
 </footer>
 </body>
