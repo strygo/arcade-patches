@@ -32,7 +32,7 @@
 <link rel="icon" href="../favicon.png" type="image/png" sizes="64x64">
 <link rel="alternate icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../style.css?v=3c47e56187">
+<link rel="stylesheet" href="../style.css?v=51221ef952">
 </head>
 <body>
 <header class="site">
@@ -42,22 +42,22 @@
       <span><span class="home">Arcade Patches</span>
       <span class="tagline">Translations, restorations and arranged soundtracks for classic arcade games.</span></span>
     </a>
-    <nav><a href="../tools/">Tools</a><a href="../about/">About</a><a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Forum</a><a href="https://x.com/ArcadePatches">X</a></nav>
+    <nav><a href="../how-to-build/">How to build</a><a href="../tools/">Tools</a><a href="../about/">About</a><a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Forum</a><a href="https://x.com/ArcadePatches">X</a></nav>
   </div>
 </header>
 <main>
 <a class="back" href="../">&larr; All patches</a>
 <h1>Street Fighter Alpha 3 MAX (CPS-2)</h1>
 <p class="subtitle">Arcade backport</p>
-<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc4</span><span class="badge plain">Capcom CPS-2 with the CPS+ core</span></div>
-<dl class="meta"><dt>Game</dt><dd>Street Fighter Alpha 3 MAX / Zero 3 Double Upper</dd><dt>Hardware</dt><dd>Capcom CPS-2 with the CPS+ core</dd><dt>MAME set</dt><dd>sfa3max / sfz3dup</dd><dt>Version</dt><dd>rc4</dd><dt>Updated</dt><dd>2026-12-20</dd></dl>
+<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc5</span><span class="badge plain">Capcom CPS-2 with the CPS+ core</span></div>
+<dl class="meta"><dt>Game</dt><dd>Street Fighter Alpha 3 MAX / Zero 3 Double Upper</dd><dt>Hardware</dt><dd>Capcom CPS-2 with the CPS+ core</dd><dt>MAME set</dt><dd>sfa3max / sfz3dup</dd><dt>Version</dt><dd>rc5</dd><dt>Updated</dt><dd>2026-12-27</dd></dl>
 <h2>Screenshots</h2>
 <figure class="shot"><div class="pair"><div><p class="label">Japan</p><img src="../img/sfa3-double-upper-cps2/00_before.png?v=9e465efc50" alt="Japan: The Japanese and USA title screens."></div><div><p class="label">USA</p><img src="../img/sfa3-double-upper-cps2/00_after.png?v=0de47dea72" alt="USA: The Japanese and USA title screens."></div></div><figcaption>The Japanese and USA title screens.</figcaption></figure>
 <figure class="shot single"><img src="../img/sfa3-double-upper-cps2/01_single.png?v=670ff8da4a" alt="Eagle, Maki, Yun and Ingrid join the Upper roster."><figcaption>Eagle, Maki, Yun and Ingrid join the Upper roster.</figcaption></figure>
 <figure class="shot single"><img src="../img/sfa3-double-upper-cps2/02_single.png?v=54a2620bea" alt="Ingrid’s super against Zangief."><figcaption>Ingrid’s super against Zangief.</figcaption></figure>
 <figure class="shot single"><img src="../img/sfa3-double-upper-cps2/03_single.png?v=edd91c9dac" alt="Eagle against Rose."><figcaption>Eagle against Rose.</figcaption></figure>
 <h2>About this patch</h2>
-<div class="requirements"><p>Reconstruction requires your own Alpha 3 / Zero 3 arcade ROMs, the USA Alpha Anthology and Japanese Zero Fighter’s Generation PS2 disc images, the Zero 3 Upper NAOMI GD-ROM and PIC, and the Alpha 3 MAX (USA) or Zero 3 Double Upper (Japan) PSP disc image for each version you build. MiSTer play requires the CPS+ core and 128 MB SDRAM.</p></div>
+<div class="requirements"><p>Reconstruction requires your own Alpha 3 / Zero 3 arcade ROMs, the Zero 3 Upper NAOMI GD-ROM and PIC, and two disc images for each version you build: Alpha Anthology (PS2) and Alpha 3 MAX (PSP) for the USA version, or Zero: Fighter’s Generation (PS2) and Zero 3 Double Upper (PSP) for the Japan version. MiSTer play requires the CPS+ core and 128 MB SDRAM.</p></div>
 <p>Street Fighter Alpha 3 MAX comes to CPS-2 as an arcade game, built on Street Fighter Alpha 3 Upper (CPS-2). Eagle, Maki, Yun and Ingrid join Upper’s roster with their own select cells, story scenes, endings and attract appearances.</p>
 <p>The USA build is Street Fighter Alpha 3 MAX in English. The Japan build is Street Fighter Zero 3 Double Upper and keeps Japanese text and names.</p>
 <p>This version includes Arcade mode and its two-player challenge. World Tour and the other console modes are not included.</p>
@@ -75,29 +75,49 @@
 
 <div class="download">
   <div class="kind">Reconstruction kit, rebuilds from your own disc + romset</div>
-  <div class="file"><a href="../downloads/sfa3-double-upper-cps2-rc4-kit.zip?v=732d4ae0fc">sfa3-double-upper-cps2-rc4-kit.zip</a>
-  (15.0 MB)</div>
-  <div class="hash">SHA-256: 732d4ae0fc2b08f4b81b0bffe11c2044778d760ebe73ac7a14952a4b69968bd9</div>
+  <div class="file"><a href="../downloads/sfa3-double-upper-cps2-rc5-kit.zip?v=55fd24951a">sfa3-double-upper-cps2-rc5-kit.zip</a>
+  (15.3 MB)</div>
+  <div class="hash">SHA-256: 55fd24951ae21eadf2c96c790dcedfc46626d6b3c8cfb71a422e8989f6f4b663</div>
 </div>
 <p>The kit is our reconstruction code and a short list of byte patches.
 Everything else is rebuilt on your machine from files you already own.</p>
 <h3>What you supply</h3>
-<ul><li>Your own arcade ROM sets sfa3, sfa3u, sfz3j and qsound in canonical MAME format.</li><li>Your own USA Street Fighter Alpha Anthology and Japanese Street Fighter Zero: Fighter’s Generation PS2 disc images.</li><li>Your own Street Fighter Zero 3 Upper NAOMI GD-ROM CHD and sfz3ugd.zip PIC archive.</li><li>Your own USA Street Fighter Alpha 3 MAX PSP disc image for the USA version, and your own Japanese Street Fighter Zero 3 Double Upper PSP disc image for the Japan version.</li><li>The Arcade Patches builder app prepares Python and its dependencies. To build by hand, use Python 3.12 or 3.13 with NumPy 2.2.6 and chdman.</li></ul>
+<ul><li>Your own arcade ROM sets sfa3, sfz3j and qsound in canonical MAME format.</li><li>Your own PS2 disc image for each version you build: Street Fighter Alpha Anthology (USA) for the USA version, Street Fighter Zero: Fighter’s Generation (Japan) for the Japan version.</li><li>Your own Street Fighter Zero 3 Upper NAOMI GD-ROM CHD and sfz3ugd.zip PIC archive.</li><li>Your own USA Street Fighter Alpha 3 MAX PSP disc image for the USA version, and your own Japanese Street Fighter Zero 3 Double Upper PSP disc image for the Japan version.</li><li>Python 3.12 or newer. The kit prepares everything else it needs.</li></ul>
 <h2>Build or update</h2>
-<p>Extract the kit, open a terminal in its folder, and run:</p>
-<pre><code>python3 apply.py</code></pre>
-<p>On Windows, use <code>py -3.13 apply.py</code>. Choose <strong>Build or update</strong>,
-then select your media folders and available outputs. Your media can stay where it is.
-The kit remembers your choices and prepares required helpers and Python packages
-privately on supported systems. Read <code>INSTALL.txt</code> in the completed output
-for the files to copy. Run the same command again to update.</p>
+<p>New to this? <a href="../how-to-build/">How to build a kit</a> goes through every step with pictures.</p>
+<ol>
+<li>You need Python 3.12 or newer from <a href="https://www.python.org/downloads/">python.org</a>.</li>
+<li>Put your own game files in one folder. ROM ZIPs can stay zipped.</li>
+<li>Extract the kit, open a terminal in its folder and run:
+<pre><code># Windows
+py apply.py
+
+# Mac and Linux
+python3 apply.py</code></pre></li>
+<li>Choose <strong>Build or update</strong>, enter the folder with your game files and answer the questions.</li>
+<li>When it says Done, open the output folder it shows. <code>INSTALL.txt</code> there says what to copy.</li>
+</ol>
+<p>Building more than one game? <a href="../arcadepatches/">ArcadePatches</a> builds and updates them all from one menu.</p>
 <details><summary>Advanced command-line reference</summary><h2>How to build</h2>
-<pre><code>unzip sfa3-double-upper-cps2-rc4-kit.zip -d sfa3-double-upper-cps2
+<pre><code>unzip sfa3-double-upper-cps2-rc5-kit.zip -d sfa3-double-upper-cps2
 cd sfa3-double-upper-cps2
 python3 apply.py --rompath /path/to/roms --ps2-us /path/to/us.chd --ps2-jp /path/to/jp.chd --naomi-chd /path/to/gdl-0002.chd --naomi-pic /path/to/sfz3ugd.zip --psp-us /path/to/max-us.iso --psp-jp /path/to/double-upper-jp.iso --chdman /path/to/chdman --work /external/fresh-work --out-dir /external/fresh-output</code></pre>
 </details>
 
 <h2 id="history">Release history</h2>
+<h3>rc5 (2026-12-27)</h3><ul>
+<li>Akuma’s Demon Flip slide shows its hit spark and plays its hit sound again.</li>
+<li>Ingrid has her kick throw again. Her and Yun’s air throws use the kick buttons, as on the PSP.</li>
+<li>Fixed endings flashing broken backgrounds or wrong colors between scenes and around the final picture. Vega’s was the most visible.</li>
+<li>In Survival, your next opponent’s life bar now starts full instead of as short as yours.</li>
+<li>In Dramatic Battle, Ingrid no longer changes her opponent’s colors. Her legs no longer turn yellow in her afterimages.</li>
+<li>With both players on Ingrid at character select, the other fighters’ faces no longer disappear.</li>
+<li>The attract intro now matches the PSP version: every fighter and portrait stands in the right place, Fei Long’s kick has its flame, the panels and afterimages have the right colors, and the Earth behind SHOW NO MERCY is no longer torn into streaks.</li>
+<li>The ISM labels beside the super meters have a dark border and shading, and the plates behind the meter text fade.</li>
+<li>Scores and win counts use the PSP version’s blue lettering. Survival’s SURVIVAL MODE and STAGE text matches the PSP’s.</li>
+<li>The USA version’s ending staff title now reads STREET FIGHTER ALPHA3 MAX STAFF in full.</li>
+<li>Known limitation: both life bars stay yellow in Dramatic Battle. With three fighters on screen, the arcade hardware has no colors left for them.</li>
+</ul>
 <h3>rc4 (2026-12-20)</h3><ul>
 <li>When the CPU wins a round, its whole win pose and quote now play before the next round starts, as on the PSP.</li>
 <li>Fixed T. Hawk, Guile, Fei Long and Dee Jay showing a jump animation instead of turning around after jumping over an opponent.</li>
@@ -146,7 +166,7 @@ python3 apply.py --rompath /path/to/roms --ps2-us /path/to/us.chd --ps2-jp /path
     <p>These are free, unofficial fan patches. This site is not affiliated with or endorsed
     by Capcom. All game titles, characters, and artwork remain the property of their
     respective owners. No ROMs or other copyrighted game data are hosted here.</p>
-    <p><a href="../about/">About</a> · <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Support forum</a> · <a href="https://x.com/ArcadePatches">@ArcadePatches on X</a> · <a href="../legal.html">Legal &amp; disclaimers</a></p>
+    <p><a href="../how-to-build/">How to build</a> · <a href="../about/">About</a> · <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Support forum</a> · <a href="https://x.com/ArcadePatches">@ArcadePatches on X</a> · <a href="../legal.html">Legal &amp; disclaimers</a></p>
   </div>
 </footer>
 </body>
