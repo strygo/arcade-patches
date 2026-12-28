@@ -32,7 +32,7 @@
 <link rel="icon" href="../favicon.png" type="image/png" sizes="64x64">
 <link rel="alternate icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../style.css?v=51221ef952">
+<link rel="stylesheet" href="../style.css?v=27a7caf157">
 </head>
 <body>
 <header class="site">
@@ -42,7 +42,7 @@
       <span><span class="home">Arcade Patches</span>
       <span class="tagline">Translations, restorations and arranged soundtracks for classic arcade games.</span></span>
     </a>
-    <nav><a href="../how-to-build/">How to build</a><a href="../tools/">Tools</a><a href="../about/">About</a><a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Forum</a><a href="https://x.com/ArcadePatches">X</a></nav>
+    <nav><a href="../how-to-build/">How to build</a><a href="../arcadepatches/">Builder</a><a href="../about/">About</a><a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Forum</a><a href="https://x.com/ArcadePatches">X</a></nav>
   </div>
 </header>
 <main>
@@ -66,7 +66,7 @@
 <p>Zero all unused fields and flags. An invalid descriptor leaves native audio in control. A missing individual file leaves its slot empty without renumbering the others. Count through the highest occupied slot, including holes. Empty slots have a zero flag byte. Check the descriptor family against the running board. On MiSTer, only a valid descriptor bound to its image can enable the port or suppress sound writes.</p>
 <p>Example from Hyper Street Fighter II (USA), 3DO &amp; FM Towns. The first twelve bytes are 43 50 53 4D 20 03 02 00 24 00 29 00. The family is CPS-2. Menu keys 1 and 2 select recording IDs 0x24 and 0x29. If only FM Towns is installed, it remains key 2.</p>
 <h2 id="file">Recording file</h2>
-<p>A .cpk file starts with a 4 KiB CP2A header. Use the compact index for playback. The builder also writes trigger and track tables for authoring. A player can skip those tables and read only the header, index and requested audio pages.</p>
+<p>A .cpk file starts with a 4 KiB CP2A header. Use the compact index for playback. The soundtrack builder also writes trigger and track tables for authoring. A player can skip those tables and read only the header, index and requested audio pages.</p>
 <table class="compare"><thead><tr><th>Offset</th><th>Header fields</th></tr></thead><tbody><tr><th scope="row">0x000</th><td>ASCII CP2A, 16-bit format 1 or 2, 16-bit header length 4096.</td></tr><tr><th scope="row">0x060</th><td>32-bit trigger count. At 0x06C read the 64-bit data offset and at 0x07C the 64-bit file size.</td></tr><tr><th scope="row">0x08C</th><td>32-bit mailbox address. The protocol fields and control map follow.</td></tr><tr><th scope="row">0x128</th><td>16-bit crossfade window, 0 or 7200 source samples per channel. Format 2 has a dialect byte at 0x12A, 0 for QSound or 1 for the CPS-1 latch.</td></tr><tr><th scope="row">0x150</th><td>ASCII CPS3, then four bytes giving recording ID, companion flag, first index page I and first audio page A.</td></tr><tr><th scope="row">0x158</th><td>32-bit row count R followed by 32-bit file size. Both size fields must equal the actual length, below 256 MiB.</td></tr><tr><th scope="row">0x160</th><td>Up to eight CRC32 values, one per index page. Zero through 0x187 after the last entry. Stream type at 0x180 must be zero.</td></tr><tr><th scope="row">0x188</th><td>CRC32 of bytes 0x000–0x187.</td></tr><tr><th scope="row">0x200</th><td>ASCII CPMD, 16-bit version 3, 16-bit JSON length (1–1524), then CRC32 of bytes 0x20C–0xFFF.</td></tr><tr><th scope="row">0x20C</th><td>UTF-8 discovery JSON followed by zero padding to 0x800. The binary directory occupies the rest of the header.</td></tr></tbody></table>
 <p>Pages are 16,384 bytes numbered from zero at the start of the file. I is the data offset rounded up to a page boundary and divided by 16,384. Require I ≥ 1, 1 ≤ A − I ≤ 8 and at least one byte of audio. R is 1–4608, at most the trigger count and at most 256 on CPS-1.</p>
 <p>The index begins at I × 16,384. Store R consecutive 16-byte rows followed by a 32-bit CRC for each audio page from A onward. Zero-pad to the start of page A. Validate the index CRCs before accepting any row. Check audio pages when read, using only the actual bytes of the last page. For F file bytes there are ceil((F − A × 16384) / 16384) audio pages. Reject if 16 × R plus four bytes per audio page exceeds (A − I) × 16384, or if any index padding byte is nonzero. Audio CRC number j covers file page A + j, starting with j = 0.</p>
@@ -177,7 +177,7 @@
 <h2 id="source">Reference implementation</h2>
 <p>The MiSTer sources below are pinned to the CPS+ 2.0 core revision 42da1f4a. The command sequencer and the bus interface can be read independently of the audio decoder. For a software reader, the kit includes the Python launcher and pack checks in builder/pack/contract.py and the CP2A field definitions in builder/pack/format.py.</p>
 <ul><li><a href="https://github.com/strygo/jtcores/blob/42da1f4a03d992aa04be1db4ae55b786546330b7/modules/cpsplus/hdl/cps_launch20.sv">Launcher and image checks</a></li><li><a href="https://github.com/strygo/jtcores/blob/42da1f4a03d992aa04be1db4ae55b786546330b7/modules/cpsplus/hdl/cps_pack_admit.sv">Pack validation</a></li><li><a href="https://github.com/strygo/jtcores/blob/42da1f4a03d992aa04be1db4ae55b786546330b7/modules/cpsplus/hdl/cps_contract.sv">Command sequencing and replay</a></li><li><a href="https://github.com/strygo/jtcores/blob/42da1f4a03d992aa04be1db4ae55b786546330b7/modules/cpsplus/hdl/cps_audio1x.sv">68000 control port</a></li><li><a href="https://github.com/strygo/jtcores/blob/42da1f4a03d992aa04be1db4ae55b786546330b7/modules/cpsplus/hdl/cps_slot_player.sv">ADX playback and loop handling</a></li><li><a href="https://github.com/strygo/jtcores/tree/42da1f4a03d992aa04be1db4ae55b786546330b7/modules/cpsplus/hdl">Complete CPS+ hardware implementation</a></li></ul>
-<h2>Related projects</h2><ul><li><a href="../cps-plus/">CPS+ 2.0 kit</a>, the recording builder, MiSTer cores and launchers</li><li><a href="../cps2-plus/">CPS-2+ specification</a>, ROM maps, banks and image profiles</li></ul>
+<h2>Related projects</h2><ul><li><a href="../cps-plus/">CPS+ 2.0 kit</a>, the soundtrack builder, MiSTer cores and launchers</li><li><a href="../cps2-plus/">CPS-2+ specification</a>, ROM maps, banks and image profiles</li></ul>
 </main>
 <footer class="site">
   <div class="inner">

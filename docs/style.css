@@ -329,6 +329,12 @@ ul.highlights li {
   font-size: 0.93rem;
 }
 
+/* comparison tables that stand together: the same columns in each */
+.table-scroll { overflow-x: auto; }
+table.compare.even { table-layout: fixed; min-width: 830px; }
+table.compare.even th:first-child { width: 28%; }
+table.compare.even th, table.compare.even td { vertical-align: top; }
+
 /* project page coverage table: one row group per arcade game */
 table.coverage th[scope="rowgroup"] {
   color: var(--text); font-weight: 600; vertical-align: top;

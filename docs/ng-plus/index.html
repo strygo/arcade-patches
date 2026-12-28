@@ -32,7 +32,7 @@
 <link rel="icon" href="../favicon.png" type="image/png" sizes="64x64">
 <link rel="alternate icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../style.css?v=51221ef952">
+<link rel="stylesheet" href="../style.css?v=27a7caf157">
 </head>
 <body>
 <header class="site">
@@ -42,7 +42,7 @@
       <span><span class="home">Arcade Patches</span>
       <span class="tagline">Translations, restorations and arranged soundtracks for classic arcade games.</span></span>
     </a>
-    <nav><a href="../how-to-build/">How to build</a><a href="../tools/">Tools</a><a href="../about/">About</a><a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Forum</a><a href="https://x.com/ArcadePatches">X</a></nav>
+    <nav><a href="../how-to-build/">How to build</a><a href="../arcadepatches/">Builder</a><a href="../about/">About</a><a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">Forum</a><a href="https://x.com/ArcadePatches">X</a></nav>
   </div>
 </header>
 <main>
@@ -189,10 +189,10 @@
 <p>The kit builds one image per game from your cartridge ROMs, your Neo Geo CD rip and your Neo Geo BIOS set, and a launcher that starts it in the NG+ core. Each image is checked against a published hash.</p>
 <h2>FAQ</h2>
 <details class="faq"><summary>What do I need installed to build the images?</summary><p>Python 3.12 or newer. Run apply.py; it prepares NumPy, FFmpeg and the other tools it needs by itself.</p><p>Nothing is installed on the MiSTer itself. The kit is plain files copied to the SD card.</p></details>
-<details class="faq"><summary>What ROM and disc formats does the builder accept?</summary><p>For the cartridge: a MAME-named zip, a Darksoft folder or zip, or a .neo file. For the disc: its .cue sheet with the images beside it, a .zip holding them, or a .chd. The BIOS is neogeo.zip, or a folder with its files.</p></details>
+<details class="faq"><summary>What ROM and disc formats does the image builder accept?</summary><p>For the cartridge: a MAME-named zip, a Darksoft folder or zip, or a .neo file. For the disc: its .cue sheet with the images beside it, a .zip holding them, or a .chd. The BIOS is neogeo.zip, or a folder with its files.</p></details>
 <details class="faq"><summary>Does it change how the game plays?</summary><p>No. The game runs from its cartridge ROMs as it did in the arcade. Only the music source changes.</p></details>
 <details class="faq"><summary>Where do my settings and saves go?</summary><p>Each game keeps its own button map and settings, under its set name, and its saves go to saves/NG+ on the card.</p></details>
-<details class="faq"><summary>Is any of the music in the download?</summary><p>No. The kit holds tools, checksums and the core. The builder reads the music from your own disc.</p></details>
+<details class="faq"><summary>Is any of the music in the download?</summary><p>No. The kit holds tools, checksums and the core. The image builder reads the music from your own disc.</p></details>
 <details class="faq"><summary>Does every track on the CD play?</summary><p>Almost every one. NG+ plays a CD track when the cartridge game asks for that piece of music, so a track that no cartridge music command reaches never plays. Four games have several: The King of Fighters &#x27;95 (16 tracks), Breakers (9 short pieces), Samurai Shodown III (6) and Stakes Winner (5). If you know where the Neo Geo CD version plays one of them, please get in touch.</p></details>
 <h2 id="history">Release history</h2>
 <h3>1.1 (2026-10-09)</h3><ul>
