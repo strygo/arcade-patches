@@ -10,6 +10,7 @@
   ],
   "markup": true,
   "new_features": [
+    "Optional soundtracks work for HBMAME and FBNeo too, not only MiSTer. Add the disc to a ROM folder and ArcadePatches makes the soundtrack for every platform you chose.",
     "Updating only some of a game's regions no longer stops because the readme changed. If a file your other builds share has changed too, ArcadePatches updates those builds with it and tells you which ones. Reported by calil_bfr.",
     "Add or remove a ROM folder without typing the others again. Choose 2, then ROM folders: type a folder to add it, or -2 to remove folder 2. Suggested by calil_bfr.",
     "A soundtrack you don't have the disc for is now marked Optional, with what to add if you want it. The game is complete without it.",
@@ -238,5 +239,5 @@
   "slug": "arcadepatches",
   "summary": "Build and update your Arcade Patches collection from media you own. Choose your games, platforms and regions, then copy the completed folders to your setup.",
   "title": "ArcadePatches",
-  "version": "0.2.9"
+  "version": "0.2.10"
 }
