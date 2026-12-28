@@ -75,6 +75,11 @@
       "size": 283872,
       "url": "https://arcadepatches.com/downloads/archive/c80fd63506931bdf8fba6e2012f35dc100f09eaa2634d3dcf2e1c4a48ab12914/mshvsf-restoration-rc1-ips.zip"
     },
+    "mvsc-restoration-kit": {
+      "sha256": "984c06dbd32e7110b004895519689229fc4b272bcad2564cb43989711c2fe1d1",
+      "size": 254013,
+      "url": "https://arcadepatches.com/downloads/archive/984c06dbd32e7110b004895519689229fc4b272bcad2564cb43989711c2fe1d1/mvsc-restoration-rc1-ips.zip"
+    },
     "ng-plus-kit": {
       "sha256": "3cfea66c025a01cc6b8622f9e446194d26baf7dda3b9a0937025e13a19517cb6",
       "size": 1912458,
@@ -488,7 +493,7 @@
       "url": "https://arcadepatches.com/downloads/archive/5bfee8feaab9f71725c778d3962ae5d916816aceddc35a00cdd7e19b60ce9b17/xmvsf-restoration-rc1-ips.zip"
     }
   },
-  "generation": 478,
+  "generation": 479,
   "launcher": {
     "implementation": {
       "minimum_bootstrap": "0.2.0",
@@ -564,6 +569,10 @@
     "mshvsf-restoration": {
       "current": "mshvsf-restoration-rc1-r15",
       "title": "Marvel Super Heroes vs. Street Fighter"
+    },
+    "mvsc-restoration": {
+      "current": "mvsc-restoration-rc1-r1",
+      "title": "Marvel vs. Capcom \u00b7 English restoration"
     },
     "ng-plus": {
       "current": "ng-plus-1-1-r11",
@@ -843,6 +852,17 @@
       "game_version": "rc1",
       "kit": "mshvsf-restoration-kit",
       "kit_revision": 15
+    },
+    "mvsc-restoration-rc1-r1": {
+      "definition": {
+        "kind": "native-kit-v1",
+        "sha256": "cf169f9e77e27f3f3af7ac62d525b3c460b54ff3199f560563bac191e12c6afa",
+        "size": 38774,
+        "url": "https://arcadepatches.com/catalog/v1/definitions/cf169f9e77e27f3f3af7ac62d525b3c460b54ff3199f560563bac191e12c6afa.json"
+      },
+      "game_version": "rc1",
+      "kit": "mvsc-restoration-kit",
+      "kit_revision": 1
     },
     "ng-plus-1-1-r11": {
       "definition": {
@@ -1155,7 +1175,7 @@
   },
   "schema": 2,
   "signature": {
-    "ed25519": "2b123bd7fe27abcd208d7b8537300f0b29a662ed21b5577080160679108c839fd289b1e0b330387764f3e5bbdd30c2f7e1d82631e4bcbed616e693f5d8a9ed0a",
+    "ed25519": "9a1ca385b67dae994a04b5c5c5ab382b843a188af98c05e5e72421fdae587caca44099dfdea072cd96b6b02d2f999243ee342b53ece60b34b7eed2c3ab37c90f",
     "key": "7ecee7f5598ddd41"
   },
   "source_helpers": {

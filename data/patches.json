@@ -6760,6 +6760,88 @@
       "version": "rc2"
     },
     {
+      "artifact": {
+        "parents": [
+          "mvsc"
+        ]
+      },
+      "changes": [
+        "Sixteen English win quotes for every fighter, including lines that name the partner beside them.",
+        "Onslaught's dialogue, every ending and all seventeen Continue tips in English.",
+        "English fighter names, menus and announcer, with the Japanese game's fighting rules and difficulty."
+      ],
+      "date": "2026-12-28",
+      "description": [
+        "Marvel vs. Capcom: Clash of Super Heroes was written in Japanese first. This restoration puts the full Japanese script into English: every win quote, Onslaught's words before the final battle, each ending and the Continue tips.",
+        "Fighters use their English names, so Rockman is Mega Man on screen and in the announcer's calls. The fighting itself is the Japanese arcade game.",
+        "It runs on Darksoft CPS-2 hardware, on MiSTer, and in MAME. HBMAME and FBNeo outputs use the same game data.",
+        "This is a release candidate."
+      ],
+      "feedback": true,
+      "game": "Marvel vs. Capcom: Clash of Super Heroes (Japan 980123)",
+      "hardware": "Capcom CPS-2",
+      "hbmame": {
+        "complete": true,
+        "renames": {
+          "mvc.01": "mvc.01",
+          "mvc.02": "mvc.02",
+          "mvc.05a": "mvc.05a",
+          "mvc.06a": "mvc.06a",
+          "mvc.07": "mvc.07",
+          "mvc.08": "mvc.08",
+          "mvc.09": "mvc.09",
+          "mvc.10": "mvcre.10",
+          "mvc.11m": "mvc.11m",
+          "mvc.12m": "mvc.12m",
+          "mvc.13m": "mvcre.13m",
+          "mvc.14m": "mvc.14m",
+          "mvc.15m": "mvcre.15m",
+          "mvc.16m": "mvc.16m",
+          "mvc.17m": "mvcre.17m",
+          "mvc.18m": "mvc.18m",
+          "mvc.19m": "mvcre.19m",
+          "mvc.20m": "mvc.20m",
+          "mvcj.03a": "mvcre.03a",
+          "mvcj.04a": "mvcre.04a",
+          "mvscj.key": "mvscj.key"
+        },
+        "setname": "mvscre"
+      },
+      "mra": {
+        "category": "Fighting",
+        "catver": "Fighter / Versus",
+        "filename": "Marvel vs. Capcom - Clash of Super Heroes (USA) [Restoration].mra",
+        "mraauthor": "jotego,strygo",
+        "name": "Marvel vs. Capcom - Clash of Super Heroes (USA) [Restoration]",
+        "platform": "CPS-2",
+        "region": "USA",
+        "setname": "mvscre",
+        "zip_dir": "_Arcade/_Arcade Patches/_Restorations"
+      },
+      "notes": [
+        "Supply your own canonical Japan 980123 arcade ROMs (mvscj and its mvsc parent) and QSound firmware. No console disc is needed."
+      ],
+      "patch_kind": "English restoration patch",
+      "patch_noun": "restoration",
+      "release_history": [
+        {
+          "date": "2026-12-28",
+          "items": [
+            "First release candidate: the Japanese arcade game with its win quotes, dialogue, endings and tips in English."
+          ],
+          "version": "rc1"
+        }
+      ],
+      "section": "restorations",
+      "set": "mvscj",
+      "slug": "mvsc-restoration",
+      "status": "release-candidate",
+      "subtitle": "English restoration",
+      "summary": "The Japanese arcade game in English, with every win quote, ending and line of dialogue.",
+      "title": "Marvel vs. Capcom",
+      "version": "rc1"
+    },
+    {
       "artifact": null,
       "changes": [
         "The definitive Cyberbots: the arcade game with everything the Saturn and PlayStation versions added, in USA (English) and Japan versions.",

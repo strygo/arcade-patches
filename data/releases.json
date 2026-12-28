@@ -1294,6 +1294,56 @@
         }
       }
     },
+    "mvsc-restoration": {
+      "current": "rc1",
+      "versions": {
+        "rc1": {
+          "current_revision": 1,
+          "date": "2026-12-28",
+          "files": {
+            "ips": {
+              "archive": "archive/984c06dbd32e7110b004895519689229fc4b272bcad2564cb43989711c2fe1d1/mvsc-restoration-rc1-ips.zip",
+              "name": "mvsc-restoration-rc1-ips.zip",
+              "sha256": "984c06dbd32e7110b004895519689229fc4b272bcad2564cb43989711c2fe1d1",
+              "size": 254013
+            },
+            "mra": {
+              "archive": "archive/e539b12d0d52a4d0a7db71e9ff3d0993ff07ae484036e6b7d37da0757cafa776/mvsc-restoration-rc1-mra.zip",
+              "name": "mvsc-restoration-rc1-mra.zip",
+              "sha256": "e539b12d0d52a4d0a7db71e9ff3d0993ff07ae484036e6b7d37da0757cafa776",
+              "size": 43385
+            }
+          },
+          "kind": "rom",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-28",
+              "files": {
+                "ips": {
+                  "archive": "archive/984c06dbd32e7110b004895519689229fc4b272bcad2564cb43989711c2fe1d1/mvsc-restoration-rc1-ips.zip",
+                  "name": "mvsc-restoration-rc1-ips.zip",
+                  "sha256": "984c06dbd32e7110b004895519689229fc4b272bcad2564cb43989711c2fe1d1",
+                  "size": 254013
+                },
+                "mra": {
+                  "archive": "archive/e539b12d0d52a4d0a7db71e9ff3d0993ff07ae484036e6b7d37da0757cafa776/mvsc-restoration-rc1-mra.zip",
+                  "name": "mvsc-restoration-rc1-mra.zip",
+                  "sha256": "e539b12d0d52a4d0a7db71e9ff3d0993ff07ae484036e6b7d37da0757cafa776",
+                  "size": 43385
+                }
+              },
+              "kind": "rom"
+            }
+          }
+        }
+      }
+    },
     "ng-plus": {
       "current": "1.1",
       "versions": {
