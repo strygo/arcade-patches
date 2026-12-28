@@ -7188,7 +7188,7 @@
         "Soundtracks are leveled to the arcade music's own loudness, and a new Pack Volume setting (75, 100, 125 or 150 percent) adjusts them per game.",
         "Play Super Street Fighter II, Turbo and Hyper with the new Arrange (Ultra) recording. Build it from the Switch game. The 1.8 USF2 Remix pack cannot supply it.",
         "The new CPS-1, CPS-1.5 and CPS-2 cores require MiSTer Main 20261203 or later for soundtrack playback. Older versions of Main start the games without the soundtracks.",
-        "Alpha/Zero EX, Alpha/Zero 2 EX, Super Street Fighter II EX and Final Fight EX (CPS-2) now make their 2.0 soundtracks with their own kits. Keep the 1.8 MRAs and packs for Alpha 2 Gold/Dash, Grand Master Challenge and Final Fight EX (CPS-1). They work on the 2.0 cores."
+        "Alpha 2 Gold/Dash and Grand Master Challenge have 2.0 MRAs in this kit. Alpha/Zero EX, Alpha/Zero 2 EX, Super Street Fighter II EX and Final Fight EX (CPS-2) make their 2.0 soundtracks with their own kits. Final Fight EX (CPS-1) has no 2.0 version yet, so keep its 1.8 MRAs and packs. They work on the 2.0 cores."
       ],
       "coverage": [
         {
@@ -7372,6 +7372,25 @@
             }
           ],
           "sets": "sfa2u, sfz2j, sfz2a"
+        },
+        {
+          "also": "Street Fighter Alpha 2 Dash in Europe and Street Fighter Zero 2 Dash in Japan and Asia, from our backport",
+          "game": "Street Fighter Alpha 2 Gold",
+          "packs": [
+            {
+              "disc": "Street Fighter Zero 2\u2032 or SF Collection Disc 2",
+              "soundtrack": "Saturn extended arrange"
+            },
+            {
+              "disc": "Street Fighter Zero 2 / Alpha 2",
+              "soundtrack": "Saturn arrange"
+            },
+            {
+              "disc": "Street Fighter Alpha Anthology",
+              "soundtrack": "SNES soundtrack"
+            }
+          ],
+          "sets": "sfa2gl, sfa2ds, sfz2dsa, sfz2dsj"
         },
         {
           "game": "Street Fighter Zero 2 Alpha",
@@ -7561,6 +7580,57 @@
           "sets": "ssf2tu, ssf2ta, ssf2xj"
         },
         {
+          "also": "our English restoration of Super Street Fighter II X",
+          "game": "Super Street Fighter II Turbo: Grand Master Challenge",
+          "packs": [
+            {
+              "disc": "Hyper Street Fighter II: The Anniversary Edition",
+              "soundtrack": "Anniversary Edition arrange"
+            },
+            {
+              "disc": "Hyper Street Fighter II: The Anniversary Edition",
+              "soundtrack": "CPS-1 soundtrack"
+            },
+            {
+              "disc": "Super Street Fighter II Turbo HD Remix official soundtrack",
+              "soundtrack": "HD Remix"
+            },
+            {
+              "disc": "Super Street Fighter II",
+              "soundtrack": "X68000 MIDI soundtrack"
+            },
+            {
+              "disc": "Super Street Fighter II",
+              "soundtrack": "X68000 FM soundtrack"
+            },
+            {
+              "disc": "Super Street Fighter II Turbo (MS-DOS)",
+              "soundtrack": "MS-DOS FM soundtrack"
+            },
+            {
+              "disc": "Super Street Fighter II Turbo (MS-DOS)",
+              "soundtrack": "MS-DOS Sound Canvas soundtrack"
+            },
+            {
+              "disc": "Super Street Fighter II Turbo (MS-DOS)",
+              "soundtrack": "MS-DOS MT-32 soundtrack"
+            },
+            {
+              "disc": "Super Street Fighter II Turbo (MS-DOS)",
+              "soundtrack": "MS-DOS CD soundtrack"
+            },
+            {
+              "disc": "Super Street Fighter II Turbo (3DO)",
+              "soundtrack": "3DO soundtrack"
+            },
+            {
+              "disc": "Super Street Fighter II (FM Towns)",
+              "soundtrack": "FM Towns soundtrack"
+            }
+          ],
+          "sets": "ssf2tgmc"
+        },
+        {
           "also": "Area 88 in Japan",
           "game": "UN Squadron",
           "packs": [
@@ -7581,7 +7651,8 @@
       ],
       "download_notes": [
         "The download includes the MRAs, the three CPS+ cores, a link to their GPL-3.0 source and the soundtrack builder. It makes the soundtracks on your machine from discs, disks and albums you own, naming anything it skips for want of a disc. It writes out/mister/ for you, holding the cores, your soundtracks and the MRAs of the games they serve.",
-        "Alpha/Zero EX, Alpha/Zero 2 EX, Super Street Fighter II EX and Final Fight EX (CPS-2) make their 2.0 soundtracks with their own kits. Updates for Alpha 2 Gold/Dash, Grand Master Challenge and Final Fight EX (CPS-1) will come separately. Keep their 1.8 MRAs and packs for now.",
+        "The Alpha 2 Gold/Dash MRAs load the game its own kit builds, so install that first. Grand Master Challenge needs only your Super Street Fighter II X (ssf2xj) ROM set. These MRAs match the current release of each game, so if you install a newer release of the game, get the newest CPS+ kit too.",
+        "Alpha/Zero EX, Alpha/Zero 2 EX, Super Street Fighter II EX and Final Fight EX (CPS-2) make their 2.0 soundtracks with their own kits. Final Fight EX (CPS-1) has no 2.0 version yet. Keep its 1.8 MRAs and packs for now.",
         "Final Fight 30th Anniversary CPS2 Edition uses the conversion distributed by Arcade Offset, as its own ffightae_cps2 set.",
         "The Captain Commando MRAs change one instruction in the game, so the Stage 3 boss fight keeps its music when Yamato splits apart. Nothing else in the game differs."
       ],
@@ -7653,16 +7724,16 @@
         {
           "a": [
             "Not for most soundtracks. Run python3 apply.py --from-packs and point it at the folder holding your 1.8 packs (games/CPS+ on your SD card). It makes each 2.0 soundtrack from its pack and checks it, exactly as a disc build would. The exceptions are new or corrected recordings: build the Ultra soundtrack from the Switch game, and the Super Street Fighter II 3DO and FM Towns soundtracks from their discs.",
-            "The 2.0 MRAs have new names, so they sit beside your 1.8 MRAs, which keep working on the 2.0 cores. Copy out/mister/ to your card. Once you have your 2.0 soundtracks you may delete the 1.8 MRAs of the games this kit covers; keep games/CPS+ and the 1.8 MRAs for Alpha 2 Gold/Dash, Grand Master Challenge and Final Fight EX (CPS-1) until those games get 2.0 versions. For Alpha/Zero EX, Alpha/Zero 2 EX, Super Street Fighter II EX and Final Fight EX (CPS-2), build the new version with that game's own kit, then delete its 1.8 MRAs."
+            "The 2.0 MRAs have new names, so they sit beside your 1.8 MRAs, which keep working on the 2.0 cores. Copy out/mister/ to your card. Once you have your 2.0 soundtracks you may delete the 1.8 MRAs of the games this kit covers, including Alpha 2 Gold/Dash and Grand Master Challenge. Keep games/CPS+ and the 1.8 MRAs for Final Fight EX (CPS-1) until it gets a 2.0 version. For Alpha/Zero EX, Alpha/Zero 2 EX, Super Street Fighter II EX and Final Fight EX (CPS-2), build the new version with that game's own kit, then delete its 1.8 MRAs."
           ],
           "q": "I built the 1.8 packs. Do I need my discs again?"
         }
       ],
-      "featured_stats": "35 soundtracks \u00b7 63 MRAs \u00b7 3 cores \u00b7 every soundtrack built from sources you own",
+      "featured_stats": "35 soundtracks \u00b7 74 MRAs \u00b7 3 cores \u00b7 every soundtrack built from sources you own",
       "hardware": "MiSTer FPGA (CPS-1.0, CPS-1.5 and CPS-2 cores; MiSTer Main 20261203 or later)",
       "highlights": [
         "Switch music in the Soundtrack menu without reloading the game",
-        "35 soundtracks for 45 arcade sets, including the new Ultra Street Fighter II recording",
+        "35 soundtracks for 50 arcade sets, including the new Ultra Street Fighter II recording",
         "Already built the 1.8 packs? Most 2.0 soundtracks are made from them, no discs needed",
         "Build soundtracks from discs, disks and albums you own"
       ],
@@ -7776,7 +7847,7 @@
             "Soundtracks are leveled to the arcade music's own loudness, and a new Pack Volume setting (75, 100, 125 or 150 percent) adjusts them per game.",
             "Play Super Street Fighter II, Turbo and Hyper with the new Arrange (Ultra) recording. Build it from the Switch game. The 1.8 USF2 Remix pack cannot supply it.",
             "The new CPS-1, CPS-1.5 and CPS-2 cores require MiSTer Main 20261203 or later for soundtrack playback. Older versions of Main start the games without the soundtracks.",
-            "Alpha/Zero EX, Alpha/Zero 2 EX, Super Street Fighter II EX and Final Fight EX (CPS-2) now make their 2.0 soundtracks with their own kits. Keep the 1.8 MRAs and packs for Alpha 2 Gold/Dash, Grand Master Challenge and Final Fight EX (CPS-1). They work on the 2.0 cores."
+            "Alpha 2 Gold/Dash and Grand Master Challenge have 2.0 MRAs in this kit. Alpha/Zero EX, Alpha/Zero 2 EX, Super Street Fighter II EX and Final Fight EX (CPS-2) make their 2.0 soundtracks with their own kits. Final Fight EX (CPS-1) has no 2.0 version yet, so keep its 1.8 MRAs and packs. They work on the 2.0 cores."
           ],
           "version": "2.0"
         },
