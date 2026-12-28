@@ -7100,18 +7100,20 @@
     {
       "artifact": null,
       "changes": [
-        "Every fighter from the PlayStation game, with their moves, finishing moves and endings: Ultimate Mortal Kombat 3's cast plus Rayden, Baraka, Johnny Cage, Rain, Noob Saibot, Chameleon, and the classic Kano, Rayden, Jax and Kung Lao.",
+        "Three versions of Trilogy in one game: Hybrid combines the PlayStation and Nintendo 64 games, and the PlayStation and Nintendo 64 settings follow each game's own roster, moves and secrets. Choose with TRILOGY VERSION in the test menu's GAME ADJUSTMENTS.",
+        "Every fighter from the PlayStation game, with their moves, finishing moves and endings: Ultimate Mortal Kombat 3's cast plus Raiden, Baraka, Johnny Cage, Rain, Noob Saibot, Chameleon, and the classic Kano, Raiden, Jax and Kung Lao.",
         "Goro, Kintaro, Motaro and Shao Kahn are playable.",
-        "Khameleon and Ninja Sub-Zero from the Nintendo 64 version, with its added finishing moves. Khameleon appears the way Chameleon does, from Kitana, Jade or Mileena, and both are drawn see-through.",
+        "Khameleon and Ninja Sub-Zero from the Nintendo 64 version, with its added finishing moves.",
         "Brutalities, the PlayStation game's finishing combos.",
-        "The PlayStation game's selection screen, its stages and its Aggressor meter.",
+        "One-on-one, two-on-two, the Nintendo 64's three-on-three and the eight-player tournament.",
+        "The PlayStation game's selection screen, its stages and its Aggressor meter, and both games' Lost Treasures.",
         "Arcade art wherever the fighter or stage exists in an arcade Mortal Kombat; the arcade games' sound effects, voices and music.",
-        "The arcade game's coinage, attract mode, operator settings, two-on-two and eight-player tournament."
+        "The arcade game's coinage, attract mode and operator settings."
       ],
-      "date": "2026-12-20",
+      "date": "2026-12-28",
       "description": [
-        "Mortal Kombat Trilogy brings the PlayStation game's roster and content to the arcade. It runs on Ultimate Mortal Kombat 3's arcade engine, at the arcade game's speed and timing, as a new game for the Midway Wolf Unit.",
-        "Every PlayStation fighter is here with their moves, finishing moves, Brutalities and endings, along with the PlayStation game's selection screen, stages and Aggressor meter. Goro, Kintaro, Motaro and Shao Kahn are playable, and Khameleon and Ninja Sub-Zero from the Nintendo 64 version join the roster. Fighters and stages that first appeared in an arcade Mortal Kombat use their arcade art and sound.",
+        "Mortal Kombat Trilogy brings the home game's roster and content to the arcade. It runs on Ultimate Mortal Kombat 3's arcade engine, at the arcade game's speed and timing, as a new game for the Midway Wolf Unit.",
+        "Every PlayStation fighter is here with their moves, finishing moves, Brutalities and endings, along with the PlayStation game's selection screen, stages and Aggressor meter. Goro, Kintaro, Motaro and Shao Kahn are playable, and Khameleon and Ninja Sub-Zero from the Nintendo 64 version join the roster. One setting switches between this combined game, the PlayStation version and the Nintendo 64 version. Fighters and stages that first appeared in an arcade Mortal Kombat use their arcade art and sound.",
         "The arcade game's coinage, attract mode, operator settings, two-on-two and eight-player tournament are kept. The game runs on MiSTer with the included Wolf Unit+ core, and in HBMAME and FBNeo builds that include the mk3trlgy set. This is a release candidate."
       ],
       "game": "Mortal Kombat Trilogy",
@@ -7130,6 +7132,25 @@
       },
       "related": [],
       "release_history": [
+        {
+          "date": "2026-12-28",
+          "items": [
+            "Choose your Trilogy. The new TRILOGY VERSION setting, in the test menu's GAME ADJUSTMENTS, plays as Hybrid (the default, with both home games combined), PlayStation or Nintendo 64. Each changes the roster, moves, finishing moves, stages and secrets; the tables on this page compare them.",
+            "Restarts and freezes fixed: Ninja Sub-Zero's Ice Clone followed by his Ice Shower; Reptile's force ball against the computer; and losing to the computer's MK1 Raiden, MK1 Kano, MK2 Kung Lao or MK2 Jax. Baraka's blade spin in the corner and Shao Kahn's uppercut no longer leave a fighter stuck.",
+            "Three-on-three from the Nintendo 64 version, on a new four-box mode screen.",
+            "Two more stages, The Hidden Portal and The Star Bridge, with the Nintendo 64's secret fight against Khameleon.",
+            "The Lost Treasures grow from 12 to 32 in Hybrid, including Pong, the space shooter and the Nintendo 64's battles and demonstrations.",
+            "Rain and Noob Saibot's combos connect as they should, and Rain's orb no longer leaves an opponent hanging in the air. His roundhouse wraps around the screen and his lightning strikes the ground.",
+            "Baraka: blocked blade attacks in the corner push him back, so they no longer trap the opponent for good. His blade spark makes the opponent stumble in Hybrid and Nintendo 64, his blades have their missing sounds, and he falls in his own poses. Kung Lao's teleport combos connect on him.",
+            "Low punches push back against a crouching block. In Hybrid, the close knees of MK1 Kano, MK1 Raiden and MK2 Jax hit crouching opponents, and MK1 Kano's and Raiden's punch chains no longer cut a punch short.",
+            "Finishing moves: Stryker's Friendship has all three versions' scenes, Noob Saibot has his stage Fatality (Down, Forward, Block) and Babality (Forward three times, Low Punch), MK1 Kano has his stage Fatality (Back, Forward, Forward, Block), and a loser can turn back from a Babality. Brutality blood, Kabal's swollen heads, ice-spike victims and Human Smoke's stretched victims are drawn correctly.",
+            "Shang Tsung can morph into Kintaro, MK1 Kano's knife spin speeds up as you tap, MK2 Kung Lao can throw in the corner, the Raidens' teleport has its sound, Motaro bleeds green, and fighters lie properly on the ground after a losing sweep.",
+            "Stages and screens: the Pit Bottom's scenery sits at the right height, several stages no longer show a strip of blue at the edge, Ermac's skin matches the other ninjas', Khameleon's biography shows and names her, and about 100 spelling and punctuation slips in the original games' text are corrected.",
+            "The first start after updating resets the operator settings and audits once. High scores are kept.",
+            "Thanks to UMKShock, Shad, Richter, VitaoMK, raulstevers, calil_bfr and KombatNetwork, whose reports and suggestions shaped this release."
+          ],
+          "version": "rc3"
+        },
         {
           "date": "2026-12-20",
           "items": [
@@ -7169,7 +7190,7 @@
       "subtitle": "Arcade backport",
       "summary": "The PlayStation Mortal Kombat Trilogy as an arcade game: every fighter, finishing move, Brutality and stage on Ultimate Mortal Kombat 3's arcade engine, for MiSTer, HBMAME and FBNeo.",
       "title": "Mortal Kombat Trilogy",
-      "version": "rc2"
+      "version": "rc3"
     },
     {
       "artifact": null,
