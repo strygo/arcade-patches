@@ -477,6 +477,11 @@
       "size": 16527618,
       "url": "https://arcadepatches.com/catalog/v1/artifacts/fd83c01228a688733f1ded5201c678f0c53ecc1006ffbc404db9f7a899ac6249-numpy-2.2.6-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
     },
+    "xmcota-ex-kit": {
+      "sha256": "0947db203176b26854e684989f5cce80207d8a6559207a056710b8a43c893e30",
+      "size": 23492118,
+      "url": "https://arcadepatches.com/downloads/archive/0947db203176b26854e684989f5cce80207d8a6559207a056710b8a43c893e30/xmcota-ex-rc1-kit.zip"
+    },
     "xmcota-restoration-kit": {
       "sha256": "ed4979cca038751c1c7298aff6ec769dbcc35c19341c0b7479d0fef83b176877",
       "size": 276778,
@@ -493,7 +498,7 @@
       "url": "https://arcadepatches.com/downloads/archive/5bfee8feaab9f71725c778d3962ae5d916816aceddc35a00cdd7e19b60ce9b17/xmvsf-restoration-rc1-ips.zip"
     }
   },
-  "generation": 479,
+  "generation": 480,
   "launcher": {
     "implementation": {
       "minimum_bootstrap": "0.2.0",
@@ -673,6 +678,10 @@
     "vsav2-english": {
       "current": "vsav2-english-rc4-r4",
       "title": "Vampire Savior 2"
+    },
+    "xmcota-ex": {
+      "current": "xmcota-ex-rc1-r1",
+      "title": "X-Men: Children of the Atom EX"
     },
     "xmcota-restoration": {
       "current": "xmcota-restoration-rc1-r3",
@@ -1139,6 +1148,17 @@
       "kit": "vsav2-english-kit",
       "kit_revision": 4
     },
+    "xmcota-ex-rc1-r1": {
+      "definition": {
+        "kind": "native-kit-v1",
+        "sha256": "52e0b1b90fb818397926a37dc1c9b3f2c5eb801777b43db33387207fa3d1190e",
+        "size": 128437,
+        "url": "https://arcadepatches.com/catalog/v1/definitions/52e0b1b90fb818397926a37dc1c9b3f2c5eb801777b43db33387207fa3d1190e.json"
+      },
+      "game_version": "rc1",
+      "kit": "xmcota-ex-kit",
+      "kit_revision": 1
+    },
     "xmcota-restoration-rc1-r3": {
       "definition": {
         "kind": "native-kit-v1",
@@ -1175,7 +1195,7 @@
   },
   "schema": 2,
   "signature": {
-    "ed25519": "9a1ca385b67dae994a04b5c5c5ab382b843a188af98c05e5e72421fdae587caca44099dfdea072cd96b6b02d2f999243ee342b53ece60b34b7eed2c3ab37c90f",
+    "ed25519": "774b63d2fde68b0f223ab2f24db2bf1d2af70b7658b1159b3ab956279872c717b9e8c1d24ee62649a4c0544207e9d2b2ab524df403b47cfbecd711e7ad5ec609",
     "key": "7ecee7f5598ddd41"
   },
   "source_helpers": {
