@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-27",
   "features": [
     "Tell it where your ROMs are. Files are recognized by their contents, so names don't matter, and ZIP and 7z files can stay zipped. Discs and audio can be in any supported lossless format.",
     "Choose individual games, platforms and regions, or keep All selected so new ones are added automatically.",
@@ -10,6 +10,7 @@
   ],
   "markup": true,
   "new_features": [
+    "Updating only some of a game's regions no longer stops because the readme changed. If a file your other builds share has changed too, ArcadePatches updates those builds with it and tells you which ones. Reported by calil_bfr.",
     "Add or remove a ROM folder without typing the others again. Choose 2, then ROM folders: type a folder to add it, or -2 to remove folder 2. Suggested by calil_bfr.",
     "A soundtrack you don't have the disc for is now marked Optional, with what to add if you want it. The game is complete without it.",
     "When ROMs are missing, ArcadePatches names only the ZIPs you still need to add.",
@@ -237,5 +238,5 @@
   "slug": "arcadepatches",
   "summary": "Build and update your Arcade Patches collection from media you own. Choose your games, platforms and regions, then copy the completed folders to your setup.",
   "title": "ArcadePatches",
-  "version": "0.2.8"
+  "version": "0.2.9"
 }

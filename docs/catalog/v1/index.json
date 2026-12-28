@@ -6,9 +6,9 @@
       "url": "https://arcadepatches.com/downloads/archive/72a1afd3f17d465b8611e927cdbff1ddefe99872633d29028e71821b6ff22498/cps-plus-2.0-kit.zip"
     },
     "cybots-ex-kit": {
-      "sha256": "dfe10ed386985c9558b89bf57f414e5c31f4914bc43617a6017d885aa1fa5b89",
-      "size": 81670761,
-      "url": "https://arcadepatches.com/downloads/archive/dfe10ed386985c9558b89bf57f414e5c31f4914bc43617a6017d885aa1fa5b89/cybots-ex-rc2-kit.zip"
+      "sha256": "63e81071f4e2a1cdb12e9c1bf379433f341155966f2101042da4b59866c2b619",
+      "size": 81675615,
+      "url": "https://arcadepatches.com/downloads/archive/63e81071f4e2a1cdb12e9c1bf379433f341155966f2101042da4b59866c2b619/cybots-ex-rc2-kit.zip"
     },
     "cybots-restoration-kit": {
       "sha256": "8b2a6ff8366eed910cde4955bdb7372664802629f154905c77300850f7175847",
@@ -488,7 +488,7 @@
       "url": "https://arcadepatches.com/downloads/archive/984d6c21d5ad6c4b7bde219dca575d4f7a25232a5c73069ae4dea7f89c7051bb/xmvsf-restoration-rc1-ips.zip"
     }
   },
-  "generation": 436,
+  "generation": 438,
   "launcher": {
     "implementation": {
       "minimum_bootstrap": "0.2.0",
@@ -496,12 +496,12 @@
         3,
         10
       ],
-      "sha256": "8b73ba245f4f2ac8487c33c096c03204440a632c4d08549c54b3a77e39124a1b",
-      "size": 215579,
-      "url": "https://arcadepatches.com/launcher/arcadepatches-impl-0.2.8.zip"
+      "sha256": "549f3f6305d6f94ff2fcd728746f577094b5875d58d62680468b7b7d74f1adbc",
+      "size": 217149,
+      "url": "https://arcadepatches.com/launcher/arcadepatches-impl-0.2.9.zip"
     },
     "url": "https://arcadepatches.com/arcadepatches/",
-    "version": "0.2.8"
+    "version": "0.2.9"
   },
   "not_integrated": [],
   "projects": {
@@ -510,7 +510,7 @@
       "title": "CPS+"
     },
     "cybots-ex": {
-      "current": "cybots-ex-rc2-r1",
+      "current": "cybots-ex-rc2-r2",
       "title": "Cyberbots EX"
     },
     "cybots-restoration": {
@@ -690,16 +690,16 @@
       "kit": "cps-plus-kit",
       "kit_revision": 4
     },
-    "cybots-ex-rc2-r1": {
+    "cybots-ex-rc2-r2": {
       "definition": {
         "kind": "native-kit-v1",
-        "sha256": "51b8fa06a29c2d67071bd17585d9e4f9dfede3dc7d01ad045851234d4a717678",
+        "sha256": "47f0dca79dd7521f40a9aae517bd59d7dc1341296e2ed9820352aad16c84f0a1",
         "size": 151924,
-        "url": "https://arcadepatches.com/catalog/v1/definitions/51b8fa06a29c2d67071bd17585d9e4f9dfede3dc7d01ad045851234d4a717678.json"
+        "url": "https://arcadepatches.com/catalog/v1/definitions/47f0dca79dd7521f40a9aae517bd59d7dc1341296e2ed9820352aad16c84f0a1.json"
       },
       "game_version": "rc2",
       "kit": "cybots-ex-kit",
-      "kit_revision": 1
+      "kit_revision": 2
     },
     "cybots-restoration-rc2-r1": {
       "definition": {
@@ -1155,7 +1155,7 @@
   },
   "schema": 2,
   "signature": {
-    "ed25519": "2bf728249a50b0a8ca87f60ea6b8be261ec2a79ccc4d57c6d9be3d72a2e75a249c00f7215e8d7d1d4acd0e4b13618aff5678971cbcfeaf22e089e035739a8606",
+    "ed25519": "a9e1eabdc03ebe9d357304af33aaac8414724ec58a02efeca4c617503ea12541260aad1da56a44284e9f4810bbf7225daff38880129a81c3a710bbf2e4bf8a00",
     "key": "7ecee7f5598ddd41"
   },
   "source_helpers": {

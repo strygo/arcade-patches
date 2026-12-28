@@ -64,21 +64,27 @@
       "current": "rc2",
       "versions": {
         "rc2": {
-          "current_revision": 1,
+          "current_revision": 2,
           "date": "2026-12-27",
           "files": {
             "kit": {
-              "archive": "archive/dfe10ed386985c9558b89bf57f414e5c31f4914bc43617a6017d885aa1fa5b89/cybots-ex-rc2-kit.zip",
+              "archive": "archive/63e81071f4e2a1cdb12e9c1bf379433f341155966f2101042da4b59866c2b619/cybots-ex-rc2-kit.zip",
               "name": "cybots-ex-rc2-kit.zip",
-              "sha256": "dfe10ed386985c9558b89bf57f414e5c31f4914bc43617a6017d885aa1fa5b89",
-              "size": 81670761
+              "sha256": "63e81071f4e2a1cdb12e9c1bf379433f341155966f2101042da4b59866c2b619",
+              "size": 81675615
             }
           },
+          "game_contract_sha256": "e072b6b5332495ac3d8370d4b3835a02b384f15a06bed13fc5c6fe7ee589a5c0",
           "kind": "kit",
           "promotions": [
             {
               "reason": "migration",
               "revision": 1
+            },
+            {
+              "date": "2026-12-27",
+              "reason": "tooling update",
+              "revision": 2
             }
           ],
           "revisions": {
@@ -92,6 +98,19 @@
                   "size": 81670761
                 }
               },
+              "kind": "kit"
+            },
+            "2": {
+              "date": "2026-12-27",
+              "files": {
+                "kit": {
+                  "archive": "archive/63e81071f4e2a1cdb12e9c1bf379433f341155966f2101042da4b59866c2b619/cybots-ex-rc2-kit.zip",
+                  "name": "cybots-ex-rc2-kit.zip",
+                  "sha256": "63e81071f4e2a1cdb12e9c1bf379433f341155966f2101042da4b59866c2b619",
+                  "size": 81675615
+                }
+              },
+              "game_contract_sha256": "e072b6b5332495ac3d8370d4b3835a02b384f15a06bed13fc5c6fe7ee589a5c0",
               "kind": "kit"
             }
           }
