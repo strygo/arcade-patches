@@ -64,9 +64,9 @@
 <h2>Get started</h2>
 <div class="download">
   <div class="kind">CPS+ 2.0 kit: cores, MRAs and the soundtrack builder</div>
-  <div class="file"><a href="../downloads/cps-plus-2.0-kit.zip?v=7f26bec464">cps-plus-2.0-kit.zip</a>
+  <div class="file"><a href="../downloads/cps-plus-2.0-kit.zip?v=72a1afd3f1">cps-plus-2.0-kit.zip</a>
   (6.5 MB)</div>
-  <div class="hash">SHA-256: 7f26bec4645a7bc65fcc7819b03e89cb5f0d6985f155571376113dc56fd123d0</div>
+  <div class="hash">SHA-256: 72a1afd3f17d465b8611e927cdbff1ddefe99872633d29028e71821b6ff22498</div>
 </div>
 <ol>
 <li>Download and extract the kit, then run python3 apply.py in its folder (Windows: py apply.py).</li>
@@ -75,7 +75,7 @@
 <li>Copy the MiSTer folders from the output to your SD card. Arcade ROMs stay in their normal locations. Run apply.py again to add soundtracks.</li>
 </ol>
 <p>The download includes the MRAs, the three CPS+ cores, a link to their GPL-3.0 source and the soundtrack builder. It makes the soundtracks on your machine from discs, disks and albums you own, naming anything it skips for want of a disc. It writes out/mister/ for you, holding the cores, your soundtracks and the MRAs of the games they serve.</p>
-<p>The EX, Gold/Dash and Grand Master Challenge updates will come separately. Keep their 1.8 MRAs and packs for now.</p>
+<p>Alpha/Zero EX, Alpha/Zero 2 EX, Super Street Fighter II EX and Final Fight EX (CPS-2) make their 2.0 soundtracks with their own kits. Updates for Alpha 2 Gold/Dash, Grand Master Challenge and Final Fight EX (CPS-1) will come separately. Keep their 1.8 MRAs and packs for now.</p>
 <p>Final Fight 30th Anniversary CPS2 Edition uses the conversion distributed by Arcade Offset, as its own ffightae_cps2 set.</p>
 <p>The Captain Commando MRAs change one instruction in the game, so the Stage 3 boss fight keeps its music when Yamato splits apart. Nothing else in the game differs.</p>
 <h2>Game coverage</h2>
@@ -198,7 +198,7 @@
 <tr>
 <td>FM Towns soundtrack</td><td>Super Street Fighter II (FM Towns)</td></tr>
 <tr class="group">
-<th scope="rowgroup" rowspan="12">Super Street Fighter II Turbo<span class="alt">Super Street Fighter II X in Japan, plus Grand Master Challenge and Super Street Fighter II EX</span><span class="sets mono">ssf2tu, ssf2ta, ssf2xj</span></th>
+<th scope="rowgroup" rowspan="12">Super Street Fighter II Turbo<span class="alt">Super Street Fighter II X in Japan</span><span class="sets mono">ssf2tu, ssf2ta, ssf2xj</span></th>
 <td>Anniversary Edition arrange</td><td>Hyper Street Fighter II: The Anniversary Edition <span class="on">(PlayStation 2)</span></td></tr>
 <tr>
 <td>CPS-1 soundtrack</td><td>Hyper Street Fighter II: The Anniversary Edition <span class="on">(PlayStation 2)</span></td></tr>
@@ -251,7 +251,7 @@
 <div class="source"><div class="src-disc"><strong>Super Street Fighter II Turbo</strong><span class="platform">3DO</span><span class="variants">USA</span></div></div>
 <div class="source"><div class="src-disc"><strong>Super Street Fighter II Turbo (MS-DOS)</strong><span class="platform">MS-DOS</span><span class="variants">the 1995 CD release, as its folder or a .zip/.7z of it; the FM, Sound Canvas and MT-32 soundtracks are rendered on your machine, the last two from your own Roland SC-55 or MT-32 ROMs</span></div></div>
 <div class="source"><div class="src-disc"><strong>Super Street Fighter II Turbo HD Remix official soundtrack</strong><span class="platform">Download</span><span class="variants">OC ReMix&#x27;s OCRA-0012 FLAC set, from ocremix.org/album/12 or its official torrent</span></div></div>
-<div class="source"><div class="src-disc"><strong>Ultra Street Fighter II: The Final Challengers</strong><span class="platform">Nintendo Switch</span><span class="variants">USA base game, as a supported NSP or XCI with matching Program content</span></div></div>
+<div class="source"><div class="src-disc"><strong>Ultra Street Fighter II: The Final Challengers</strong><span class="platform">Nintendo Switch</span><span class="variants">USA or Japanese copy (NSP or XCI)</span></div></div>
 </div>
 <h2>Under the hood</h2>
 <p>CPS-1 and CPS-2 games post sound commands to their audio hardware, and the CPS+ core watches for them. When one matches the loaded pack, it streams that arranged track and holds the command back from the sound chip. Everything else plays as it always did: hit sounds, voices, the announcer, and the jingles a pack deliberately leaves alone.</p>
@@ -267,11 +267,11 @@
 <details class="faq"><summary>A soundtrack failed verification. What now?</summary><p>It almost always means the disc isn&#x27;t one of the supported releases listed above, or the rip is damaged. Check which release you have, re-rip if in doubt, and run the builder again; --check-inputs shows which tracks of an album or CD rip differ. A nonstandard ffmpeg build can also encode slightly differently; the stock Homebrew or distro ffmpeg matches.</p><p>The builder installs only a soundtrack that matches the accepted one, so a bad rip can&#x27;t reach your SD card.</p></details>
 <details class="faq"><summary>What do the X68000 soundtracks need, and why are they different?</summary><p>The X68000 ports of Ghouls&#x27;n Ghosts, Street Fighter II&#x27; Champion Edition and Super Street Fighter II shipped their music as MIDI, meant for a Roland SC-55 on the desk next to the computer. There is no recording to copy, so the kit renders one on your machine, the same way the published packs were made: your disk images, your SC-55 ROM set, and a cycle-accurate SC-55 emulator built from source at a pinned revision.</p><p>The supported prebuilt renderers are downloaded and verified privately, so no compiler is needed for those paths. Rendering can take ten minutes to an hour per game. The finished soundtrack is checked against the accepted one. The kit&#x27;s X68000.md covers the required disk images, instrument firmware and advanced source-build options.</p><p>If a renderer produces different audio, the builder stops at that check rather than installing it.</p><p>The Super Street Fighter II FM soundtrack is the other half of that port&#x27;s music: what the X68000&#x27;s own FM chip played. The kit records it by booting your disk images in MAME, opening the game&#x27;s music test and playing each of its songs. It needs the same disk images, MAME, and MAME&#x27;s x68000 BIOS set (x68000.zip), but no SC-55 ROMs. Allow several GB of free space. Recording time depends on your computer. The kit&#x27;s X68000.md has the details.</p></details>
 <details class="faq"><summary>What does the Strider PlayStation soundtrack need, and why is it different?</summary><p>The PlayStation port&#x27;s Sound Remix music is sequenced and played by the game&#x27;s own sound driver through the console&#x27;s sound chip, so there is no recording on the disc to copy. The kit makes one: MAME boots your disc, walks into the game&#x27;s sound test, plays the ten performances and records the console&#x27;s output. The builder then cuts the reviewed performances from that recording and checks each one.</p><p>That means MAME installed (brew install mame on a Mac, your package manager on Linux, the official build on Windows), your Strider (USA) disc as .chd or .cue, and MAME&#x27;s PlayStation ROM sets, psu.zip and psx_cd.zip, in a folder you point discs.toml at. The recording takes about five minutes. The kit&#x27;s PSX.md walks through it.</p><p>Use MAME 0.288 from Homebrew on Apple Silicon or the official x64 Windows release. They record slightly different samples. The builder checks your recording against the verified versions before installing it.</p></details>
-<details class="faq"><summary>What does the Ultra soundtrack need?</summary><p>Your USA base copy of Ultra Street Fighter II: The Final Challengers for Nintendo Switch, as a supported NSP or XCI, plus your own prod.keys. Updates and other Program content are rejected. The complete required Program is authenticated independently of the outer container. Verified extraction and decoding helpers are prepared privately; the supported prebuilt paths need no compiler.</p><p>The decoder works in fixed point, so every computer, Mac, Windows or Linux, produces the same soundtrack and the builder can check it. Plan on about 4 GB of free space while it runs. The kit&#x27;s SWITCH.md has the details.</p></details>
+<details class="faq"><summary>What does the Ultra soundtrack need?</summary><p>Your own USA or Japanese copy of Ultra Street Fighter II: The Final Challengers for Nintendo Switch, as an NSP or XCI file, and the prod.keys file from your own Switch. Both copies give the same music. It must be the full game, not just an update. Everything else downloads by itself.</p><p>Plan on about 4 GB of free space while it runs. The kit&#x27;s SWITCH.md has the details.</p></details>
 <details class="faq"><summary>Will this touch my existing MiSTer setup?</summary><p>No. The CPS+ cores have their own names and the MRAs live in their own folder, so your existing cores, MRAs and ROMs are untouched. To remove it, delete the _Arcade Patches/_Arrangements/_CPS+ folder, the three CPS+ cores, games/soundtracks and games/CPS+.</p></details>
 <details class="faq"><summary>Is any of the music in the download?</summary><p>No, the kit is tools only. Every pack is made on your machine from a disc you own.</p></details>
-<details class="faq"><summary>Do the soundtracks work in emulators or on original arcade hardware?</summary><p>No. CPS+ is a MiSTer feature: the streaming player lives in the FPGA cores. Everywhere else the games play their stock music.</p><p>The companion projects do cover other targets: SFA2 Gold, Final Fight EX, Grand Master Challenge and Super Street Fighter II EX all ship HBMAME sets. See their pages, linked below.</p></details>
-<details class="faq"><summary>I built the 1.8 packs. Do I need my discs again?</summary><p>Not for most soundtracks. Run python3 apply.py --from-packs and point it at the folder holding your 1.8 packs (games/CPS+ on your SD card). It makes each 2.0 soundtrack from its pack and checks it, exactly as a disc build would. The exceptions are new or corrected recordings: build the Ultra soundtrack from the Switch game, and the Super Street Fighter II 3DO and FM Towns soundtracks from their discs.</p><p>The 2.0 MRAs have new names, so they sit beside your 1.8 MRAs, which keep working on the 2.0 cores. Copy out/mister/ to your card. Once you have your 2.0 soundtracks you may delete the 1.8 MRAs of the games this kit covers; keep games/CPS+ and the EX, Gold, Grand Master Challenge and Final Fight EX MRAs until those games&#x27; own kits give you 2.0 versions.</p></details>
+<details class="faq"><summary>Do the soundtracks work in emulators or on original arcade hardware?</summary><p>In some emulators, yes. CPS2Recomp plays them from version 2.8.0: put the .cpk files in the soundtracks folder beside its settings.ini and choose one under CPS+ soundtrack on the Sound page. HBMAME plays them in builds made from its source since December 22, 2026: put the files in its soundtracks folder, press Tab and choose Soundtrack. FBNeo support is on the way.</p><p>The kit writes the files for you in out/recomp and out/hbmame. They are the same files MiSTer uses. An emulator offers only the soundtracks for a game it runs. Stock MAME and original arcade boards play the games&#x27; own music.</p></details>
+<details class="faq"><summary>I built the 1.8 packs. Do I need my discs again?</summary><p>Not for most soundtracks. Run python3 apply.py --from-packs and point it at the folder holding your 1.8 packs (games/CPS+ on your SD card). It makes each 2.0 soundtrack from its pack and checks it, exactly as a disc build would. The exceptions are new or corrected recordings: build the Ultra soundtrack from the Switch game, and the Super Street Fighter II 3DO and FM Towns soundtracks from their discs.</p><p>The 2.0 MRAs have new names, so they sit beside your 1.8 MRAs, which keep working on the 2.0 cores. Copy out/mister/ to your card. Once you have your 2.0 soundtracks you may delete the 1.8 MRAs of the games this kit covers; keep games/CPS+ and the 1.8 MRAs for Alpha 2 Gold/Dash, Grand Master Challenge and Final Fight EX (CPS-1) until those games get 2.0 versions. For Alpha/Zero EX, Alpha/Zero 2 EX, Super Street Fighter II EX and Final Fight EX (CPS-2), build the new version with that game&#x27;s own kit, then delete its 1.8 MRAs.</p></details>
 <h2 id="history">Release history</h2>
 <h3>2.0 (2026-12-20)</h3><ul>
 <li>Switch between the soundtracks you built and the original arcade music without reloading. Most games have one MRA. Super Street Fighter II, Turbo and Hyper each have three to fit all twelve soundtracks.</li>
@@ -279,7 +279,7 @@
 <li>Soundtracks are leveled to the arcade music&#x27;s own loudness, and a new Pack Volume setting (75, 100, 125 or 150 percent) adjusts them per game.</li>
 <li>Play Super Street Fighter II, Turbo and Hyper with the new Arrange (Ultra) recording. Build it from the Switch game. The 1.8 USF2 Remix pack cannot supply it.</li>
 <li>The new CPS-1, CPS-1.5 and CPS-2 cores require MiSTer Main 20261203 or later for soundtrack playback. Older versions of Main start the games without the soundtracks.</li>
-<li>Keep the 1.8 MRAs and packs for Alpha/Zero EX, Alpha/Zero 2 EX, Alpha 2 Gold/Dash, Grand Master Challenge, Super Street Fighter II EX and Final Fight EX. They work on the 2.0 cores until those games get their own updated kits.</li>
+<li>Alpha/Zero EX, Alpha/Zero 2 EX, Super Street Fighter II EX and Final Fight EX (CPS-2) now make their 2.0 soundtracks with their own kits. Keep the 1.8 MRAs and packs for Alpha 2 Gold/Dash, Grand Master Challenge and Final Fight EX (CPS-1). They work on the 2.0 cores.</li>
 </ul>
 <h3>1.8 (2026-11-06)</h3><ul>
 <li>Arranged music pauses and resumes from the same position in Alpha/Zero EX, Alpha/Zero 2 EX and Super Street Fighter II EX.</li>
@@ -355,12 +355,12 @@
 <li><a href="../sfa2-gold/">Street Fighter Alpha 2 Gold</a>, companion project: the reconstructed Gold sets that the Gold Arrange MRAs load</li>
 <li><a href="../final-fight-ex/">Final Fight EX</a>, companion project: the cutscene backport set that the Final Fight EX (Arrange) MRAs load</li>
 <li><a href="../ssf2t-gmc/">Super Street Fighter II Turbo: Grand Master Challenge</a>, companion project: the English restoration of Japan&#x27;s Super Turbo that the Grand Master Challenge MRAs load</li>
-<li><a href="../ssf2-ex/">Super Street Fighter II EX</a>, companion project: the enhanced Super Turbo that the SSF2 EX MRAs load</li>
+<li><a href="../ssf2-ex/">Super Street Fighter II EX</a>, companion project: its own kit makes its CPS+ soundtrack</li>
 <li><a href="https://github.com/JohnMama12/Nuked-SC55-GUI-Float">Nuked-SC55 (float build)</a>, the SC-55 emulator the X68000 MIDI packs are rendered with, built from source at a pinned revision</li>
 <li><a href="https://github.com/ValleyBell/ExtractorsDecoders">ValleyBell/ExtractorsDecoders</a>, the X68000 music-bank decoders, built from source at a pinned revision</li>
-<li><a href="../sfa-ex/">Street Fighter Alpha EX</a>, Companion game kit for its Arrange launchers</li>
-<li><a href="../sfa2-ex/">Street Fighter Alpha 2 EX</a>, Companion game kit for its Arrange launchers</li>
-<li><a href="../final-fight-ex-cps2/">Final Fight EX CPS2</a>, Companion game kit for its Arrange launchers</li>
+<li><a href="../sfa-ex/">Street Fighter Alpha EX</a>, companion project: its own kit makes its CPS+ soundtrack</li>
+<li><a href="../sfa2-ex/">Street Fighter Alpha 2 EX</a>, companion project: its own kit makes its CPS+ soundtrack</li>
+<li><a href="../final-fight-ex-cps2/">Final Fight EX CPS2</a>, companion project: its own kit makes its CPS+ soundtrack</li>
 </ul>
 <h2>Notes</h2><ul class="notes">
 <li>Every soundtrack is reconstructed from your own discs, disks and albums, or from the 1.8 packs you built from them.</li>
