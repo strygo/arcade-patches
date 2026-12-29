@@ -1,0 +1,1015 @@
+{
+  "api": 1,
+  "game_version": "rc1",
+  "kit_revision": 2,
+  "manifest_sha256": "672f3e9f6279c997ab1fdc47525784fdab179857cec45a260665846b6d28cc81",
+  "native_outputs": {
+    "darksoft/games/mvsc-restoration/NAME": {
+      "sha256": "3d32ddf720bfd1cb4d42ab5600f02b9714b780e7d22750b2099a9ab34acaa0d1"
+    },
+    "darksoft/games/mvsc-restoration/flash.01": {
+      "sha256": "29b8fd87e11e35b3610f813f18a510effba8d39f8fe441a66b463440d2f7dd01"
+    },
+    "darksoft/games/mvsc-restoration/flash.02": {
+      "sha256": "3c239865c4cf8d39199d49578e40a03656da3c5c1f9db359d1740b05d7cf6349"
+    },
+    "darksoft/games/mvsc-restoration/flash.03": {
+      "sha256": "5587602fb97953d0cd951392b3bbaef2d317ae943ff2f6608c46cb627b7b16ca"
+    },
+    "darksoft/games/mvsc-restoration/flash.04": {
+      "sha256": "971b949ca3ad2471bf5ddc5c87c10286eacba51c30b4cc2261328ec46732b920"
+    },
+    "darksoft/games/mvsc-restoration/flash.05": {
+      "sha256": "133dcab35f3b695bc60a6f62feb6b97aa81b596dd052a3f8421efa0b360f1208"
+    },
+    "darksoft/games/mvsc-restoration/flash.06": {
+      "sha256": "1be6ba60b3cc0e6b647c2a54ca06b948dbc72eb32efdead84bcaa1d2efd69db5"
+    },
+    "darksoft/games/mvsc-restoration/flash.07": {
+      "sha256": "e21b8a3f39d13fbe3f61351228a7b45c0c17f1938a2bcd79090c871725ba2464"
+    },
+    "darksoft/games/mvsc-restoration/flash.08": {
+      "sha256": "c94231770a7377bf6c7817427f28b87db79f3be03287279e8a19bea34cca85be"
+    },
+    "darksoft/games/mvsc-restoration/flash.09": {
+      "sha256": "e53619481c154ff5ded3bbfe5deaeb81259f038e55ab4d549914c13d30b30918"
+    },
+    "darksoft/games/mvsc-restoration/flash.10": {
+      "sha256": "4f3ceefa11958fd92f88047f876e37a5a9a226ca9c28e3b9915a03f39a268947"
+    },
+    "darksoft/games/mvsc-restoration/flash.11": {
+      "sha256": "2cacb6d83f3376c6cbe146bfc9cbad49f97465833c382a04ad2043e600bbe206"
+    },
+    "darksoft/games/mvsc-restoration/flash.12": {
+      "sha256": "6cb08b23e33cc97bd14c6bf0ed179c99952146328f0dc0f01e8135c2783466bd"
+    },
+    "darksoft/games/mvsc-restoration/key": {
+      "sha256": "0427b37378764ca068d81cd141e5efc18b86ded23609d179a25fc4214b8672ab"
+    },
+    "darksoft/receipts/mvsc-restoration.json": {
+      "sha256": "c31aa3fb549ac406c3f35181614c578cabe3296dcc66e85d7929922d033a94f4"
+    },
+    "fbneo/mvscre.zip": {
+      "members": {
+        "mvc.01": "565f2c1befc6dbcd727b65c8954d3263b1e8105cd16be3ff7399c0ff513d144e",
+        "mvc.02": "b460ea0d95c967e5276d0f1f6e0a68d3bcc6008ce7952b970069a211e460ec63",
+        "mvc.05a": "1dfd50972c8796624051857e16ddc2296932c39fb05ecfcd1bae6180a369285d",
+        "mvc.06a": "132316e99d02d197cd8b4b9227dccd9215f5f741bcd21d5abf5c3f07fb64354b",
+        "mvc.07": "8b29a492800ec41c9818f1cf880697b298af69c75d0dd6864ed06e65223930eb",
+        "mvc.08": "402a848e3860f20cdcf3ec80c640f27eaef36f4e7cd78a330913baedcd5356d8",
+        "mvc.09": "fd0e680e0e1b14a5d1e913ddaef37076dd80203326e305b1fe1f8070be0cd6b2",
+        "mvc.11m": "5587602fb97953d0cd951392b3bbaef2d317ae943ff2f6608c46cb627b7b16ca",
+        "mvc.12m": "971b949ca3ad2471bf5ddc5c87c10286eacba51c30b4cc2261328ec46732b920",
+        "mvc.14m": "1be6ba60b3cc0e6b647c2a54ca06b948dbc72eb32efdead84bcaa1d2efd69db5",
+        "mvc.16m": "c94231770a7377bf6c7817427f28b87db79f3be03287279e8a19bea34cca85be",
+        "mvc.18m": "4f3ceefa11958fd92f88047f876e37a5a9a226ca9c28e3b9915a03f39a268947",
+        "mvc.20m": "6cb08b23e33cc97bd14c6bf0ed179c99952146328f0dc0f01e8135c2783466bd",
+        "mvcre.03a": "4d65790d7cc5a753c825c8df0009f86ada159628dc16277e4b10d1a83d971eec",
+        "mvcre.04a": "c5c022b2b54899fab0ad8d61e63da5c2f93141168a530dc0e4e00ef35723dab0",
+        "mvcre.10": "541ec012ae8f9f6fa3b96910b4bfaf78e8d212f4e3cf1cffd9a5cf899dbe6501",
+        "mvcre.13m": "133dcab35f3b695bc60a6f62feb6b97aa81b596dd052a3f8421efa0b360f1208",
+        "mvcre.15m": "e21b8a3f39d13fbe3f61351228a7b45c0c17f1938a2bcd79090c871725ba2464",
+        "mvcre.17m": "e53619481c154ff5ded3bbfe5deaeb81259f038e55ab4d549914c13d30b30918",
+        "mvcre.19m": "2cacb6d83f3376c6cbe146bfc9cbad49f97465833c382a04ad2043e600bbe206",
+        "mvscj.key": "0427b37378764ca068d81cd141e5efc18b86ded23609d179a25fc4214b8672ab"
+      }
+    },
+    "hbmame/mvscre.zip": {
+      "members": {
+        "mvc.01": "565f2c1befc6dbcd727b65c8954d3263b1e8105cd16be3ff7399c0ff513d144e",
+        "mvc.02": "b460ea0d95c967e5276d0f1f6e0a68d3bcc6008ce7952b970069a211e460ec63",
+        "mvc.05a": "1dfd50972c8796624051857e16ddc2296932c39fb05ecfcd1bae6180a369285d",
+        "mvc.06a": "132316e99d02d197cd8b4b9227dccd9215f5f741bcd21d5abf5c3f07fb64354b",
+        "mvc.07": "8b29a492800ec41c9818f1cf880697b298af69c75d0dd6864ed06e65223930eb",
+        "mvc.08": "402a848e3860f20cdcf3ec80c640f27eaef36f4e7cd78a330913baedcd5356d8",
+        "mvc.09": "fd0e680e0e1b14a5d1e913ddaef37076dd80203326e305b1fe1f8070be0cd6b2",
+        "mvc.11m": "5587602fb97953d0cd951392b3bbaef2d317ae943ff2f6608c46cb627b7b16ca",
+        "mvc.12m": "971b949ca3ad2471bf5ddc5c87c10286eacba51c30b4cc2261328ec46732b920",
+        "mvc.14m": "1be6ba60b3cc0e6b647c2a54ca06b948dbc72eb32efdead84bcaa1d2efd69db5",
+        "mvc.16m": "c94231770a7377bf6c7817427f28b87db79f3be03287279e8a19bea34cca85be",
+        "mvc.18m": "4f3ceefa11958fd92f88047f876e37a5a9a226ca9c28e3b9915a03f39a268947",
+        "mvc.20m": "6cb08b23e33cc97bd14c6bf0ed179c99952146328f0dc0f01e8135c2783466bd",
+        "mvcre.03a": "4d65790d7cc5a753c825c8df0009f86ada159628dc16277e4b10d1a83d971eec",
+        "mvcre.04a": "c5c022b2b54899fab0ad8d61e63da5c2f93141168a530dc0e4e00ef35723dab0",
+        "mvcre.10": "541ec012ae8f9f6fa3b96910b4bfaf78e8d212f4e3cf1cffd9a5cf899dbe6501",
+        "mvcre.13m": "133dcab35f3b695bc60a6f62feb6b97aa81b596dd052a3f8421efa0b360f1208",
+        "mvcre.15m": "e21b8a3f39d13fbe3f61351228a7b45c0c17f1938a2bcd79090c871725ba2464",
+        "mvcre.17m": "e53619481c154ff5ded3bbfe5deaeb81259f038e55ab4d549914c13d30b30918",
+        "mvcre.19m": "2cacb6d83f3376c6cbe146bfc9cbad49f97465833c382a04ad2043e600bbe206",
+        "mvscj.key": "0427b37378764ca068d81cd141e5efc18b86ded23609d179a25fc4214b8672ab"
+      }
+    },
+    "mame/mvscj.zip": {
+      "members": {
+        "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+        "mvc.01": "565f2c1befc6dbcd727b65c8954d3263b1e8105cd16be3ff7399c0ff513d144e",
+        "mvc.02": "b460ea0d95c967e5276d0f1f6e0a68d3bcc6008ce7952b970069a211e460ec63",
+        "mvc.05a": "1dfd50972c8796624051857e16ddc2296932c39fb05ecfcd1bae6180a369285d",
+        "mvc.06a": "132316e99d02d197cd8b4b9227dccd9215f5f741bcd21d5abf5c3f07fb64354b",
+        "mvc.07": "8b29a492800ec41c9818f1cf880697b298af69c75d0dd6864ed06e65223930eb",
+        "mvc.08": "402a848e3860f20cdcf3ec80c640f27eaef36f4e7cd78a330913baedcd5356d8",
+        "mvc.09": "fd0e680e0e1b14a5d1e913ddaef37076dd80203326e305b1fe1f8070be0cd6b2",
+        "mvc.10": "541ec012ae8f9f6fa3b96910b4bfaf78e8d212f4e3cf1cffd9a5cf899dbe6501",
+        "mvc.11m": "5587602fb97953d0cd951392b3bbaef2d317ae943ff2f6608c46cb627b7b16ca",
+        "mvc.12m": "971b949ca3ad2471bf5ddc5c87c10286eacba51c30b4cc2261328ec46732b920",
+        "mvc.13m": "133dcab35f3b695bc60a6f62feb6b97aa81b596dd052a3f8421efa0b360f1208",
+        "mvc.14m": "1be6ba60b3cc0e6b647c2a54ca06b948dbc72eb32efdead84bcaa1d2efd69db5",
+        "mvc.15m": "e21b8a3f39d13fbe3f61351228a7b45c0c17f1938a2bcd79090c871725ba2464",
+        "mvc.16m": "c94231770a7377bf6c7817427f28b87db79f3be03287279e8a19bea34cca85be",
+        "mvc.17m": "e53619481c154ff5ded3bbfe5deaeb81259f038e55ab4d549914c13d30b30918",
+        "mvc.18m": "4f3ceefa11958fd92f88047f876e37a5a9a226ca9c28e3b9915a03f39a268947",
+        "mvc.19m": "2cacb6d83f3376c6cbe146bfc9cbad49f97465833c382a04ad2043e600bbe206",
+        "mvc.20m": "6cb08b23e33cc97bd14c6bf0ed179c99952146328f0dc0f01e8135c2783466bd",
+        "mvcj.03a": "4d65790d7cc5a753c825c8df0009f86ada159628dc16277e4b10d1a83d971eec",
+        "mvcj.04a": "c5c022b2b54899fab0ad8d61e63da5c2f93141168a530dc0e4e00ef35723dab0",
+        "mvscj.key": "0427b37378764ca068d81cd141e5efc18b86ded23609d179a25fc4214b8672ab"
+      }
+    },
+    "mister/_Arcade/_Arcade Patches/_Restorations/Marvel vs. Capcom - Clash of Super Heroes (USA) [Restoration].mra": {
+      "sha256": "d0ce4d6531b563f22b1ca7f13537c265ee8367c763f498543f9266a96a8346d7"
+    }
+  },
+  "prerequisites": {
+    "source-0427b37378764ca068d8": {
+      "action": "Add the canonical mvscj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "9dedbcaf",
+          "sha256": "0427b37378764ca068d81cd141e5efc18b86ded23609d179a25fc4214b8672ab",
+          "size": 20
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "mvscj.key",
+        "mvscj",
+        "mvscj.zip",
+        "mvscj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "mvscj.key"
+    },
+    "source-132316e99d02d197cd8b": {
+      "action": "Add the canonical mvscj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "8528e1f5",
+          "sha256": "132316e99d02d197cd8b4b9227dccd9215f5f741bcd21d5abf5c3f07fb64354b",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "mvc.06a",
+        "mvscj",
+        "mvscj.zip",
+        "mvscj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "mvc.06a"
+    },
+    "source-1377705ffee025503b51": {
+      "action": "Add the canonical mvscj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "3df18879",
+          "sha256": "1377705ffee025503b519842ba1caf58be01706d419c3a1ca02f9c6b8683507b",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "mvcj.03a",
+        "mvscj",
+        "mvscj.zip",
+        "mvscj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "mvcj.03a"
+    },
+    "source-1be6ba60b3cc0e6b647c": {
+      "action": "Add the canonical mvscj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "7f1df4e4",
+          "sha256": "1be6ba60b3cc0e6b647c2a54ca06b948dbc72eb32efdead84bcaa1d2efd69db5",
+          "size": 4194304
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "mvc.14m",
+        "mvscj",
+        "mvscj.zip",
+        "mvscj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "mvc.14m"
+    },
+    "source-1dfd50972c8796624051": {
+      "action": "Add the canonical mvscj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "2d8c8e86",
+          "sha256": "1dfd50972c8796624051857e16ddc2296932c39fb05ecfcd1bae6180a369285d",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "mvc.05a",
+        "mvscj",
+        "mvscj.zip",
+        "mvscj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "mvc.05a"
+    },
+    "source-37365288e38a8c41fb5d": {
+      "action": "Add the canonical mvscj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "71938a8f",
+          "sha256": "37365288e38a8c41fb5d2eb72808038478def8c8aa368d85816b70a89f6a6f55",
+          "size": 4194304
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "mvc.15m",
+        "mvscj",
+        "mvscj.zip",
+        "mvscj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "mvc.15m"
+    },
+    "source-402a848e3860f20cdcf3": {
+      "action": "Add the canonical mvscj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "bc002fcd",
+          "sha256": "402a848e3860f20cdcf3ec80c640f27eaef36f4e7cd78a330913baedcd5356d8",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "mvc.08",
+        "mvscj",
+        "mvscj.zip",
+        "mvscj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "mvc.08"
+    },
+    "source-4f3ceefa11958fd92f88": {
+      "action": "Add the canonical mvscj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "67aaf727",
+          "sha256": "4f3ceefa11958fd92f88047f876e37a5a9a226ca9c28e3b9915a03f39a268947",
+          "size": 4194304
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "mvc.18m",
+        "mvscj",
+        "mvscj.zip",
+        "mvscj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "mvc.18m"
+    },
+    "source-524a25bcd153be24594d": {
+      "action": "Add the canonical mvscj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "d6cf5ef5",
+          "sha256": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+          "size": 24576
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "device",
+      "search_names": [
+        "dl-1425.bin",
+        "mvscj",
+        "mvscj.zip",
+        "mvscj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "dl-1425.bin"
+    },
+    "source-5587602fb97953d0cd95": {
+      "action": "Add the canonical mvscj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "850fe663",
+          "sha256": "5587602fb97953d0cd951392b3bbaef2d317ae943ff2f6608c46cb627b7b16ca",
+          "size": 4194304
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "mvc.11m",
+        "mvscj",
+        "mvscj.zip",
+        "mvscj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "mvc.11m"
+    },
+    "source-565f2c1befc6dbcd727b": {
+      "action": "Add the canonical mvscj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "41629e95",
+          "sha256": "565f2c1befc6dbcd727b65c8954d3263b1e8105cd16be3ff7399c0ff513d144e",
+          "size": 131072
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "mvc.01",
+        "mvscj",
+        "mvscj.zip",
+        "mvscj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "mvc.01"
+    },
+    "source-689b9f2e2f9105f6b6a4": {
+      "action": "Add the canonical mvscj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "fa5f74bc",
+          "sha256": "689b9f2e2f9105f6b6a456e836a289c65caf642d9c7d246ea95c2db256f2ce0d",
+          "size": 4194304
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "mvc.13m",
+        "mvscj",
+        "mvscj.zip",
+        "mvscj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "mvc.13m"
+    },
+    "source-6cb08b23e33cc97bd14c": {
+      "action": "Add the canonical mvscj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "8b0bade8",
+          "sha256": "6cb08b23e33cc97bd14c6bf0ed179c99952146328f0dc0f01e8135c2783466bd",
+          "size": 4194304
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "mvc.20m",
+        "mvscj",
+        "mvscj.zip",
+        "mvscj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "mvc.20m"
+    },
+    "source-8128ccc7a5634cb3756b": {
+      "action": "Add the canonical mvscj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "07d212e8",
+          "sha256": "8128ccc7a5634cb3756b6bcf4cfa41870ab9aa896e48cabeb2e58013a3368df4",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "mvcj.04a",
+        "mvscj",
+        "mvscj.zip",
+        "mvscj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "mvcj.04a"
+    },
+    "source-8b29a492800ec41c9818": {
+      "action": "Add the canonical mvscj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "c3baa32b",
+          "sha256": "8b29a492800ec41c9818f1cf880697b298af69c75d0dd6864ed06e65223930eb",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "mvc.07",
+        "mvscj",
+        "mvscj.zip",
+        "mvscj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "mvc.07"
+    },
+    "source-971b949ca3ad2471bf5d": {
+      "action": "Add the canonical mvscj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "7ccb1896",
+          "sha256": "971b949ca3ad2471bf5ddc5c87c10286eacba51c30b4cc2261328ec46732b920",
+          "size": 4194304
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "mvc.12m",
+        "mvscj",
+        "mvscj.zip",
+        "mvscj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "mvc.12m"
+    },
+    "source-b460ea0d95c967e5276d": {
+      "action": "Add the canonical mvscj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "963abf6b",
+          "sha256": "b460ea0d95c967e5276d0f1f6e0a68d3bcc6008ce7952b970069a211e460ec63",
+          "size": 131072
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "mvc.02",
+        "mvscj",
+        "mvscj.zip",
+        "mvscj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "mvc.02"
+    },
+    "source-c94231770a7377bf6c78": {
+      "action": "Add the canonical mvscj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "90bd3203",
+          "sha256": "c94231770a7377bf6c7817427f28b87db79f3be03287279e8a19bea34cca85be",
+          "size": 4194304
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "mvc.16m",
+        "mvscj",
+        "mvscj.zip",
+        "mvscj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "mvc.16m"
+    },
+    "source-d245405b8fa57b315300": {
+      "action": "Add the canonical mvscj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "bcb72fc6",
+          "sha256": "d245405b8fa57b315300d915b9b5f96859bc31b9a97f653e370c7f0f28a1fc7f",
+          "size": 4194304
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "mvc.19m",
+        "mvscj",
+        "mvscj.zip",
+        "mvscj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "mvc.19m"
+    },
+    "source-dc29f2f0bf56d60408e9": {
+      "action": "Add the canonical mvscj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "92741d07",
+          "sha256": "dc29f2f0bf56d60408e9b9a2fcfae6c684f8be97712c94f146386c9bbb9ab46f",
+          "size": 4194304
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "mvc.17m",
+        "mvscj",
+        "mvscj.zip",
+        "mvscj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "mvc.17m"
+    },
+    "source-e24119140931bc861bf7": {
+      "action": "Add the canonical mvscj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "0fdd1e26",
+          "sha256": "e24119140931bc861bf791758af8eb375892260d8ffb633369ebedcbe21f172a",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "mvc.10",
+        "mvscj",
+        "mvscj.zip",
+        "mvscj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "mvc.10"
+    },
+    "source-fd0e680e0e1b14a5d1e9": {
+      "action": "Add the canonical mvscj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "c67b26df",
+          "sha256": "fd0e680e0e1b14a5d1e913ddaef37076dd80203326e305b1fe1f8070be0cd6b2",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "mvc.09",
+        "mvscj",
+        "mvscj.zip",
+        "mvscj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "mvc.09"
+    }
+  },
+  "project": "mvsc-restoration",
+  "targets": {
+    "default-darksoft": {
+      "destination_requirements": "Use the Darksoft hardware and layout described in this kit's readme.",
+      "inputs": [
+        "source-0427b37378764ca068d8",
+        "source-132316e99d02d197cd8b",
+        "source-1377705ffee025503b51",
+        "source-1be6ba60b3cc0e6b647c",
+        "source-1dfd50972c8796624051",
+        "source-37365288e38a8c41fb5d",
+        "source-402a848e3860f20cdcf3",
+        "source-4f3ceefa11958fd92f88",
+        "source-5587602fb97953d0cd95",
+        "source-565f2c1befc6dbcd727b",
+        "source-689b9f2e2f9105f6b6a4",
+        "source-6cb08b23e33cc97bd14c",
+        "source-8128ccc7a5634cb3756b",
+        "source-8b29a492800ec41c9818",
+        "source-971b949ca3ad2471bf5d",
+        "source-b460ea0d95c967e5276d",
+        "source-c94231770a7377bf6c78",
+        "source-d245405b8fa57b315300",
+        "source-dc29f2f0bf56d60408e9",
+        "source-e24119140931bc861bf7",
+        "source-fd0e680e0e1b14a5d1e9"
+      ],
+      "native_variant": null,
+      "outputs": {
+        "games/mvsc-restoration/NAME": {
+          "sha256": "3d32ddf720bfd1cb4d42ab5600f02b9714b780e7d22750b2099a9ab34acaa0d1"
+        },
+        "games/mvsc-restoration/flash.01": {
+          "sha256": "29b8fd87e11e35b3610f813f18a510effba8d39f8fe441a66b463440d2f7dd01"
+        },
+        "games/mvsc-restoration/flash.02": {
+          "sha256": "3c239865c4cf8d39199d49578e40a03656da3c5c1f9db359d1740b05d7cf6349"
+        },
+        "games/mvsc-restoration/flash.03": {
+          "sha256": "5587602fb97953d0cd951392b3bbaef2d317ae943ff2f6608c46cb627b7b16ca"
+        },
+        "games/mvsc-restoration/flash.04": {
+          "sha256": "971b949ca3ad2471bf5ddc5c87c10286eacba51c30b4cc2261328ec46732b920"
+        },
+        "games/mvsc-restoration/flash.05": {
+          "sha256": "133dcab35f3b695bc60a6f62feb6b97aa81b596dd052a3f8421efa0b360f1208"
+        },
+        "games/mvsc-restoration/flash.06": {
+          "sha256": "1be6ba60b3cc0e6b647c2a54ca06b948dbc72eb32efdead84bcaa1d2efd69db5"
+        },
+        "games/mvsc-restoration/flash.07": {
+          "sha256": "e21b8a3f39d13fbe3f61351228a7b45c0c17f1938a2bcd79090c871725ba2464"
+        },
+        "games/mvsc-restoration/flash.08": {
+          "sha256": "c94231770a7377bf6c7817427f28b87db79f3be03287279e8a19bea34cca85be"
+        },
+        "games/mvsc-restoration/flash.09": {
+          "sha256": "e53619481c154ff5ded3bbfe5deaeb81259f038e55ab4d549914c13d30b30918"
+        },
+        "games/mvsc-restoration/flash.10": {
+          "sha256": "4f3ceefa11958fd92f88047f876e37a5a9a226ca9c28e3b9915a03f39a268947"
+        },
+        "games/mvsc-restoration/flash.11": {
+          "sha256": "2cacb6d83f3376c6cbe146bfc9cbad49f97465833c382a04ad2043e600bbe206"
+        },
+        "games/mvsc-restoration/flash.12": {
+          "sha256": "6cb08b23e33cc97bd14c6bf0ed179c99952146328f0dc0f01e8135c2783466bd"
+        },
+        "games/mvsc-restoration/key": {
+          "sha256": "0427b37378764ca068d81cd141e5efc18b86ded23609d179a25fc4214b8672ab"
+        },
+        "receipts/mvsc-restoration.json": {
+          "sha256": "c31aa3fb549ac406c3f35181614c578cabe3296dcc66e85d7929922d033a94f4"
+        }
+      },
+      "platform": "darksoft",
+      "profile": "default",
+      "region": "us",
+      "variant": "default"
+    },
+    "default-fbneo": {
+      "destination_requirements": "Use emulator definitions matching this release.",
+      "inputs": [
+        "source-0427b37378764ca068d8",
+        "source-132316e99d02d197cd8b",
+        "source-1377705ffee025503b51",
+        "source-1be6ba60b3cc0e6b647c",
+        "source-1dfd50972c8796624051",
+        "source-37365288e38a8c41fb5d",
+        "source-402a848e3860f20cdcf3",
+        "source-4f3ceefa11958fd92f88",
+        "source-5587602fb97953d0cd95",
+        "source-565f2c1befc6dbcd727b",
+        "source-689b9f2e2f9105f6b6a4",
+        "source-6cb08b23e33cc97bd14c",
+        "source-8128ccc7a5634cb3756b",
+        "source-8b29a492800ec41c9818",
+        "source-971b949ca3ad2471bf5d",
+        "source-b460ea0d95c967e5276d",
+        "source-c94231770a7377bf6c78",
+        "source-d245405b8fa57b315300",
+        "source-dc29f2f0bf56d60408e9",
+        "source-e24119140931bc861bf7",
+        "source-fd0e680e0e1b14a5d1e9"
+      ],
+      "native_variant": null,
+      "outputs": {
+        "roms/mvscre.zip": {
+          "members": {
+            "mvc.01": "565f2c1befc6dbcd727b65c8954d3263b1e8105cd16be3ff7399c0ff513d144e",
+            "mvc.02": "b460ea0d95c967e5276d0f1f6e0a68d3bcc6008ce7952b970069a211e460ec63",
+            "mvc.05a": "1dfd50972c8796624051857e16ddc2296932c39fb05ecfcd1bae6180a369285d",
+            "mvc.06a": "132316e99d02d197cd8b4b9227dccd9215f5f741bcd21d5abf5c3f07fb64354b",
+            "mvc.07": "8b29a492800ec41c9818f1cf880697b298af69c75d0dd6864ed06e65223930eb",
+            "mvc.08": "402a848e3860f20cdcf3ec80c640f27eaef36f4e7cd78a330913baedcd5356d8",
+            "mvc.09": "fd0e680e0e1b14a5d1e913ddaef37076dd80203326e305b1fe1f8070be0cd6b2",
+            "mvc.11m": "5587602fb97953d0cd951392b3bbaef2d317ae943ff2f6608c46cb627b7b16ca",
+            "mvc.12m": "971b949ca3ad2471bf5ddc5c87c10286eacba51c30b4cc2261328ec46732b920",
+            "mvc.14m": "1be6ba60b3cc0e6b647c2a54ca06b948dbc72eb32efdead84bcaa1d2efd69db5",
+            "mvc.16m": "c94231770a7377bf6c7817427f28b87db79f3be03287279e8a19bea34cca85be",
+            "mvc.18m": "4f3ceefa11958fd92f88047f876e37a5a9a226ca9c28e3b9915a03f39a268947",
+            "mvc.20m": "6cb08b23e33cc97bd14c6bf0ed179c99952146328f0dc0f01e8135c2783466bd",
+            "mvcre.03a": "4d65790d7cc5a753c825c8df0009f86ada159628dc16277e4b10d1a83d971eec",
+            "mvcre.04a": "c5c022b2b54899fab0ad8d61e63da5c2f93141168a530dc0e4e00ef35723dab0",
+            "mvcre.10": "541ec012ae8f9f6fa3b96910b4bfaf78e8d212f4e3cf1cffd9a5cf899dbe6501",
+            "mvcre.13m": "133dcab35f3b695bc60a6f62feb6b97aa81b596dd052a3f8421efa0b360f1208",
+            "mvcre.15m": "e21b8a3f39d13fbe3f61351228a7b45c0c17f1938a2bcd79090c871725ba2464",
+            "mvcre.17m": "e53619481c154ff5ded3bbfe5deaeb81259f038e55ab4d549914c13d30b30918",
+            "mvcre.19m": "2cacb6d83f3376c6cbe146bfc9cbad49f97465833c382a04ad2043e600bbe206",
+            "mvscj.key": "0427b37378764ca068d81cd141e5efc18b86ded23609d179a25fc4214b8672ab"
+          }
+        }
+      },
+      "platform": "fbneo",
+      "profile": "default",
+      "region": "us",
+      "variant": "default"
+    },
+    "default-hbmame": {
+      "destination_requirements": "Use emulator definitions matching this release.",
+      "inputs": [
+        "source-0427b37378764ca068d8",
+        "source-132316e99d02d197cd8b",
+        "source-1377705ffee025503b51",
+        "source-1be6ba60b3cc0e6b647c",
+        "source-1dfd50972c8796624051",
+        "source-37365288e38a8c41fb5d",
+        "source-402a848e3860f20cdcf3",
+        "source-4f3ceefa11958fd92f88",
+        "source-524a25bcd153be24594d",
+        "source-5587602fb97953d0cd95",
+        "source-565f2c1befc6dbcd727b",
+        "source-689b9f2e2f9105f6b6a4",
+        "source-6cb08b23e33cc97bd14c",
+        "source-8128ccc7a5634cb3756b",
+        "source-8b29a492800ec41c9818",
+        "source-971b949ca3ad2471bf5d",
+        "source-b460ea0d95c967e5276d",
+        "source-c94231770a7377bf6c78",
+        "source-d245405b8fa57b315300",
+        "source-dc29f2f0bf56d60408e9",
+        "source-e24119140931bc861bf7",
+        "source-fd0e680e0e1b14a5d1e9"
+      ],
+      "native_variant": null,
+      "outputs": {
+        "roms/mvscre.zip": {
+          "members": {
+            "mvc.01": "565f2c1befc6dbcd727b65c8954d3263b1e8105cd16be3ff7399c0ff513d144e",
+            "mvc.02": "b460ea0d95c967e5276d0f1f6e0a68d3bcc6008ce7952b970069a211e460ec63",
+            "mvc.05a": "1dfd50972c8796624051857e16ddc2296932c39fb05ecfcd1bae6180a369285d",
+            "mvc.06a": "132316e99d02d197cd8b4b9227dccd9215f5f741bcd21d5abf5c3f07fb64354b",
+            "mvc.07": "8b29a492800ec41c9818f1cf880697b298af69c75d0dd6864ed06e65223930eb",
+            "mvc.08": "402a848e3860f20cdcf3ec80c640f27eaef36f4e7cd78a330913baedcd5356d8",
+            "mvc.09": "fd0e680e0e1b14a5d1e913ddaef37076dd80203326e305b1fe1f8070be0cd6b2",
+            "mvc.11m": "5587602fb97953d0cd951392b3bbaef2d317ae943ff2f6608c46cb627b7b16ca",
+            "mvc.12m": "971b949ca3ad2471bf5ddc5c87c10286eacba51c30b4cc2261328ec46732b920",
+            "mvc.14m": "1be6ba60b3cc0e6b647c2a54ca06b948dbc72eb32efdead84bcaa1d2efd69db5",
+            "mvc.16m": "c94231770a7377bf6c7817427f28b87db79f3be03287279e8a19bea34cca85be",
+            "mvc.18m": "4f3ceefa11958fd92f88047f876e37a5a9a226ca9c28e3b9915a03f39a268947",
+            "mvc.20m": "6cb08b23e33cc97bd14c6bf0ed179c99952146328f0dc0f01e8135c2783466bd",
+            "mvcre.03a": "4d65790d7cc5a753c825c8df0009f86ada159628dc16277e4b10d1a83d971eec",
+            "mvcre.04a": "c5c022b2b54899fab0ad8d61e63da5c2f93141168a530dc0e4e00ef35723dab0",
+            "mvcre.10": "541ec012ae8f9f6fa3b96910b4bfaf78e8d212f4e3cf1cffd9a5cf899dbe6501",
+            "mvcre.13m": "133dcab35f3b695bc60a6f62feb6b97aa81b596dd052a3f8421efa0b360f1208",
+            "mvcre.15m": "e21b8a3f39d13fbe3f61351228a7b45c0c17f1938a2bcd79090c871725ba2464",
+            "mvcre.17m": "e53619481c154ff5ded3bbfe5deaeb81259f038e55ab4d549914c13d30b30918",
+            "mvcre.19m": "2cacb6d83f3376c6cbe146bfc9cbad49f97465833c382a04ad2043e600bbe206",
+            "mvscj.key": "0427b37378764ca068d81cd141e5efc18b86ded23609d179a25fc4214b8672ab"
+          }
+        },
+        "roms/qsound.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+          }
+        }
+      },
+      "platform": "hbmame",
+      "profile": "default",
+      "region": "us",
+      "variant": "default"
+    },
+    "default-mame": {
+      "destination_requirements": "Use emulator definitions matching this release.",
+      "inputs": [
+        "source-0427b37378764ca068d8",
+        "source-132316e99d02d197cd8b",
+        "source-1377705ffee025503b51",
+        "source-1be6ba60b3cc0e6b647c",
+        "source-1dfd50972c8796624051",
+        "source-37365288e38a8c41fb5d",
+        "source-402a848e3860f20cdcf3",
+        "source-4f3ceefa11958fd92f88",
+        "source-524a25bcd153be24594d",
+        "source-5587602fb97953d0cd95",
+        "source-565f2c1befc6dbcd727b",
+        "source-689b9f2e2f9105f6b6a4",
+        "source-6cb08b23e33cc97bd14c",
+        "source-8128ccc7a5634cb3756b",
+        "source-8b29a492800ec41c9818",
+        "source-971b949ca3ad2471bf5d",
+        "source-b460ea0d95c967e5276d",
+        "source-c94231770a7377bf6c78",
+        "source-d245405b8fa57b315300",
+        "source-dc29f2f0bf56d60408e9",
+        "source-e24119140931bc861bf7",
+        "source-fd0e680e0e1b14a5d1e9"
+      ],
+      "native_variant": null,
+      "outputs": {
+        "roms/mvscj.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+            "mvc.01": "565f2c1befc6dbcd727b65c8954d3263b1e8105cd16be3ff7399c0ff513d144e",
+            "mvc.02": "b460ea0d95c967e5276d0f1f6e0a68d3bcc6008ce7952b970069a211e460ec63",
+            "mvc.05a": "1dfd50972c8796624051857e16ddc2296932c39fb05ecfcd1bae6180a369285d",
+            "mvc.06a": "132316e99d02d197cd8b4b9227dccd9215f5f741bcd21d5abf5c3f07fb64354b",
+            "mvc.07": "8b29a492800ec41c9818f1cf880697b298af69c75d0dd6864ed06e65223930eb",
+            "mvc.08": "402a848e3860f20cdcf3ec80c640f27eaef36f4e7cd78a330913baedcd5356d8",
+            "mvc.09": "fd0e680e0e1b14a5d1e913ddaef37076dd80203326e305b1fe1f8070be0cd6b2",
+            "mvc.10": "541ec012ae8f9f6fa3b96910b4bfaf78e8d212f4e3cf1cffd9a5cf899dbe6501",
+            "mvc.11m": "5587602fb97953d0cd951392b3bbaef2d317ae943ff2f6608c46cb627b7b16ca",
+            "mvc.12m": "971b949ca3ad2471bf5ddc5c87c10286eacba51c30b4cc2261328ec46732b920",
+            "mvc.13m": "133dcab35f3b695bc60a6f62feb6b97aa81b596dd052a3f8421efa0b360f1208",
+            "mvc.14m": "1be6ba60b3cc0e6b647c2a54ca06b948dbc72eb32efdead84bcaa1d2efd69db5",
+            "mvc.15m": "e21b8a3f39d13fbe3f61351228a7b45c0c17f1938a2bcd79090c871725ba2464",
+            "mvc.16m": "c94231770a7377bf6c7817427f28b87db79f3be03287279e8a19bea34cca85be",
+            "mvc.17m": "e53619481c154ff5ded3bbfe5deaeb81259f038e55ab4d549914c13d30b30918",
+            "mvc.18m": "4f3ceefa11958fd92f88047f876e37a5a9a226ca9c28e3b9915a03f39a268947",
+            "mvc.19m": "2cacb6d83f3376c6cbe146bfc9cbad49f97465833c382a04ad2043e600bbe206",
+            "mvc.20m": "6cb08b23e33cc97bd14c6bf0ed179c99952146328f0dc0f01e8135c2783466bd",
+            "mvcj.03a": "4d65790d7cc5a753c825c8df0009f86ada159628dc16277e4b10d1a83d971eec",
+            "mvcj.04a": "c5c022b2b54899fab0ad8d61e63da5c2f93141168a530dc0e4e00ef35723dab0",
+            "mvscj.key": "0427b37378764ca068d81cd141e5efc18b86ded23609d179a25fc4214b8672ab"
+          }
+        },
+        "roms/qsound.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+          }
+        }
+      },
+      "platform": "mame",
+      "profile": "mvsc-restoration-default",
+      "region": "us",
+      "variant": "default"
+    },
+    "default-mister": {
+      "destination_requirements": "Use the MiSTer core named by the included MRA.",
+      "inputs": [
+        "source-0427b37378764ca068d8",
+        "source-132316e99d02d197cd8b",
+        "source-1377705ffee025503b51",
+        "source-1be6ba60b3cc0e6b647c",
+        "source-1dfd50972c8796624051",
+        "source-37365288e38a8c41fb5d",
+        "source-402a848e3860f20cdcf3",
+        "source-4f3ceefa11958fd92f88",
+        "source-524a25bcd153be24594d",
+        "source-5587602fb97953d0cd95",
+        "source-565f2c1befc6dbcd727b",
+        "source-689b9f2e2f9105f6b6a4",
+        "source-6cb08b23e33cc97bd14c",
+        "source-8128ccc7a5634cb3756b",
+        "source-8b29a492800ec41c9818",
+        "source-971b949ca3ad2471bf5d",
+        "source-b460ea0d95c967e5276d",
+        "source-c94231770a7377bf6c78",
+        "source-d245405b8fa57b315300",
+        "source-dc29f2f0bf56d60408e9",
+        "source-e24119140931bc861bf7",
+        "source-fd0e680e0e1b14a5d1e9"
+      ],
+      "native_variant": null,
+      "outputs": {
+        "_Arcade/_Arcade Patches/_Restorations/Marvel vs. Capcom - Clash of Super Heroes (USA) [Restoration].mra": {
+          "sha256": "d0ce4d6531b563f22b1ca7f13537c265ee8367c763f498543f9266a96a8346d7"
+        },
+        "games/mame/mvscj.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+            "mvc.01": "565f2c1befc6dbcd727b65c8954d3263b1e8105cd16be3ff7399c0ff513d144e",
+            "mvc.02": "b460ea0d95c967e5276d0f1f6e0a68d3bcc6008ce7952b970069a211e460ec63",
+            "mvc.05a": "1dfd50972c8796624051857e16ddc2296932c39fb05ecfcd1bae6180a369285d",
+            "mvc.06a": "132316e99d02d197cd8b4b9227dccd9215f5f741bcd21d5abf5c3f07fb64354b",
+            "mvc.07": "8b29a492800ec41c9818f1cf880697b298af69c75d0dd6864ed06e65223930eb",
+            "mvc.08": "402a848e3860f20cdcf3ec80c640f27eaef36f4e7cd78a330913baedcd5356d8",
+            "mvc.09": "fd0e680e0e1b14a5d1e913ddaef37076dd80203326e305b1fe1f8070be0cd6b2",
+            "mvc.10": "e24119140931bc861bf791758af8eb375892260d8ffb633369ebedcbe21f172a",
+            "mvc.11m": "5587602fb97953d0cd951392b3bbaef2d317ae943ff2f6608c46cb627b7b16ca",
+            "mvc.12m": "971b949ca3ad2471bf5ddc5c87c10286eacba51c30b4cc2261328ec46732b920",
+            "mvc.13m": "689b9f2e2f9105f6b6a456e836a289c65caf642d9c7d246ea95c2db256f2ce0d",
+            "mvc.14m": "1be6ba60b3cc0e6b647c2a54ca06b948dbc72eb32efdead84bcaa1d2efd69db5",
+            "mvc.15m": "37365288e38a8c41fb5d2eb72808038478def8c8aa368d85816b70a89f6a6f55",
+            "mvc.16m": "c94231770a7377bf6c7817427f28b87db79f3be03287279e8a19bea34cca85be",
+            "mvc.17m": "dc29f2f0bf56d60408e9b9a2fcfae6c684f8be97712c94f146386c9bbb9ab46f",
+            "mvc.18m": "4f3ceefa11958fd92f88047f876e37a5a9a226ca9c28e3b9915a03f39a268947",
+            "mvc.19m": "d245405b8fa57b315300d915b9b5f96859bc31b9a97f653e370c7f0f28a1fc7f",
+            "mvc.20m": "6cb08b23e33cc97bd14c6bf0ed179c99952146328f0dc0f01e8135c2783466bd",
+            "mvcj.03a": "1377705ffee025503b519842ba1caf58be01706d419c3a1ca02f9c6b8683507b",
+            "mvcj.04a": "8128ccc7a5634cb3756b6bcf4cfa41870ab9aa896e48cabeb2e58013a3368df4",
+            "mvscj.key": "0427b37378764ca068d81cd141e5efc18b86ded23609d179a25fc4214b8672ab"
+          }
+        }
+      },
+      "platform": "mister",
+      "profile": "default",
+      "region": "us",
+      "variant": "default"
+    }
+  }
+}

@@ -1,0 +1,2974 @@
+{
+  "api": 1,
+  "execution": {
+    "common": {
+      "README.txt": {
+        "sha256": "66ad2a2a56e005db85e64d9bb74c91c4147efded7832886e3b6713678c25af5e"
+      },
+      "cps2_code_guard.py": {
+        "sha256": "d59963b17de67edeadb3ae70512ae38f5dc12df321c17ac76531901b2041db79"
+      },
+      "cps2_crypt.py": {
+        "sha256": "526e1ab489958ca4c2c118b6acd71e5a3e3f7d35f5a3da1ecaf331b2043135be"
+      },
+      "darksoft.py": {
+        "sha256": "6c17a895f0c54faeff147b8cea2b56d2fc75f2d1f656d1d671432f8243effa9b"
+      },
+      "darksoft_profiles.json": {
+        "sha256": "1d85cdbb7b1e0a86207b9f44b4620ea1e50f6467968fa38ccbdeda43809741c4"
+      },
+      "fbneo_names.json": {
+        "sha256": "0a7c1c003449df3136fbfeef6e99787a8300e0db95afa9695e64e0d3126179a7"
+      },
+      "fbneo_names.py": {
+        "sha256": "fda63f952720c74b8c9a3f6059d8eee7635b3a8da2c3933e4da17cb241d69a08"
+      },
+      "hiscore.py": {
+        "sha256": "8fa80f2651ffa4b505e4d7bfb8fd2cb7bcfadb4108ec7a3da2555a932bb9eeff"
+      },
+      "mra_assembly.py": {
+        "sha256": "12e8b9d5d9ca0a1c6b66388baa29b5fc4d52297a78004811c65a529b62022cc9"
+      },
+      "nsp.py": {
+        "sha256": "dfcc4787a88b49e0ab2232f9759493706c4ac54edc142f5dd7373fbfb60c3523"
+      },
+      "payload.py": {
+        "sha256": "0ab48a5c85850ebf00f785bfc46761bb8e6d829b752293b73aa50c5c2445f7d0"
+      },
+      "policy.py": {
+        "sha256": "b5f443fdf51dfc7678278e1f463ed765396cf4a905b8b50c72198c051c851348"
+      },
+      "source-kit.json": {
+        "sha256": "fb80d25b8ae030cbeef8e83cb4d09e1e7284ad454c98f9e5b4f92bb035e80830"
+      },
+      "stock_mame.py": {
+        "sha256": "571e9bac6ada61e8f322e7bfba1dbff7cc8c5f54714e1139ee1f5dfea7f898b1"
+      },
+      "switch_source.py": {
+        "sha256": "828ad6e0a760f252a43f91b38e83228b54455729d1b892dc3e6f1e2d88813e0d"
+      },
+      "verify.py": {
+        "sha256": "a0b71fd625045c426eb6de00f3a0439369a93742b668618917b49fc611208f9b"
+      },
+      "verify_output.py": {
+        "sha256": "14e38bc195574cb87e484f04f0ff490c4dbc97f923a08a5a7663906ef677da5c"
+      }
+    },
+    "keys": "switch-production-keys",
+    "manifest_sha256": "4a2836ee469076a13ace04e484eb56a6280e3ed3cd78d927c89f75bcd44af9e0",
+    "targets": {
+      "usf2j8-darksoft": {
+        "device_key": "rom-524a25bcd153be24594d",
+        "device_output": null,
+        "kit_mapping": {
+          "README.txt": "support/usf2-backport/README-original.txt"
+        },
+        "mapping": {
+          "darksoft/games/usf2_jp/NAME": "games/usf2_jp/NAME",
+          "darksoft/games/usf2_jp/flash.01": "games/usf2_jp/flash.01",
+          "darksoft/games/usf2_jp/flash.02": "games/usf2_jp/flash.02",
+          "darksoft/games/usf2_jp/flash.03": "games/usf2_jp/flash.03",
+          "darksoft/games/usf2_jp/flash.04": "games/usf2_jp/flash.04",
+          "darksoft/games/usf2_jp/flash.05": "games/usf2_jp/flash.05",
+          "darksoft/games/usf2_jp/flash.06": "games/usf2_jp/flash.06",
+          "darksoft/games/usf2_jp/flash.07": "games/usf2_jp/flash.07",
+          "darksoft/games/usf2_jp/flash.08": "games/usf2_jp/flash.08",
+          "darksoft/games/usf2_jp/flash.09": "games/usf2_jp/flash.09",
+          "darksoft/games/usf2_jp/flash.10": "games/usf2_jp/flash.10",
+          "darksoft/games/usf2_jp/flash.11": "games/usf2_jp/flash.11",
+          "darksoft/games/usf2_jp/flash.12": "games/usf2_jp/flash.12",
+          "darksoft/games/usf2_jp/key": "games/usf2_jp/key",
+          "darksoft/receipts/usf2_jp.json": "receipts/usf2_jp.json",
+          "darksoft/verification/dl-1425.bin": "support/usf2-backport/verification/dl-1425.bin"
+        },
+        "nsp": "game-3266ccd2c611bbae4f2f",
+        "outputs": {
+          "games/usf2_jp/NAME": {
+            "sha256": "f23fa969ab95f07580f2e9bb14fa3a9a468e4fb3d46414665394a52ac8b5b8b3"
+          },
+          "games/usf2_jp/flash.01": {
+            "sha256": "780567fff73a92b19588373429f62e9ff4627972e832c58af994d2ab831ba1fe"
+          },
+          "games/usf2_jp/flash.02": {
+            "sha256": "0adf31cf3a24c197f02f911a96e383b983cdc104a420a0b42fec60e9797a72bb"
+          },
+          "games/usf2_jp/flash.03": {
+            "sha256": "cd186873a53dc66fc9bd3e72d0968c529100e6e5121c81ae806efcffbb61a258"
+          },
+          "games/usf2_jp/flash.04": {
+            "sha256": "0a53598cac97561e866be6a89ab25fda7a2704a522bcf0562c124c40a64d20d4"
+          },
+          "games/usf2_jp/flash.05": {
+            "sha256": "03e5ba45e02a02b4b16d33183a64735c02da19ba44ca774e1f0030ce6f1ae9d0"
+          },
+          "games/usf2_jp/flash.06": {
+            "sha256": "6c26e2b0e8abbe43355d7e8a58342c650fad365226cbc6bdaad6f8be50ac714a"
+          },
+          "games/usf2_jp/flash.07": {
+            "sha256": "3215ebb4e71c889fc4815906349001b832a07b326a9e68a29373cbb0a0f6e70f"
+          },
+          "games/usf2_jp/flash.08": {
+            "sha256": "168cb57582980961fe5b5b317f56a4cb881023de5e5668a4e3b5d5e2de4ff52b"
+          },
+          "games/usf2_jp/flash.09": {
+            "sha256": "59c5aeb953c3f12980f9f47eceafd70930767f841a8ca5353af51addfe99ee9b"
+          },
+          "games/usf2_jp/flash.10": {
+            "sha256": "c20bd2b6e86f4a9bd1bf257bfa3fe6c408be06ecc2c591336e36b7b055222e38"
+          },
+          "games/usf2_jp/flash.11": {
+            "sha256": "d4f6bbbddea7cee3945ade87ae330d83ff111388dabff08b6488500f46535c5b"
+          },
+          "games/usf2_jp/flash.12": {
+            "sha256": "0cd81cf45b4cdd0c5d135b081b32c5ff9495ac0e1216c429a508efd043a5f43a"
+          },
+          "games/usf2_jp/key": {
+            "sha256": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca"
+          },
+          "receipts/usf2_jp.json": {
+            "sha256": "e04078585a96e1d439180ab2ed1454d13abe5fad7b358f768d4287d24b9d037e"
+          },
+          "support/usf2-backport/README-original.txt": {
+            "sha256": "66ad2a2a56e005db85e64d9bb74c91c4147efded7832886e3b6713678c25af5e"
+          },
+          "support/usf2-backport/verification/dl-1425.bin": {
+            "sha256": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+          }
+        },
+        "platform": "darksoft",
+        "profile": "usf2j8",
+        "region": "jp",
+        "sources": {
+          "dl-1425.bin": "rom-524a25bcd153be24594d",
+          "sfx.01": "rom-d537d760fa86c3d77cb5",
+          "sfx.02": "rom-45aa9b70ae78f1f29c38",
+          "sfx.09": "rom-4612b2b6e64b2c3ca2d6",
+          "sfx.11m": "rom-cbf9d809b1d5958d8898",
+          "sfx.12m": "rom-2197f85af99c7a2b4d61",
+          "sfx.13m": "rom-54a738964d44cbdc1dac",
+          "sfx.14m": "rom-6500f8613d48f7e880e2",
+          "sfx.15m": "rom-6666265d84da4a2b8155",
+          "sfx.16m": "rom-44b4a66645a2a982e009",
+          "sfx.17m": "rom-40df56cf82388684ad81",
+          "sfx.18m": "rom-5db3d68b3088f7596618",
+          "sfx.19m": "rom-c90642f04d64409110c5",
+          "sfx.20m": "rom-0f045013e1f0d04febe1",
+          "sfx.21m": "rom-eabc7eac8882a1d3600c",
+          "sfx.23m": "rom-4c5a2f8b746fa5a4a7ce",
+          "sfx.25m": "rom-d40e6a5ad1659368cde1",
+          "sfx.27m": "rom-569e44101fa2dd0ba5b4",
+          "sfxj.03d": "rom-ac7a8d48543f9c526929",
+          "sfxj.04a": "rom-6d782ac2d5a994bcf31a",
+          "sfxj.05": "rom-091ac51001654e957bc9",
+          "sfxj.06b": "rom-c981e15abcaecc4d7d73",
+          "sfxj.07a": "rom-2768b60c6442800b32e5",
+          "sfxj.08": "rom-1863b3049553b0a10865",
+          "ssf2xj.key": "rom-0e41159ac6190b24db92"
+        }
+      },
+      "usf2j8-fbneo": {
+        "device_key": "rom-524a25bcd153be24594d",
+        "device_output": "roms/qsound.zip",
+        "kit_mapping": {
+          "README.txt": "support/usf2-backport/README-original.txt"
+        },
+        "mapping": {
+          "fbneo/usf2j.zip": "roms/usf2j.zip",
+          "fbneo/verification/dl-1425.bin": "support/usf2-backport/verification/dl-1425.bin"
+        },
+        "nsp": "game-3266ccd2c611bbae4f2f",
+        "outputs": {
+          "roms/qsound.zip": {
+            "members": {
+              "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+            }
+          },
+          "roms/usf2j.zip": {
+            "members": {
+              "sfxj.05": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+              "sfxj.06b": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+              "ssf2xj.key": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca",
+              "usfx.08": "2e44d5bebb9cc13c427d9ef6d383e4e4b78a2623500cc1b3abe7bc04e46b480e",
+              "usfx.09": "511019ba1c13ae4f5d668752d848cd600b75e8054e37a93180b10bfe5d476981",
+              "usfx.14m": "d81b13f5378aaf515e57b67168a7c9f67f785f40a3afd76b675a5cc5c3885011",
+              "usfx.16m": "b91d0cf51a677d726d094811379275723370e4fc370b8e74240cd97708a27007",
+              "usfx.18m": "94c92267cae29a6c2cef8326d5a39f8b24641497355418b501028cfc99fb7b8d",
+              "usfx.20m": "00a65413147079e18efbea3493c83404c3f3ec84c06f957df67027f66dda13ee",
+              "usfxj.01": "7bebc55d24f175646f206e18ad0b7574ede4a425ea4aa5486c9d52dad49dea9a",
+              "usfxj.02": "539fdfb3114de2d674e33e4c15e632f7683f7ab974bca52bca5bef80f0653073",
+              "usfxj.03d": "17aa2c89b65d4ce52abefe9e1d6c8b47c9dc74fc48fe81f5cf7a99da47080cb5",
+              "usfxj.04a": "481814f5a3e05bcaf66f1e98552b8dc00e2f2f21c14e01e537e9c4d50fe33ba6",
+              "usfxj.07a": "c29d4d765c5a7ff8fb4865aa7494b84a06efd4773d7e443791d7056a514f46b1",
+              "usfxj.10": "ccaa5d00bad66c430b83650bdc9faf610a8510cdbb6739334504a83dfcd39cea",
+              "usfxj.11m": "8e57c866191e3e225f720723be4d9a0a5a5e1bb3f005e3e69f4bf08265a16769",
+              "usfxj.12m": "544a01615efc4ca06f4efeb3c379605830c2b5320d92ece9ccdc5b8eb3be8c60",
+              "usfxj.13m": "5a513649f3d38158c93308179b294e4e837b4afc93d935ab1a963da30d1fd271",
+              "usfxj.15m": "c67c1c715ae561e6f9c0c1346370d160b221f0d339346aa52dc9cfa9a98ebaa0",
+              "usfxj.17m": "a40935c0cce1672a34572cb735d58676dac5093c809f8c32c58a5445dfe15caa",
+              "usfxj.19m": "2a6d493c40a5cda071d9d0f7deca87b81e53c4a9b17f9d8b74cc0aae46d6e21c",
+              "usfxj.21m": "fd37d8aff9dec3803822aa5fd2744c7f147f6d3b91871ab0d7db2904125706c4",
+              "usfxj.22m": "6c26e2b0e8abbe43355d7e8a58342c650fad365226cbc6bdaad6f8be50ac714a",
+              "usfxj.23m": "720da42956b09f2708994494fd539b453dc063ee9f2fe59878b806d847e7ff69",
+              "usfxj.24m": "168cb57582980961fe5b5b317f56a4cb881023de5e5668a4e3b5d5e2de4ff52b",
+              "usfxj.25m": "cc55923f6ddb29de86e4cc618b60e2c1637745f532436e83bc8b8ec2d3b92da5",
+              "usfxj.26m": "c20bd2b6e86f4a9bd1bf257bfa3fe6c408be06ecc2c591336e36b7b055222e38",
+              "usfxj.27m": "2372e5fd2c1ab687880d442e53b0c37f444b96521b4a14d3d10299f505d8e720",
+              "usfxj.28m": "0cd81cf45b4cdd0c5d135b081b32c5ff9495ac0e1216c429a508efd043a5f43a",
+              "usfxj.q3": "2bea7cb6158da52b174a2c61b78b1a5b35257d199406d20a7faac4ef3c6d1688",
+              "usfxj.q4": "d950ddf3342cafbf4c1dc1ca94a5b432df2caf0fbec27b7d1929ba888025383b"
+            }
+          },
+          "support/usf2-backport/README-original.txt": {
+            "sha256": "66ad2a2a56e005db85e64d9bb74c91c4147efded7832886e3b6713678c25af5e"
+          },
+          "support/usf2-backport/verification/dl-1425.bin": {
+            "sha256": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+          }
+        },
+        "platform": "fbneo",
+        "profile": "usf2j8",
+        "region": "jp",
+        "sources": {
+          "dl-1425.bin": "rom-524a25bcd153be24594d",
+          "sfx.01": "rom-d537d760fa86c3d77cb5",
+          "sfx.02": "rom-45aa9b70ae78f1f29c38",
+          "sfx.09": "rom-4612b2b6e64b2c3ca2d6",
+          "sfx.11m": "rom-cbf9d809b1d5958d8898",
+          "sfx.12m": "rom-2197f85af99c7a2b4d61",
+          "sfx.13m": "rom-54a738964d44cbdc1dac",
+          "sfx.14m": "rom-6500f8613d48f7e880e2",
+          "sfx.15m": "rom-6666265d84da4a2b8155",
+          "sfx.16m": "rom-44b4a66645a2a982e009",
+          "sfx.17m": "rom-40df56cf82388684ad81",
+          "sfx.18m": "rom-5db3d68b3088f7596618",
+          "sfx.19m": "rom-c90642f04d64409110c5",
+          "sfx.20m": "rom-0f045013e1f0d04febe1",
+          "sfx.21m": "rom-eabc7eac8882a1d3600c",
+          "sfx.23m": "rom-4c5a2f8b746fa5a4a7ce",
+          "sfx.25m": "rom-d40e6a5ad1659368cde1",
+          "sfx.27m": "rom-569e44101fa2dd0ba5b4",
+          "sfxj.03d": "rom-ac7a8d48543f9c526929",
+          "sfxj.04a": "rom-6d782ac2d5a994bcf31a",
+          "sfxj.05": "rom-091ac51001654e957bc9",
+          "sfxj.06b": "rom-c981e15abcaecc4d7d73",
+          "sfxj.07a": "rom-2768b60c6442800b32e5",
+          "sfxj.08": "rom-1863b3049553b0a10865",
+          "ssf2xj.key": "rom-0e41159ac6190b24db92"
+        }
+      },
+      "usf2j8-hbmame": {
+        "device_key": "rom-524a25bcd153be24594d",
+        "device_output": "roms/qsound.zip",
+        "kit_mapping": {
+          "README.txt": "support/usf2-backport/README-original.txt"
+        },
+        "mapping": {
+          "hbmame/hiscore.py": "roms/hiscore.py",
+          "hbmame/usf2-hiscore.json": "roms/usf2-hiscore.json",
+          "hbmame/usf2j.zip": "roms/usf2j.zip"
+        },
+        "nsp": "game-3266ccd2c611bbae4f2f",
+        "outputs": {
+          "roms/hiscore.py": {
+            "sha256": "8fa80f2651ffa4b505e4d7bfb8fd2cb7bcfadb4108ec7a3da2555a932bb9eeff"
+          },
+          "roms/qsound.zip": {
+            "members": {
+              "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+            }
+          },
+          "roms/usf2-hiscore.json": {
+            "sha256": "faffd350e9c7a372575e4a14d31468cabba53536656f564db01a25b0722713be"
+          },
+          "roms/usf2j.zip": {
+            "members": {
+              "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+              "sfx.01": "7bebc55d24f175646f206e18ad0b7574ede4a425ea4aa5486c9d52dad49dea9a",
+              "sfx.02": "539fdfb3114de2d674e33e4c15e632f7683f7ab974bca52bca5bef80f0653073",
+              "sfx.09": "511019ba1c13ae4f5d668752d848cd600b75e8054e37a93180b10bfe5d476981",
+              "sfx.11m": "8e57c866191e3e225f720723be4d9a0a5a5e1bb3f005e3e69f4bf08265a16769",
+              "sfx.12m": "544a01615efc4ca06f4efeb3c379605830c2b5320d92ece9ccdc5b8eb3be8c60",
+              "sfx.13m": "5a513649f3d38158c93308179b294e4e837b4afc93d935ab1a963da30d1fd271",
+              "sfx.14m": "d81b13f5378aaf515e57b67168a7c9f67f785f40a3afd76b675a5cc5c3885011",
+              "sfx.15m": "c67c1c715ae561e6f9c0c1346370d160b221f0d339346aa52dc9cfa9a98ebaa0",
+              "sfx.16m": "b91d0cf51a677d726d094811379275723370e4fc370b8e74240cd97708a27007",
+              "sfx.17m": "a40935c0cce1672a34572cb735d58676dac5093c809f8c32c58a5445dfe15caa",
+              "sfx.18m": "94c92267cae29a6c2cef8326d5a39f8b24641497355418b501028cfc99fb7b8d",
+              "sfx.19m": "2a6d493c40a5cda071d9d0f7deca87b81e53c4a9b17f9d8b74cc0aae46d6e21c",
+              "sfx.20m": "00a65413147079e18efbea3493c83404c3f3ec84c06f957df67027f66dda13ee",
+              "sfx.21m": "fd37d8aff9dec3803822aa5fd2744c7f147f6d3b91871ab0d7db2904125706c4",
+              "sfx.23m": "720da42956b09f2708994494fd539b453dc063ee9f2fe59878b806d847e7ff69",
+              "sfx.25m": "cc55923f6ddb29de86e4cc618b60e2c1637745f532436e83bc8b8ec2d3b92da5",
+              "sfx.27m": "2372e5fd2c1ab687880d442e53b0c37f444b96521b4a14d3d10299f505d8e720",
+              "sfxj.03d": "17aa2c89b65d4ce52abefe9e1d6c8b47c9dc74fc48fe81f5cf7a99da47080cb5",
+              "sfxj.04a": "481814f5a3e05bcaf66f1e98552b8dc00e2f2f21c14e01e537e9c4d50fe33ba6",
+              "sfxj.05": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+              "sfxj.06b": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+              "sfxj.07a": "c29d4d765c5a7ff8fb4865aa7494b84a06efd4773d7e443791d7056a514f46b1",
+              "sfxj.08": "2e44d5bebb9cc13c427d9ef6d383e4e4b78a2623500cc1b3abe7bc04e46b480e",
+              "ssf2xj.key": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca",
+              "usf2.10": "ccaa5d00bad66c430b83650bdc9faf610a8510cdbb6739334504a83dfcd39cea",
+              "usf2.13m": "2bea7cb6158da52b174a2c61b78b1a5b35257d199406d20a7faac4ef3c6d1688",
+              "usf2.14m": "d950ddf3342cafbf4c1dc1ca94a5b432df2caf0fbec27b7d1929ba888025383b",
+              "usf2.29m": "6c26e2b0e8abbe43355d7e8a58342c650fad365226cbc6bdaad6f8be50ac714a",
+              "usf2.31m": "168cb57582980961fe5b5b317f56a4cb881023de5e5668a4e3b5d5e2de4ff52b",
+              "usf2.33m": "c20bd2b6e86f4a9bd1bf257bfa3fe6c408be06ecc2c591336e36b7b055222e38",
+              "usf2.35m": "0cd81cf45b4cdd0c5d135b081b32c5ff9495ac0e1216c429a508efd043a5f43a"
+            }
+          },
+          "support/usf2-backport/README-original.txt": {
+            "sha256": "66ad2a2a56e005db85e64d9bb74c91c4147efded7832886e3b6713678c25af5e"
+          }
+        },
+        "platform": "hbmame",
+        "profile": "usf2j8",
+        "region": "jp",
+        "shared_hiscore": {
+          "archive": "hbmame/usf2j.zip",
+          "machine": "usf2j",
+          "source": "hbmame/usf2-hiscore.json",
+          "text": "{\n  \"schema\": 1,\n  \"archives\": {\n    \"usf2j\": \"72f90b0b26d0188e78896624ef9922741dffbedf291f786475f44b45b483b268\",\n    \"usf2u\": \"35cc9f01cc321b96050d3a92e9077490c79e0722f8534779b6cf6faefa6adefa\"\n  }\n}\n"
+        },
+        "sources": {
+          "dl-1425.bin": "rom-524a25bcd153be24594d",
+          "sfx.01": "rom-d537d760fa86c3d77cb5",
+          "sfx.02": "rom-45aa9b70ae78f1f29c38",
+          "sfx.09": "rom-4612b2b6e64b2c3ca2d6",
+          "sfx.11m": "rom-cbf9d809b1d5958d8898",
+          "sfx.12m": "rom-2197f85af99c7a2b4d61",
+          "sfx.13m": "rom-54a738964d44cbdc1dac",
+          "sfx.14m": "rom-6500f8613d48f7e880e2",
+          "sfx.15m": "rom-6666265d84da4a2b8155",
+          "sfx.16m": "rom-44b4a66645a2a982e009",
+          "sfx.17m": "rom-40df56cf82388684ad81",
+          "sfx.18m": "rom-5db3d68b3088f7596618",
+          "sfx.19m": "rom-c90642f04d64409110c5",
+          "sfx.20m": "rom-0f045013e1f0d04febe1",
+          "sfx.21m": "rom-eabc7eac8882a1d3600c",
+          "sfx.23m": "rom-4c5a2f8b746fa5a4a7ce",
+          "sfx.25m": "rom-d40e6a5ad1659368cde1",
+          "sfx.27m": "rom-569e44101fa2dd0ba5b4",
+          "sfxj.03d": "rom-ac7a8d48543f9c526929",
+          "sfxj.04a": "rom-6d782ac2d5a994bcf31a",
+          "sfxj.05": "rom-091ac51001654e957bc9",
+          "sfxj.06b": "rom-c981e15abcaecc4d7d73",
+          "sfxj.07a": "rom-2768b60c6442800b32e5",
+          "sfxj.08": "rom-1863b3049553b0a10865",
+          "ssf2xj.key": "rom-0e41159ac6190b24db92"
+        }
+      },
+      "usf2j8-mame": {
+        "device_key": "rom-524a25bcd153be24594d",
+        "device_output": "roms/qsound.zip",
+        "kit_mapping": {
+          "README.txt": "support/usf2-backport/README-original.txt"
+        },
+        "mapping": {
+          "mame/hiscore.py": "roms/hiscore.py",
+          "mame/hsf2j.zip": "roms/hsf2j.zip",
+          "mame/usf2-hiscore.json": "roms/usf2-hiscore.json"
+        },
+        "nsp": "game-3266ccd2c611bbae4f2f",
+        "outputs": {
+          "roms/hiscore.py": {
+            "sha256": "8fa80f2651ffa4b505e4d7bfb8fd2cb7bcfadb4108ec7a3da2555a932bb9eeff"
+          },
+          "roms/hsf2j.zip": {
+            "members": {
+              "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+              "hs2.01": "7bebc55d24f175646f206e18ad0b7574ede4a425ea4aa5486c9d52dad49dea9a",
+              "hs2.02": "539fdfb3114de2d674e33e4c15e632f7683f7ab974bca52bca5bef80f0653073",
+              "hs2.11m": "efbf875f5ba89a46512757a998d4a0ba456aa580affa4b7e4bee1de2ba6c1085",
+              "hs2.13m": "7aa11286d023a3a207d67b647660c887d7185cdd99f05d545806cde67d51b8af",
+              "hs2.15m": "d4197c585601a926cee76f255dcaca6946ecb0bb93318973fe54849d1702a135",
+              "hs2.17m": "627e963a376e3147f642955a5066ecc3c994df0277f8419b80ece4f811736a40",
+              "hs2.19m": "6403bf157b3087acee0914950c2be70cf26480715542a03e16ebf432bcc6fc3a",
+              "hs2j.03c": "17aa2c89b65d4ce52abefe9e1d6c8b47c9dc74fc48fe81f5cf7a99da47080cb5",
+              "hs2j.04b": "481814f5a3e05bcaf66f1e98552b8dc00e2f2f21c14e01e537e9c4d50fe33ba6",
+              "hs2j.05": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+              "hs2j.06": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+              "hs2j.07": "c29d4d765c5a7ff8fb4865aa7494b84a06efd4773d7e443791d7056a514f46b1",
+              "hs2j.08": "2e44d5bebb9cc13c427d9ef6d383e4e4b78a2623500cc1b3abe7bc04e46b480e",
+              "hs2j.09": "511019ba1c13ae4f5d668752d848cd600b75e8054e37a93180b10bfe5d476981",
+              "hs2j.10": "ccaa5d00bad66c430b83650bdc9faf610a8510cdbb6739334504a83dfcd39cea",
+              "hsf2j.key": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca"
+            }
+          },
+          "roms/qsound.zip": {
+            "members": {
+              "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+            }
+          },
+          "roms/usf2-hiscore.json": {
+            "sha256": "f4eeee83dbf7279545ef0a00f8efad628de0416cad4692733289372e4ec6e99e"
+          },
+          "support/usf2-backport/README-original.txt": {
+            "sha256": "66ad2a2a56e005db85e64d9bb74c91c4147efded7832886e3b6713678c25af5e"
+          }
+        },
+        "platform": "mame",
+        "profile": "usf2j8",
+        "region": "jp",
+        "shared_hiscore": {
+          "archive": "mame/hsf2j.zip",
+          "machine": "hsf2j",
+          "source": "mame/usf2-hiscore.json",
+          "text": "{\n  \"schema\": 1,\n  \"archives\": {\n    \"hsf2j\": \"1ce0239b8b943a2b7644d0921f2e478f7e795a065fec422ffe30089086db6ac6\",\n    \"hsf2\": \"a6af20a354b40dac1bbe0f19038eb24abcd5d12b149091c6f0854d72515867ca\"\n  }\n}\n"
+        },
+        "sources": {
+          "dl-1425.bin": "rom-524a25bcd153be24594d",
+          "sfx.01": "rom-d537d760fa86c3d77cb5",
+          "sfx.02": "rom-45aa9b70ae78f1f29c38",
+          "sfx.09": "rom-4612b2b6e64b2c3ca2d6",
+          "sfx.11m": "rom-cbf9d809b1d5958d8898",
+          "sfx.12m": "rom-2197f85af99c7a2b4d61",
+          "sfx.13m": "rom-54a738964d44cbdc1dac",
+          "sfx.14m": "rom-6500f8613d48f7e880e2",
+          "sfx.15m": "rom-6666265d84da4a2b8155",
+          "sfx.16m": "rom-44b4a66645a2a982e009",
+          "sfx.17m": "rom-40df56cf82388684ad81",
+          "sfx.18m": "rom-5db3d68b3088f7596618",
+          "sfx.19m": "rom-c90642f04d64409110c5",
+          "sfx.20m": "rom-0f045013e1f0d04febe1",
+          "sfx.21m": "rom-eabc7eac8882a1d3600c",
+          "sfx.23m": "rom-4c5a2f8b746fa5a4a7ce",
+          "sfx.25m": "rom-d40e6a5ad1659368cde1",
+          "sfx.27m": "rom-569e44101fa2dd0ba5b4",
+          "sfxj.03d": "rom-ac7a8d48543f9c526929",
+          "sfxj.04a": "rom-6d782ac2d5a994bcf31a",
+          "sfxj.05": "rom-091ac51001654e957bc9",
+          "sfxj.06b": "rom-c981e15abcaecc4d7d73",
+          "sfxj.07a": "rom-2768b60c6442800b32e5",
+          "sfxj.08": "rom-1863b3049553b0a10865",
+          "ssf2xj.key": "rom-0e41159ac6190b24db92"
+        }
+      },
+      "usf2j8-mister": {
+        "device_key": "rom-524a25bcd153be24594d",
+        "device_output": null,
+        "kit_mapping": {
+          "README.txt": "support/usf2-backport/README-original.txt"
+        },
+        "mapping": {
+          "mister/_Arcade/_Arcade Patches/_Restorations/_Japan/Ultra Street Fighter II (Japan) [Backport].mra": "_Arcade/_Arcade Patches/_Restorations/_Japan/Ultra Street Fighter II (Japan) [Backport].mra",
+          "mister/_Arcade/cores/GPL-3.0.txt": "_Arcade/cores/licenses/jtcps2-cpsplus_20261222.rbf/usf2-backport/GPL-3.0.txt",
+          "mister/_Arcade/cores/SOURCE_AND_LICENSE.txt": "_Arcade/cores/licenses/jtcps2-cpsplus_20261222.rbf/usf2-backport/SOURCE_AND_LICENSE.txt",
+          "mister/_Arcade/cores/cps2_core_release.json": "_Arcade/cores/licenses/jtcps2-cpsplus_20261222.rbf/usf2-backport/cps2_core_release.json",
+          "mister/_Arcade/cores/jtcps2-cpsplus_20261222.rbf": "_Arcade/cores/jtcps2-cpsplus_20261222.rbf",
+          "mister/games/CPS+/usf2_arrange.zip": "games/CPS+/usf2_arrange.zip",
+          "mister/games/mame/usf2j.zip": "games/mame/usf2j.zip"
+        },
+        "nsp": "game-3266ccd2c611bbae4f2f",
+        "outputs": {
+          "_Arcade/_Arcade Patches/_Restorations/_Japan/Ultra Street Fighter II (Japan) [Backport].mra": {
+            "sha256": "e2f6a0b1caa080310ed7773910811221128d775b5bb7d1cd7bba960af3df59c3"
+          },
+          "_Arcade/cores/jtcps2-cpsplus_20261222.rbf": {
+            "sha256": "2f1cbb58c894b7b5639c1b9ef391fb53f2ce34cdfa691b7dd334a030db661aa3"
+          },
+          "_Arcade/cores/licenses/jtcps2-cpsplus_20261222.rbf/usf2-backport/GPL-3.0.txt": {
+            "sha256": "589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2"
+          },
+          "_Arcade/cores/licenses/jtcps2-cpsplus_20261222.rbf/usf2-backport/SOURCE_AND_LICENSE.txt": {
+            "sha256": "16b5880c12b34e53600d6e8015e18474e6ede7b549798c5e8dd02f8b554dc939"
+          },
+          "_Arcade/cores/licenses/jtcps2-cpsplus_20261222.rbf/usf2-backport/cps2_core_release.json": {
+            "sha256": "7dadf58ca30a79f57c160862b8e612fb1abfa48015db7b66c5e32c3459f2f880"
+          },
+          "games/CPS+/usf2_arrange.zip": {
+            "members": {
+              "usf2_arrange.cpk": "1ae3145798d2d8055e51f224709fd8e1ba977751e2773157ce52d770a830cb4d"
+            }
+          },
+          "games/mame/usf2j.zip": {
+            "members": {
+              "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+              "sfx.01": "7bebc55d24f175646f206e18ad0b7574ede4a425ea4aa5486c9d52dad49dea9a",
+              "sfx.02": "539fdfb3114de2d674e33e4c15e632f7683f7ab974bca52bca5bef80f0653073",
+              "sfx.09": "511019ba1c13ae4f5d668752d848cd600b75e8054e37a93180b10bfe5d476981",
+              "sfx.11m": "8e57c866191e3e225f720723be4d9a0a5a5e1bb3f005e3e69f4bf08265a16769",
+              "sfx.12m": "544a01615efc4ca06f4efeb3c379605830c2b5320d92ece9ccdc5b8eb3be8c60",
+              "sfx.13m": "5a513649f3d38158c93308179b294e4e837b4afc93d935ab1a963da30d1fd271",
+              "sfx.14m": "d81b13f5378aaf515e57b67168a7c9f67f785f40a3afd76b675a5cc5c3885011",
+              "sfx.15m": "c67c1c715ae561e6f9c0c1346370d160b221f0d339346aa52dc9cfa9a98ebaa0",
+              "sfx.16m": "b91d0cf51a677d726d094811379275723370e4fc370b8e74240cd97708a27007",
+              "sfx.17m": "a40935c0cce1672a34572cb735d58676dac5093c809f8c32c58a5445dfe15caa",
+              "sfx.18m": "94c92267cae29a6c2cef8326d5a39f8b24641497355418b501028cfc99fb7b8d",
+              "sfx.19m": "2a6d493c40a5cda071d9d0f7deca87b81e53c4a9b17f9d8b74cc0aae46d6e21c",
+              "sfx.20m": "00a65413147079e18efbea3493c83404c3f3ec84c06f957df67027f66dda13ee",
+              "sfx.21m": "fd37d8aff9dec3803822aa5fd2744c7f147f6d3b91871ab0d7db2904125706c4",
+              "sfx.23m": "720da42956b09f2708994494fd539b453dc063ee9f2fe59878b806d847e7ff69",
+              "sfx.25m": "cc55923f6ddb29de86e4cc618b60e2c1637745f532436e83bc8b8ec2d3b92da5",
+              "sfx.27m": "2372e5fd2c1ab687880d442e53b0c37f444b96521b4a14d3d10299f505d8e720",
+              "sfxj.03d": "17aa2c89b65d4ce52abefe9e1d6c8b47c9dc74fc48fe81f5cf7a99da47080cb5",
+              "sfxj.04a": "481814f5a3e05bcaf66f1e98552b8dc00e2f2f21c14e01e537e9c4d50fe33ba6",
+              "sfxj.05": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+              "sfxj.06b": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+              "sfxj.07a": "c29d4d765c5a7ff8fb4865aa7494b84a06efd4773d7e443791d7056a514f46b1",
+              "sfxj.08": "2e44d5bebb9cc13c427d9ef6d383e4e4b78a2623500cc1b3abe7bc04e46b480e",
+              "ssf2xj.key": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca",
+              "usf2.10": "ccaa5d00bad66c430b83650bdc9faf610a8510cdbb6739334504a83dfcd39cea",
+              "usf2.13m": "2bea7cb6158da52b174a2c61b78b1a5b35257d199406d20a7faac4ef3c6d1688",
+              "usf2.14m": "d950ddf3342cafbf4c1dc1ca94a5b432df2caf0fbec27b7d1929ba888025383b",
+              "usf2.29m": "6c26e2b0e8abbe43355d7e8a58342c650fad365226cbc6bdaad6f8be50ac714a",
+              "usf2.31m": "168cb57582980961fe5b5b317f56a4cb881023de5e5668a4e3b5d5e2de4ff52b",
+              "usf2.33m": "c20bd2b6e86f4a9bd1bf257bfa3fe6c408be06ecc2c591336e36b7b055222e38",
+              "usf2.35m": "0cd81cf45b4cdd0c5d135b081b32c5ff9495ac0e1216c429a508efd043a5f43a"
+            }
+          },
+          "support/usf2-backport/README-original.txt": {
+            "sha256": "66ad2a2a56e005db85e64d9bb74c91c4147efded7832886e3b6713678c25af5e"
+          }
+        },
+        "platform": "mister",
+        "profile": "usf2j8",
+        "region": "jp",
+        "sources": {
+          "dl-1425.bin": "rom-524a25bcd153be24594d",
+          "sfx.01": "rom-d537d760fa86c3d77cb5",
+          "sfx.02": "rom-45aa9b70ae78f1f29c38",
+          "sfx.09": "rom-4612b2b6e64b2c3ca2d6",
+          "sfx.11m": "rom-cbf9d809b1d5958d8898",
+          "sfx.12m": "rom-2197f85af99c7a2b4d61",
+          "sfx.13m": "rom-54a738964d44cbdc1dac",
+          "sfx.14m": "rom-6500f8613d48f7e880e2",
+          "sfx.15m": "rom-6666265d84da4a2b8155",
+          "sfx.16m": "rom-44b4a66645a2a982e009",
+          "sfx.17m": "rom-40df56cf82388684ad81",
+          "sfx.18m": "rom-5db3d68b3088f7596618",
+          "sfx.19m": "rom-c90642f04d64409110c5",
+          "sfx.20m": "rom-0f045013e1f0d04febe1",
+          "sfx.21m": "rom-eabc7eac8882a1d3600c",
+          "sfx.23m": "rom-4c5a2f8b746fa5a4a7ce",
+          "sfx.25m": "rom-d40e6a5ad1659368cde1",
+          "sfx.27m": "rom-569e44101fa2dd0ba5b4",
+          "sfxj.03d": "rom-ac7a8d48543f9c526929",
+          "sfxj.04a": "rom-6d782ac2d5a994bcf31a",
+          "sfxj.05": "rom-091ac51001654e957bc9",
+          "sfxj.06b": "rom-c981e15abcaecc4d7d73",
+          "sfxj.07a": "rom-2768b60c6442800b32e5",
+          "sfxj.08": "rom-1863b3049553b0a10865",
+          "ssf2xj.key": "rom-0e41159ac6190b24db92"
+        }
+      },
+      "usf2t8-darksoft": {
+        "device_key": "rom-524a25bcd153be24594d",
+        "device_output": null,
+        "kit_mapping": {
+          "README.txt": "support/usf2-backport/README-original.txt"
+        },
+        "mapping": {
+          "darksoft/games/usf2_us/NAME": "games/usf2_us/NAME",
+          "darksoft/games/usf2_us/flash.01": "games/usf2_us/flash.01",
+          "darksoft/games/usf2_us/flash.02": "games/usf2_us/flash.02",
+          "darksoft/games/usf2_us/flash.03": "games/usf2_us/flash.03",
+          "darksoft/games/usf2_us/flash.04": "games/usf2_us/flash.04",
+          "darksoft/games/usf2_us/flash.05": "games/usf2_us/flash.05",
+          "darksoft/games/usf2_us/flash.06": "games/usf2_us/flash.06",
+          "darksoft/games/usf2_us/flash.07": "games/usf2_us/flash.07",
+          "darksoft/games/usf2_us/flash.08": "games/usf2_us/flash.08",
+          "darksoft/games/usf2_us/flash.09": "games/usf2_us/flash.09",
+          "darksoft/games/usf2_us/flash.10": "games/usf2_us/flash.10",
+          "darksoft/games/usf2_us/flash.11": "games/usf2_us/flash.11",
+          "darksoft/games/usf2_us/flash.12": "games/usf2_us/flash.12",
+          "darksoft/games/usf2_us/key": "games/usf2_us/key",
+          "darksoft/receipts/usf2_us.json": "receipts/usf2_us.json",
+          "darksoft/verification/dl-1425.bin": "support/usf2-backport/verification/dl-1425.bin"
+        },
+        "nsp": "game-235c8f3d1a83d81703ac",
+        "outputs": {
+          "games/usf2_us/NAME": {
+            "sha256": "a697f7666544731bfbf6b8b3ad4268e2fd0cad6600355985c00ee89ba926336c"
+          },
+          "games/usf2_us/flash.01": {
+            "sha256": "ad6c348d2ae83f2bfd6e91b3d8ab2ca9df16349a568bb81891d2e0d304cfc407"
+          },
+          "games/usf2_us/flash.02": {
+            "sha256": "a6e3054be94f5586ecb994eacb226da8c41e6fa7b7ba52dface2252710e3ba73"
+          },
+          "games/usf2_us/flash.03": {
+            "sha256": "923175213090652460e58d831504b832820691ca3670c5b8bf2877f3380775f8"
+          },
+          "games/usf2_us/flash.04": {
+            "sha256": "bae1b0b001077425dbf145390c8231479364ae6d21330bbfc93efd60172b2fed"
+          },
+          "games/usf2_us/flash.05": {
+            "sha256": "7396f8f5c3d32e8a70201e36c07ff16b529b72b952d12e8e64e1d4fc66fdab30"
+          },
+          "games/usf2_us/flash.06": {
+            "sha256": "dcdb70f6a002a6fb769da189bdaadba26dc0d111e71268ef781892b9178670b7"
+          },
+          "games/usf2_us/flash.07": {
+            "sha256": "dc7c84558c8c8a78058ad04bc3dfeee843a181b818eb3d2989eef3137bbfa1b1"
+          },
+          "games/usf2_us/flash.08": {
+            "sha256": "a6bc4d38ff405ff3b5a7f3dc026bc289debc9ebf283dc5129fe3258dc1261ea4"
+          },
+          "games/usf2_us/flash.09": {
+            "sha256": "b8e4cada1e77e1364792821b14c041fcf2e9684fa261da2dcff7262493771bff"
+          },
+          "games/usf2_us/flash.10": {
+            "sha256": "ff374a30f87a8223ae39007376cc590a95e87eb4dd4b8d38b346aaba4924eb12"
+          },
+          "games/usf2_us/flash.11": {
+            "sha256": "e3f551d5f153ed12f703388199eb00e7024b4a7228d309b46eee42b15edf5bd2"
+          },
+          "games/usf2_us/flash.12": {
+            "sha256": "25f6b46196985a47f5ede966560b1c2b08590090bc34b854ca2ae2a95587a529"
+          },
+          "games/usf2_us/key": {
+            "sha256": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca"
+          },
+          "receipts/usf2_us.json": {
+            "sha256": "4d8f188498692be414a3824b004cf72112801efff5d5521a1195720dc0a7b011"
+          },
+          "support/usf2-backport/README-original.txt": {
+            "sha256": "66ad2a2a56e005db85e64d9bb74c91c4147efded7832886e3b6713678c25af5e"
+          },
+          "support/usf2-backport/verification/dl-1425.bin": {
+            "sha256": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+          }
+        },
+        "platform": "darksoft",
+        "profile": "usf2t8",
+        "region": "us",
+        "sources": {
+          "dl-1425.bin": "rom-524a25bcd153be24594d",
+          "sfx.01": "rom-d537d760fa86c3d77cb5",
+          "sfx.02": "rom-45aa9b70ae78f1f29c38",
+          "sfx.09": "rom-4612b2b6e64b2c3ca2d6",
+          "sfx.11m": "rom-cbf9d809b1d5958d8898",
+          "sfx.12m": "rom-2197f85af99c7a2b4d61",
+          "sfx.13m": "rom-54a738964d44cbdc1dac",
+          "sfx.14m": "rom-6500f8613d48f7e880e2",
+          "sfx.15m": "rom-6666265d84da4a2b8155",
+          "sfx.16m": "rom-44b4a66645a2a982e009",
+          "sfx.17m": "rom-40df56cf82388684ad81",
+          "sfx.18m": "rom-5db3d68b3088f7596618",
+          "sfx.19m": "rom-c90642f04d64409110c5",
+          "sfx.20m": "rom-0f045013e1f0d04febe1",
+          "sfx.21m": "rom-eabc7eac8882a1d3600c",
+          "sfx.23m": "rom-4c5a2f8b746fa5a4a7ce",
+          "sfx.25m": "rom-d40e6a5ad1659368cde1",
+          "sfx.27m": "rom-569e44101fa2dd0ba5b4",
+          "sfxj.03d": "rom-ac7a8d48543f9c526929",
+          "sfxj.04a": "rom-6d782ac2d5a994bcf31a",
+          "sfxj.05": "rom-091ac51001654e957bc9",
+          "sfxj.06b": "rom-c981e15abcaecc4d7d73",
+          "sfxj.07a": "rom-2768b60c6442800b32e5",
+          "sfxj.08": "rom-1863b3049553b0a10865",
+          "ssf2xj.key": "rom-0e41159ac6190b24db92"
+        }
+      },
+      "usf2t8-fbneo": {
+        "device_key": "rom-524a25bcd153be24594d",
+        "device_output": "roms/qsound.zip",
+        "kit_mapping": {
+          "README.txt": "support/usf2-backport/README-original.txt"
+        },
+        "mapping": {
+          "fbneo/usf2u.zip": "roms/usf2u.zip",
+          "fbneo/verification/dl-1425.bin": "support/usf2-backport/verification/dl-1425.bin"
+        },
+        "nsp": "game-235c8f3d1a83d81703ac",
+        "outputs": {
+          "roms/qsound.zip": {
+            "members": {
+              "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+            }
+          },
+          "roms/usf2u.zip": {
+            "members": {
+              "sfxj.05": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+              "sfxj.06b": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+              "ssf2xj.key": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca",
+              "usfx.01": "a4ea1845040e043b5fc9a36cda51afe65a9379be2a49d65c11232165147de308",
+              "usfx.02": "d009c4d05918146fe6c512e28027d964a51ab3786566a4203af52935fa9baf87",
+              "usfx.03d": "3ff8d8b08305828869c12a9805349346383ad7c362c5a6e255a94938c54c3033",
+              "usfx.04a": "def0c40fa1f1dc8a71d34a427d58ae4c92b57a1b0668c2afb0d21f4876cb085b",
+              "usfx.07a": "0a40ae2cdd2b45b90b4f3fd7af46303b914f65d1e1d18def3d45d6e455b111e4",
+              "usfx.08": "2e44d5bebb9cc13c427d9ef6d383e4e4b78a2623500cc1b3abe7bc04e46b480e",
+              "usfx.09": "40b3522620fa511980c80d072f32813741ccfc0a3b24985ec00786ceed04bede",
+              "usfx.10": "1691c7293529e935254472bc393210db48afc69f3f3883ed5fbd47db852365f7",
+              "usfx.11m": "24bdb7a55d658fd0ac3e6a9d50ef5197fd68cdd1de3fa7befa26faf15a24be6e",
+              "usfx.12m": "6654681ecc94d3bdb432221965ab4d2bcd4262e8e1b4f5b8f96356fb996c0439",
+              "usfx.13m": "41757289fb6e1066c7c2cf3f75ba0f7ee3eec93c53e9697314adbe38f4b38d53",
+              "usfx.14m": "c903fc159b805ee2a8df11454d96d3fe7d310d586f98269cb389338b4ad82d63",
+              "usfx.15m": "9337929e41bfa043b568147a9aa71a92e4373731ef15b0516a36f5cdbfc68a9e",
+              "usfx.16m": "2d5dc9147a6a5f27963c8338fbbba7a6ca96cd11e0619bd410f07c04dc57a236",
+              "usfx.17m": "7eb07fb0c941f32b93137bab79c97cc47cca732af744d078b87478801d05e03a",
+              "usfx.18m": "efdc5ed0e5393d47f237b78c60ee8fd13f31f4e8989edc9ede4d3a7226b1eef8",
+              "usfx.19m": "7a29fc328cb20a4c074ec0c4b62dcf3ab3d492d8029c1f38a4d91ac4930115ec",
+              "usfx.20m": "e0f34b07194e8b8ce63c2a37a4d8b43e6e19dd8de700003d4fd10aeb92becbab",
+              "usfx.21m": "ed9d754b72725665e0b1be6e43d64836d4fc49ecd54a24777e779989b82a197d",
+              "usfx.22m": "dcdb70f6a002a6fb769da189bdaadba26dc0d111e71268ef781892b9178670b7",
+              "usfx.23m": "2764fbd8c3d2037dc6d87c14426b547de82f9610fa35075f3d3c58725bcb7deb",
+              "usfx.24m": "a6bc4d38ff405ff3b5a7f3dc026bc289debc9ebf283dc5129fe3258dc1261ea4",
+              "usfx.25m": "913b093c6eb3b5aa82f41b48d32e60787b37b6f8131b033779cf4445a800e00e",
+              "usfx.26m": "ff374a30f87a8223ae39007376cc590a95e87eb4dd4b8d38b346aaba4924eb12",
+              "usfx.27m": "ee963ffd39b51e0abfaac1a18c19ef46101729b0abb961af60938c48111d6249",
+              "usfx.28m": "25f6b46196985a47f5ede966560b1c2b08590090bc34b854ca2ae2a95587a529",
+              "usfx.q3": "813e0679ba3409c28c042e22fd22847d01f583aff6ff58d29686b84c4011b17b",
+              "usfx.q4": "0c461b9beb018814d99beae880d6e67216b51afdd7e239e53161c7c8d23aa873"
+            }
+          },
+          "support/usf2-backport/README-original.txt": {
+            "sha256": "66ad2a2a56e005db85e64d9bb74c91c4147efded7832886e3b6713678c25af5e"
+          },
+          "support/usf2-backport/verification/dl-1425.bin": {
+            "sha256": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+          }
+        },
+        "platform": "fbneo",
+        "profile": "usf2t8",
+        "region": "us",
+        "sources": {
+          "dl-1425.bin": "rom-524a25bcd153be24594d",
+          "sfx.01": "rom-d537d760fa86c3d77cb5",
+          "sfx.02": "rom-45aa9b70ae78f1f29c38",
+          "sfx.09": "rom-4612b2b6e64b2c3ca2d6",
+          "sfx.11m": "rom-cbf9d809b1d5958d8898",
+          "sfx.12m": "rom-2197f85af99c7a2b4d61",
+          "sfx.13m": "rom-54a738964d44cbdc1dac",
+          "sfx.14m": "rom-6500f8613d48f7e880e2",
+          "sfx.15m": "rom-6666265d84da4a2b8155",
+          "sfx.16m": "rom-44b4a66645a2a982e009",
+          "sfx.17m": "rom-40df56cf82388684ad81",
+          "sfx.18m": "rom-5db3d68b3088f7596618",
+          "sfx.19m": "rom-c90642f04d64409110c5",
+          "sfx.20m": "rom-0f045013e1f0d04febe1",
+          "sfx.21m": "rom-eabc7eac8882a1d3600c",
+          "sfx.23m": "rom-4c5a2f8b746fa5a4a7ce",
+          "sfx.25m": "rom-d40e6a5ad1659368cde1",
+          "sfx.27m": "rom-569e44101fa2dd0ba5b4",
+          "sfxj.03d": "rom-ac7a8d48543f9c526929",
+          "sfxj.04a": "rom-6d782ac2d5a994bcf31a",
+          "sfxj.05": "rom-091ac51001654e957bc9",
+          "sfxj.06b": "rom-c981e15abcaecc4d7d73",
+          "sfxj.07a": "rom-2768b60c6442800b32e5",
+          "sfxj.08": "rom-1863b3049553b0a10865",
+          "ssf2xj.key": "rom-0e41159ac6190b24db92"
+        }
+      },
+      "usf2t8-hbmame": {
+        "device_key": "rom-524a25bcd153be24594d",
+        "device_output": "roms/qsound.zip",
+        "kit_mapping": {
+          "README.txt": "support/usf2-backport/README-original.txt"
+        },
+        "mapping": {
+          "hbmame/hiscore.py": "roms/hiscore.py",
+          "hbmame/usf2-hiscore.json": "roms/usf2-hiscore.json",
+          "hbmame/usf2u.zip": "roms/usf2u.zip"
+        },
+        "nsp": "game-235c8f3d1a83d81703ac",
+        "outputs": {
+          "roms/hiscore.py": {
+            "sha256": "8fa80f2651ffa4b505e4d7bfb8fd2cb7bcfadb4108ec7a3da2555a932bb9eeff"
+          },
+          "roms/qsound.zip": {
+            "members": {
+              "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+            }
+          },
+          "roms/usf2-hiscore.json": {
+            "sha256": "faffd350e9c7a372575e4a14d31468cabba53536656f564db01a25b0722713be"
+          },
+          "roms/usf2u.zip": {
+            "members": {
+              "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+              "sfx.01": "a4ea1845040e043b5fc9a36cda51afe65a9379be2a49d65c11232165147de308",
+              "sfx.02": "d009c4d05918146fe6c512e28027d964a51ab3786566a4203af52935fa9baf87",
+              "sfx.09": "40b3522620fa511980c80d072f32813741ccfc0a3b24985ec00786ceed04bede",
+              "sfx.11m": "24bdb7a55d658fd0ac3e6a9d50ef5197fd68cdd1de3fa7befa26faf15a24be6e",
+              "sfx.12m": "6654681ecc94d3bdb432221965ab4d2bcd4262e8e1b4f5b8f96356fb996c0439",
+              "sfx.13m": "41757289fb6e1066c7c2cf3f75ba0f7ee3eec93c53e9697314adbe38f4b38d53",
+              "sfx.14m": "c903fc159b805ee2a8df11454d96d3fe7d310d586f98269cb389338b4ad82d63",
+              "sfx.15m": "9337929e41bfa043b568147a9aa71a92e4373731ef15b0516a36f5cdbfc68a9e",
+              "sfx.16m": "2d5dc9147a6a5f27963c8338fbbba7a6ca96cd11e0619bd410f07c04dc57a236",
+              "sfx.17m": "7eb07fb0c941f32b93137bab79c97cc47cca732af744d078b87478801d05e03a",
+              "sfx.18m": "efdc5ed0e5393d47f237b78c60ee8fd13f31f4e8989edc9ede4d3a7226b1eef8",
+              "sfx.19m": "7a29fc328cb20a4c074ec0c4b62dcf3ab3d492d8029c1f38a4d91ac4930115ec",
+              "sfx.20m": "e0f34b07194e8b8ce63c2a37a4d8b43e6e19dd8de700003d4fd10aeb92becbab",
+              "sfx.21m": "ed9d754b72725665e0b1be6e43d64836d4fc49ecd54a24777e779989b82a197d",
+              "sfx.23m": "2764fbd8c3d2037dc6d87c14426b547de82f9610fa35075f3d3c58725bcb7deb",
+              "sfx.25m": "913b093c6eb3b5aa82f41b48d32e60787b37b6f8131b033779cf4445a800e00e",
+              "sfx.27m": "ee963ffd39b51e0abfaac1a18c19ef46101729b0abb961af60938c48111d6249",
+              "sfxj.03d": "3ff8d8b08305828869c12a9805349346383ad7c362c5a6e255a94938c54c3033",
+              "sfxj.04a": "def0c40fa1f1dc8a71d34a427d58ae4c92b57a1b0668c2afb0d21f4876cb085b",
+              "sfxj.05": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+              "sfxj.06b": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+              "sfxj.07a": "0a40ae2cdd2b45b90b4f3fd7af46303b914f65d1e1d18def3d45d6e455b111e4",
+              "sfxj.08": "2e44d5bebb9cc13c427d9ef6d383e4e4b78a2623500cc1b3abe7bc04e46b480e",
+              "ssf2xj.key": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca",
+              "usf2.10": "1691c7293529e935254472bc393210db48afc69f3f3883ed5fbd47db852365f7",
+              "usf2.13m": "813e0679ba3409c28c042e22fd22847d01f583aff6ff58d29686b84c4011b17b",
+              "usf2.14m": "0c461b9beb018814d99beae880d6e67216b51afdd7e239e53161c7c8d23aa873",
+              "usf2.29m": "dcdb70f6a002a6fb769da189bdaadba26dc0d111e71268ef781892b9178670b7",
+              "usf2.31m": "a6bc4d38ff405ff3b5a7f3dc026bc289debc9ebf283dc5129fe3258dc1261ea4",
+              "usf2.33m": "ff374a30f87a8223ae39007376cc590a95e87eb4dd4b8d38b346aaba4924eb12",
+              "usf2.35m": "25f6b46196985a47f5ede966560b1c2b08590090bc34b854ca2ae2a95587a529"
+            }
+          },
+          "support/usf2-backport/README-original.txt": {
+            "sha256": "66ad2a2a56e005db85e64d9bb74c91c4147efded7832886e3b6713678c25af5e"
+          }
+        },
+        "platform": "hbmame",
+        "profile": "usf2t8",
+        "region": "us",
+        "shared_hiscore": {
+          "archive": "hbmame/usf2u.zip",
+          "machine": "usf2u",
+          "source": "hbmame/usf2-hiscore.json",
+          "text": "{\n  \"schema\": 1,\n  \"archives\": {\n    \"usf2j\": \"72f90b0b26d0188e78896624ef9922741dffbedf291f786475f44b45b483b268\",\n    \"usf2u\": \"35cc9f01cc321b96050d3a92e9077490c79e0722f8534779b6cf6faefa6adefa\"\n  }\n}\n"
+        },
+        "sources": {
+          "dl-1425.bin": "rom-524a25bcd153be24594d",
+          "sfx.01": "rom-d537d760fa86c3d77cb5",
+          "sfx.02": "rom-45aa9b70ae78f1f29c38",
+          "sfx.09": "rom-4612b2b6e64b2c3ca2d6",
+          "sfx.11m": "rom-cbf9d809b1d5958d8898",
+          "sfx.12m": "rom-2197f85af99c7a2b4d61",
+          "sfx.13m": "rom-54a738964d44cbdc1dac",
+          "sfx.14m": "rom-6500f8613d48f7e880e2",
+          "sfx.15m": "rom-6666265d84da4a2b8155",
+          "sfx.16m": "rom-44b4a66645a2a982e009",
+          "sfx.17m": "rom-40df56cf82388684ad81",
+          "sfx.18m": "rom-5db3d68b3088f7596618",
+          "sfx.19m": "rom-c90642f04d64409110c5",
+          "sfx.20m": "rom-0f045013e1f0d04febe1",
+          "sfx.21m": "rom-eabc7eac8882a1d3600c",
+          "sfx.23m": "rom-4c5a2f8b746fa5a4a7ce",
+          "sfx.25m": "rom-d40e6a5ad1659368cde1",
+          "sfx.27m": "rom-569e44101fa2dd0ba5b4",
+          "sfxj.03d": "rom-ac7a8d48543f9c526929",
+          "sfxj.04a": "rom-6d782ac2d5a994bcf31a",
+          "sfxj.05": "rom-091ac51001654e957bc9",
+          "sfxj.06b": "rom-c981e15abcaecc4d7d73",
+          "sfxj.07a": "rom-2768b60c6442800b32e5",
+          "sfxj.08": "rom-1863b3049553b0a10865",
+          "ssf2xj.key": "rom-0e41159ac6190b24db92"
+        }
+      },
+      "usf2t8-mame": {
+        "device_key": "rom-524a25bcd153be24594d",
+        "device_output": "roms/qsound.zip",
+        "kit_mapping": {
+          "README.txt": "support/usf2-backport/README-original.txt"
+        },
+        "mapping": {
+          "mame/hiscore.py": "roms/hiscore.py",
+          "mame/hsf2.zip": "roms/hsf2.zip",
+          "mame/usf2-hiscore.json": "roms/usf2-hiscore.json"
+        },
+        "nsp": "game-235c8f3d1a83d81703ac",
+        "outputs": {
+          "roms/hiscore.py": {
+            "sha256": "8fa80f2651ffa4b505e4d7bfb8fd2cb7bcfadb4108ec7a3da2555a932bb9eeff"
+          },
+          "roms/hsf2.zip": {
+            "members": {
+              "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+              "hs2.01": "a4ea1845040e043b5fc9a36cda51afe65a9379be2a49d65c11232165147de308",
+              "hs2.02": "d009c4d05918146fe6c512e28027d964a51ab3786566a4203af52935fa9baf87",
+              "hs2.05": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+              "hs2.06": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+              "hs2.07": "0a40ae2cdd2b45b90b4f3fd7af46303b914f65d1e1d18def3d45d6e455b111e4",
+              "hs2.08": "2e44d5bebb9cc13c427d9ef6d383e4e4b78a2623500cc1b3abe7bc04e46b480e",
+              "hs2.09": "40b3522620fa511980c80d072f32813741ccfc0a3b24985ec00786ceed04bede",
+              "hs2.10": "1691c7293529e935254472bc393210db48afc69f3f3883ed5fbd47db852365f7",
+              "hs2.11m": "4101e946e13bd1773fd741ea4bbb99850c36589c740b92045bb4ff6b1eaddfae",
+              "hs2.13m": "7a83cc63a13ecf2e387427307c0d034af4ace3e633bfbc5553a45472b3fcccd2",
+              "hs2.15m": "f2e4a78a821d9766243a85b8faffd198d503510e5ba0fb0091a53735222a4f11",
+              "hs2.17m": "aabf370dec66ac0a5b755fce020e1cb0bb2f5a02d6fd559139276ce60902e81a",
+              "hs2.19m": "d3212178cfdeaa7a44c6b106decd8049cb407b2ad9b0b0ca1c22224cd7deaa8d",
+              "hs2u.03": "3ff8d8b08305828869c12a9805349346383ad7c362c5a6e255a94938c54c3033",
+              "hs2u.04": "def0c40fa1f1dc8a71d34a427d58ae4c92b57a1b0668c2afb0d21f4876cb085b",
+              "hsf2.key": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca"
+            }
+          },
+          "roms/qsound.zip": {
+            "members": {
+              "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+            }
+          },
+          "roms/usf2-hiscore.json": {
+            "sha256": "f4eeee83dbf7279545ef0a00f8efad628de0416cad4692733289372e4ec6e99e"
+          },
+          "support/usf2-backport/README-original.txt": {
+            "sha256": "66ad2a2a56e005db85e64d9bb74c91c4147efded7832886e3b6713678c25af5e"
+          }
+        },
+        "platform": "mame",
+        "profile": "usf2t8",
+        "region": "us",
+        "shared_hiscore": {
+          "archive": "mame/hsf2.zip",
+          "machine": "hsf2",
+          "source": "mame/usf2-hiscore.json",
+          "text": "{\n  \"schema\": 1,\n  \"archives\": {\n    \"hsf2j\": \"1ce0239b8b943a2b7644d0921f2e478f7e795a065fec422ffe30089086db6ac6\",\n    \"hsf2\": \"a6af20a354b40dac1bbe0f19038eb24abcd5d12b149091c6f0854d72515867ca\"\n  }\n}\n"
+        },
+        "sources": {
+          "dl-1425.bin": "rom-524a25bcd153be24594d",
+          "sfx.01": "rom-d537d760fa86c3d77cb5",
+          "sfx.02": "rom-45aa9b70ae78f1f29c38",
+          "sfx.09": "rom-4612b2b6e64b2c3ca2d6",
+          "sfx.11m": "rom-cbf9d809b1d5958d8898",
+          "sfx.12m": "rom-2197f85af99c7a2b4d61",
+          "sfx.13m": "rom-54a738964d44cbdc1dac",
+          "sfx.14m": "rom-6500f8613d48f7e880e2",
+          "sfx.15m": "rom-6666265d84da4a2b8155",
+          "sfx.16m": "rom-44b4a66645a2a982e009",
+          "sfx.17m": "rom-40df56cf82388684ad81",
+          "sfx.18m": "rom-5db3d68b3088f7596618",
+          "sfx.19m": "rom-c90642f04d64409110c5",
+          "sfx.20m": "rom-0f045013e1f0d04febe1",
+          "sfx.21m": "rom-eabc7eac8882a1d3600c",
+          "sfx.23m": "rom-4c5a2f8b746fa5a4a7ce",
+          "sfx.25m": "rom-d40e6a5ad1659368cde1",
+          "sfx.27m": "rom-569e44101fa2dd0ba5b4",
+          "sfxj.03d": "rom-ac7a8d48543f9c526929",
+          "sfxj.04a": "rom-6d782ac2d5a994bcf31a",
+          "sfxj.05": "rom-091ac51001654e957bc9",
+          "sfxj.06b": "rom-c981e15abcaecc4d7d73",
+          "sfxj.07a": "rom-2768b60c6442800b32e5",
+          "sfxj.08": "rom-1863b3049553b0a10865",
+          "ssf2xj.key": "rom-0e41159ac6190b24db92"
+        }
+      },
+      "usf2t8-mister": {
+        "device_key": "rom-524a25bcd153be24594d",
+        "device_output": null,
+        "kit_mapping": {
+          "README.txt": "support/usf2-backport/README-original.txt"
+        },
+        "mapping": {
+          "mister/_Arcade/_Arcade Patches/_Restorations/Ultra Street Fighter II (USA) [Backport].mra": "_Arcade/_Arcade Patches/_Restorations/Ultra Street Fighter II (USA) [Backport].mra",
+          "mister/_Arcade/cores/GPL-3.0.txt": "_Arcade/cores/licenses/jtcps2-cpsplus_20261222.rbf/usf2-backport/GPL-3.0.txt",
+          "mister/_Arcade/cores/SOURCE_AND_LICENSE.txt": "_Arcade/cores/licenses/jtcps2-cpsplus_20261222.rbf/usf2-backport/SOURCE_AND_LICENSE.txt",
+          "mister/_Arcade/cores/cps2_core_release.json": "_Arcade/cores/licenses/jtcps2-cpsplus_20261222.rbf/usf2-backport/cps2_core_release.json",
+          "mister/_Arcade/cores/jtcps2-cpsplus_20261222.rbf": "_Arcade/cores/jtcps2-cpsplus_20261222.rbf",
+          "mister/games/CPS+/usf2_arrange.zip": "games/CPS+/usf2_arrange.zip",
+          "mister/games/mame/usf2u.zip": "games/mame/usf2u.zip"
+        },
+        "nsp": "game-235c8f3d1a83d81703ac",
+        "outputs": {
+          "_Arcade/_Arcade Patches/_Restorations/Ultra Street Fighter II (USA) [Backport].mra": {
+            "sha256": "5853ce8e23726c244a128b1670d9c1d5cc37ea08d5a3c215a6f7f17f6341aa04"
+          },
+          "_Arcade/cores/jtcps2-cpsplus_20261222.rbf": {
+            "sha256": "2f1cbb58c894b7b5639c1b9ef391fb53f2ce34cdfa691b7dd334a030db661aa3"
+          },
+          "_Arcade/cores/licenses/jtcps2-cpsplus_20261222.rbf/usf2-backport/GPL-3.0.txt": {
+            "sha256": "589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2"
+          },
+          "_Arcade/cores/licenses/jtcps2-cpsplus_20261222.rbf/usf2-backport/SOURCE_AND_LICENSE.txt": {
+            "sha256": "16b5880c12b34e53600d6e8015e18474e6ede7b549798c5e8dd02f8b554dc939"
+          },
+          "_Arcade/cores/licenses/jtcps2-cpsplus_20261222.rbf/usf2-backport/cps2_core_release.json": {
+            "sha256": "7dadf58ca30a79f57c160862b8e612fb1abfa48015db7b66c5e32c3459f2f880"
+          },
+          "games/CPS+/usf2_arrange.zip": {
+            "members": {
+              "usf2_arrange.cpk": "1ae3145798d2d8055e51f224709fd8e1ba977751e2773157ce52d770a830cb4d"
+            }
+          },
+          "games/mame/usf2u.zip": {
+            "members": {
+              "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+              "sfx.01": "a4ea1845040e043b5fc9a36cda51afe65a9379be2a49d65c11232165147de308",
+              "sfx.02": "d009c4d05918146fe6c512e28027d964a51ab3786566a4203af52935fa9baf87",
+              "sfx.09": "40b3522620fa511980c80d072f32813741ccfc0a3b24985ec00786ceed04bede",
+              "sfx.11m": "24bdb7a55d658fd0ac3e6a9d50ef5197fd68cdd1de3fa7befa26faf15a24be6e",
+              "sfx.12m": "6654681ecc94d3bdb432221965ab4d2bcd4262e8e1b4f5b8f96356fb996c0439",
+              "sfx.13m": "41757289fb6e1066c7c2cf3f75ba0f7ee3eec93c53e9697314adbe38f4b38d53",
+              "sfx.14m": "c903fc159b805ee2a8df11454d96d3fe7d310d586f98269cb389338b4ad82d63",
+              "sfx.15m": "9337929e41bfa043b568147a9aa71a92e4373731ef15b0516a36f5cdbfc68a9e",
+              "sfx.16m": "2d5dc9147a6a5f27963c8338fbbba7a6ca96cd11e0619bd410f07c04dc57a236",
+              "sfx.17m": "7eb07fb0c941f32b93137bab79c97cc47cca732af744d078b87478801d05e03a",
+              "sfx.18m": "efdc5ed0e5393d47f237b78c60ee8fd13f31f4e8989edc9ede4d3a7226b1eef8",
+              "sfx.19m": "7a29fc328cb20a4c074ec0c4b62dcf3ab3d492d8029c1f38a4d91ac4930115ec",
+              "sfx.20m": "e0f34b07194e8b8ce63c2a37a4d8b43e6e19dd8de700003d4fd10aeb92becbab",
+              "sfx.21m": "ed9d754b72725665e0b1be6e43d64836d4fc49ecd54a24777e779989b82a197d",
+              "sfx.23m": "2764fbd8c3d2037dc6d87c14426b547de82f9610fa35075f3d3c58725bcb7deb",
+              "sfx.25m": "913b093c6eb3b5aa82f41b48d32e60787b37b6f8131b033779cf4445a800e00e",
+              "sfx.27m": "ee963ffd39b51e0abfaac1a18c19ef46101729b0abb961af60938c48111d6249",
+              "sfxj.03d": "3ff8d8b08305828869c12a9805349346383ad7c362c5a6e255a94938c54c3033",
+              "sfxj.04a": "def0c40fa1f1dc8a71d34a427d58ae4c92b57a1b0668c2afb0d21f4876cb085b",
+              "sfxj.05": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+              "sfxj.06b": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+              "sfxj.07a": "0a40ae2cdd2b45b90b4f3fd7af46303b914f65d1e1d18def3d45d6e455b111e4",
+              "sfxj.08": "2e44d5bebb9cc13c427d9ef6d383e4e4b78a2623500cc1b3abe7bc04e46b480e",
+              "ssf2xj.key": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca",
+              "usf2.10": "1691c7293529e935254472bc393210db48afc69f3f3883ed5fbd47db852365f7",
+              "usf2.13m": "813e0679ba3409c28c042e22fd22847d01f583aff6ff58d29686b84c4011b17b",
+              "usf2.14m": "0c461b9beb018814d99beae880d6e67216b51afdd7e239e53161c7c8d23aa873",
+              "usf2.29m": "dcdb70f6a002a6fb769da189bdaadba26dc0d111e71268ef781892b9178670b7",
+              "usf2.31m": "a6bc4d38ff405ff3b5a7f3dc026bc289debc9ebf283dc5129fe3258dc1261ea4",
+              "usf2.33m": "ff374a30f87a8223ae39007376cc590a95e87eb4dd4b8d38b346aaba4924eb12",
+              "usf2.35m": "25f6b46196985a47f5ede966560b1c2b08590090bc34b854ca2ae2a95587a529"
+            }
+          },
+          "support/usf2-backport/README-original.txt": {
+            "sha256": "66ad2a2a56e005db85e64d9bb74c91c4147efded7832886e3b6713678c25af5e"
+          }
+        },
+        "platform": "mister",
+        "profile": "usf2t8",
+        "region": "us",
+        "sources": {
+          "dl-1425.bin": "rom-524a25bcd153be24594d",
+          "sfx.01": "rom-d537d760fa86c3d77cb5",
+          "sfx.02": "rom-45aa9b70ae78f1f29c38",
+          "sfx.09": "rom-4612b2b6e64b2c3ca2d6",
+          "sfx.11m": "rom-cbf9d809b1d5958d8898",
+          "sfx.12m": "rom-2197f85af99c7a2b4d61",
+          "sfx.13m": "rom-54a738964d44cbdc1dac",
+          "sfx.14m": "rom-6500f8613d48f7e880e2",
+          "sfx.15m": "rom-6666265d84da4a2b8155",
+          "sfx.16m": "rom-44b4a66645a2a982e009",
+          "sfx.17m": "rom-40df56cf82388684ad81",
+          "sfx.18m": "rom-5db3d68b3088f7596618",
+          "sfx.19m": "rom-c90642f04d64409110c5",
+          "sfx.20m": "rom-0f045013e1f0d04febe1",
+          "sfx.21m": "rom-eabc7eac8882a1d3600c",
+          "sfx.23m": "rom-4c5a2f8b746fa5a4a7ce",
+          "sfx.25m": "rom-d40e6a5ad1659368cde1",
+          "sfx.27m": "rom-569e44101fa2dd0ba5b4",
+          "sfxj.03d": "rom-ac7a8d48543f9c526929",
+          "sfxj.04a": "rom-6d782ac2d5a994bcf31a",
+          "sfxj.05": "rom-091ac51001654e957bc9",
+          "sfxj.06b": "rom-c981e15abcaecc4d7d73",
+          "sfxj.07a": "rom-2768b60c6442800b32e5",
+          "sfxj.08": "rom-1863b3049553b0a10865",
+          "ssf2xj.key": "rom-0e41159ac6190b24db92"
+        }
+      }
+    }
+  },
+  "game_version": "rc10",
+  "kit_revision": 3,
+  "manifest_sha256": "4a2836ee469076a13ace04e484eb56a6280e3ed3cd78d927c89f75bcd44af9e0",
+  "native_outputs": {
+    "README.txt": {
+      "sha256": "66ad2a2a56e005db85e64d9bb74c91c4147efded7832886e3b6713678c25af5e"
+    },
+    "cps2_code_guard.py": {
+      "sha256": "d59963b17de67edeadb3ae70512ae38f5dc12df321c17ac76531901b2041db79"
+    },
+    "cps2_crypt.py": {
+      "sha256": "526e1ab489958ca4c2c118b6acd71e5a3e3f7d35f5a3da1ecaf331b2043135be"
+    },
+    "darksoft.py": {
+      "sha256": "6c17a895f0c54faeff147b8cea2b56d2fc75f2d1f656d1d671432f8243effa9b"
+    },
+    "darksoft/games/usf2_jp/NAME": {
+      "sha256": "f23fa969ab95f07580f2e9bb14fa3a9a468e4fb3d46414665394a52ac8b5b8b3"
+    },
+    "darksoft/games/usf2_jp/flash.01": {
+      "sha256": "780567fff73a92b19588373429f62e9ff4627972e832c58af994d2ab831ba1fe"
+    },
+    "darksoft/games/usf2_jp/flash.02": {
+      "sha256": "0adf31cf3a24c197f02f911a96e383b983cdc104a420a0b42fec60e9797a72bb"
+    },
+    "darksoft/games/usf2_jp/flash.03": {
+      "sha256": "cd186873a53dc66fc9bd3e72d0968c529100e6e5121c81ae806efcffbb61a258"
+    },
+    "darksoft/games/usf2_jp/flash.04": {
+      "sha256": "0a53598cac97561e866be6a89ab25fda7a2704a522bcf0562c124c40a64d20d4"
+    },
+    "darksoft/games/usf2_jp/flash.05": {
+      "sha256": "03e5ba45e02a02b4b16d33183a64735c02da19ba44ca774e1f0030ce6f1ae9d0"
+    },
+    "darksoft/games/usf2_jp/flash.06": {
+      "sha256": "6c26e2b0e8abbe43355d7e8a58342c650fad365226cbc6bdaad6f8be50ac714a"
+    },
+    "darksoft/games/usf2_jp/flash.07": {
+      "sha256": "3215ebb4e71c889fc4815906349001b832a07b326a9e68a29373cbb0a0f6e70f"
+    },
+    "darksoft/games/usf2_jp/flash.08": {
+      "sha256": "168cb57582980961fe5b5b317f56a4cb881023de5e5668a4e3b5d5e2de4ff52b"
+    },
+    "darksoft/games/usf2_jp/flash.09": {
+      "sha256": "59c5aeb953c3f12980f9f47eceafd70930767f841a8ca5353af51addfe99ee9b"
+    },
+    "darksoft/games/usf2_jp/flash.10": {
+      "sha256": "c20bd2b6e86f4a9bd1bf257bfa3fe6c408be06ecc2c591336e36b7b055222e38"
+    },
+    "darksoft/games/usf2_jp/flash.11": {
+      "sha256": "d4f6bbbddea7cee3945ade87ae330d83ff111388dabff08b6488500f46535c5b"
+    },
+    "darksoft/games/usf2_jp/flash.12": {
+      "sha256": "0cd81cf45b4cdd0c5d135b081b32c5ff9495ac0e1216c429a508efd043a5f43a"
+    },
+    "darksoft/games/usf2_jp/key": {
+      "sha256": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca"
+    },
+    "darksoft/games/usf2_us/NAME": {
+      "sha256": "a697f7666544731bfbf6b8b3ad4268e2fd0cad6600355985c00ee89ba926336c"
+    },
+    "darksoft/games/usf2_us/flash.01": {
+      "sha256": "ad6c348d2ae83f2bfd6e91b3d8ab2ca9df16349a568bb81891d2e0d304cfc407"
+    },
+    "darksoft/games/usf2_us/flash.02": {
+      "sha256": "a6e3054be94f5586ecb994eacb226da8c41e6fa7b7ba52dface2252710e3ba73"
+    },
+    "darksoft/games/usf2_us/flash.03": {
+      "sha256": "923175213090652460e58d831504b832820691ca3670c5b8bf2877f3380775f8"
+    },
+    "darksoft/games/usf2_us/flash.04": {
+      "sha256": "bae1b0b001077425dbf145390c8231479364ae6d21330bbfc93efd60172b2fed"
+    },
+    "darksoft/games/usf2_us/flash.05": {
+      "sha256": "7396f8f5c3d32e8a70201e36c07ff16b529b72b952d12e8e64e1d4fc66fdab30"
+    },
+    "darksoft/games/usf2_us/flash.06": {
+      "sha256": "dcdb70f6a002a6fb769da189bdaadba26dc0d111e71268ef781892b9178670b7"
+    },
+    "darksoft/games/usf2_us/flash.07": {
+      "sha256": "dc7c84558c8c8a78058ad04bc3dfeee843a181b818eb3d2989eef3137bbfa1b1"
+    },
+    "darksoft/games/usf2_us/flash.08": {
+      "sha256": "a6bc4d38ff405ff3b5a7f3dc026bc289debc9ebf283dc5129fe3258dc1261ea4"
+    },
+    "darksoft/games/usf2_us/flash.09": {
+      "sha256": "b8e4cada1e77e1364792821b14c041fcf2e9684fa261da2dcff7262493771bff"
+    },
+    "darksoft/games/usf2_us/flash.10": {
+      "sha256": "ff374a30f87a8223ae39007376cc590a95e87eb4dd4b8d38b346aaba4924eb12"
+    },
+    "darksoft/games/usf2_us/flash.11": {
+      "sha256": "e3f551d5f153ed12f703388199eb00e7024b4a7228d309b46eee42b15edf5bd2"
+    },
+    "darksoft/games/usf2_us/flash.12": {
+      "sha256": "25f6b46196985a47f5ede966560b1c2b08590090bc34b854ca2ae2a95587a529"
+    },
+    "darksoft/games/usf2_us/key": {
+      "sha256": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca"
+    },
+    "darksoft/receipts/usf2_jp.json": {
+      "sha256": "e04078585a96e1d439180ab2ed1454d13abe5fad7b358f768d4287d24b9d037e"
+    },
+    "darksoft/receipts/usf2_us.json": {
+      "sha256": "4d8f188498692be414a3824b004cf72112801efff5d5521a1195720dc0a7b011"
+    },
+    "darksoft/verification/dl-1425.bin": {
+      "sha256": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+    },
+    "darksoft_profiles.json": {
+      "sha256": "1d85cdbb7b1e0a86207b9f44b4620ea1e50f6467968fa38ccbdeda43809741c4"
+    },
+    "fbneo/usf2j.zip": {
+      "members": {
+        "sfxj.05": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+        "sfxj.06b": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+        "ssf2xj.key": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca",
+        "usfx.08": "2e44d5bebb9cc13c427d9ef6d383e4e4b78a2623500cc1b3abe7bc04e46b480e",
+        "usfx.09": "511019ba1c13ae4f5d668752d848cd600b75e8054e37a93180b10bfe5d476981",
+        "usfx.14m": "d81b13f5378aaf515e57b67168a7c9f67f785f40a3afd76b675a5cc5c3885011",
+        "usfx.16m": "b91d0cf51a677d726d094811379275723370e4fc370b8e74240cd97708a27007",
+        "usfx.18m": "94c92267cae29a6c2cef8326d5a39f8b24641497355418b501028cfc99fb7b8d",
+        "usfx.20m": "00a65413147079e18efbea3493c83404c3f3ec84c06f957df67027f66dda13ee",
+        "usfxj.01": "7bebc55d24f175646f206e18ad0b7574ede4a425ea4aa5486c9d52dad49dea9a",
+        "usfxj.02": "539fdfb3114de2d674e33e4c15e632f7683f7ab974bca52bca5bef80f0653073",
+        "usfxj.03d": "17aa2c89b65d4ce52abefe9e1d6c8b47c9dc74fc48fe81f5cf7a99da47080cb5",
+        "usfxj.04a": "481814f5a3e05bcaf66f1e98552b8dc00e2f2f21c14e01e537e9c4d50fe33ba6",
+        "usfxj.07a": "c29d4d765c5a7ff8fb4865aa7494b84a06efd4773d7e443791d7056a514f46b1",
+        "usfxj.10": "ccaa5d00bad66c430b83650bdc9faf610a8510cdbb6739334504a83dfcd39cea",
+        "usfxj.11m": "8e57c866191e3e225f720723be4d9a0a5a5e1bb3f005e3e69f4bf08265a16769",
+        "usfxj.12m": "544a01615efc4ca06f4efeb3c379605830c2b5320d92ece9ccdc5b8eb3be8c60",
+        "usfxj.13m": "5a513649f3d38158c93308179b294e4e837b4afc93d935ab1a963da30d1fd271",
+        "usfxj.15m": "c67c1c715ae561e6f9c0c1346370d160b221f0d339346aa52dc9cfa9a98ebaa0",
+        "usfxj.17m": "a40935c0cce1672a34572cb735d58676dac5093c809f8c32c58a5445dfe15caa",
+        "usfxj.19m": "2a6d493c40a5cda071d9d0f7deca87b81e53c4a9b17f9d8b74cc0aae46d6e21c",
+        "usfxj.21m": "fd37d8aff9dec3803822aa5fd2744c7f147f6d3b91871ab0d7db2904125706c4",
+        "usfxj.22m": "6c26e2b0e8abbe43355d7e8a58342c650fad365226cbc6bdaad6f8be50ac714a",
+        "usfxj.23m": "720da42956b09f2708994494fd539b453dc063ee9f2fe59878b806d847e7ff69",
+        "usfxj.24m": "168cb57582980961fe5b5b317f56a4cb881023de5e5668a4e3b5d5e2de4ff52b",
+        "usfxj.25m": "cc55923f6ddb29de86e4cc618b60e2c1637745f532436e83bc8b8ec2d3b92da5",
+        "usfxj.26m": "c20bd2b6e86f4a9bd1bf257bfa3fe6c408be06ecc2c591336e36b7b055222e38",
+        "usfxj.27m": "2372e5fd2c1ab687880d442e53b0c37f444b96521b4a14d3d10299f505d8e720",
+        "usfxj.28m": "0cd81cf45b4cdd0c5d135b081b32c5ff9495ac0e1216c429a508efd043a5f43a",
+        "usfxj.q3": "2bea7cb6158da52b174a2c61b78b1a5b35257d199406d20a7faac4ef3c6d1688",
+        "usfxj.q4": "d950ddf3342cafbf4c1dc1ca94a5b432df2caf0fbec27b7d1929ba888025383b"
+      }
+    },
+    "fbneo/usf2u.zip": {
+      "members": {
+        "sfxj.05": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+        "sfxj.06b": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+        "ssf2xj.key": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca",
+        "usfx.01": "a4ea1845040e043b5fc9a36cda51afe65a9379be2a49d65c11232165147de308",
+        "usfx.02": "d009c4d05918146fe6c512e28027d964a51ab3786566a4203af52935fa9baf87",
+        "usfx.03d": "3ff8d8b08305828869c12a9805349346383ad7c362c5a6e255a94938c54c3033",
+        "usfx.04a": "def0c40fa1f1dc8a71d34a427d58ae4c92b57a1b0668c2afb0d21f4876cb085b",
+        "usfx.07a": "0a40ae2cdd2b45b90b4f3fd7af46303b914f65d1e1d18def3d45d6e455b111e4",
+        "usfx.08": "2e44d5bebb9cc13c427d9ef6d383e4e4b78a2623500cc1b3abe7bc04e46b480e",
+        "usfx.09": "40b3522620fa511980c80d072f32813741ccfc0a3b24985ec00786ceed04bede",
+        "usfx.10": "1691c7293529e935254472bc393210db48afc69f3f3883ed5fbd47db852365f7",
+        "usfx.11m": "24bdb7a55d658fd0ac3e6a9d50ef5197fd68cdd1de3fa7befa26faf15a24be6e",
+        "usfx.12m": "6654681ecc94d3bdb432221965ab4d2bcd4262e8e1b4f5b8f96356fb996c0439",
+        "usfx.13m": "41757289fb6e1066c7c2cf3f75ba0f7ee3eec93c53e9697314adbe38f4b38d53",
+        "usfx.14m": "c903fc159b805ee2a8df11454d96d3fe7d310d586f98269cb389338b4ad82d63",
+        "usfx.15m": "9337929e41bfa043b568147a9aa71a92e4373731ef15b0516a36f5cdbfc68a9e",
+        "usfx.16m": "2d5dc9147a6a5f27963c8338fbbba7a6ca96cd11e0619bd410f07c04dc57a236",
+        "usfx.17m": "7eb07fb0c941f32b93137bab79c97cc47cca732af744d078b87478801d05e03a",
+        "usfx.18m": "efdc5ed0e5393d47f237b78c60ee8fd13f31f4e8989edc9ede4d3a7226b1eef8",
+        "usfx.19m": "7a29fc328cb20a4c074ec0c4b62dcf3ab3d492d8029c1f38a4d91ac4930115ec",
+        "usfx.20m": "e0f34b07194e8b8ce63c2a37a4d8b43e6e19dd8de700003d4fd10aeb92becbab",
+        "usfx.21m": "ed9d754b72725665e0b1be6e43d64836d4fc49ecd54a24777e779989b82a197d",
+        "usfx.22m": "dcdb70f6a002a6fb769da189bdaadba26dc0d111e71268ef781892b9178670b7",
+        "usfx.23m": "2764fbd8c3d2037dc6d87c14426b547de82f9610fa35075f3d3c58725bcb7deb",
+        "usfx.24m": "a6bc4d38ff405ff3b5a7f3dc026bc289debc9ebf283dc5129fe3258dc1261ea4",
+        "usfx.25m": "913b093c6eb3b5aa82f41b48d32e60787b37b6f8131b033779cf4445a800e00e",
+        "usfx.26m": "ff374a30f87a8223ae39007376cc590a95e87eb4dd4b8d38b346aaba4924eb12",
+        "usfx.27m": "ee963ffd39b51e0abfaac1a18c19ef46101729b0abb961af60938c48111d6249",
+        "usfx.28m": "25f6b46196985a47f5ede966560b1c2b08590090bc34b854ca2ae2a95587a529",
+        "usfx.q3": "813e0679ba3409c28c042e22fd22847d01f583aff6ff58d29686b84c4011b17b",
+        "usfx.q4": "0c461b9beb018814d99beae880d6e67216b51afdd7e239e53161c7c8d23aa873"
+      }
+    },
+    "fbneo/verification/dl-1425.bin": {
+      "sha256": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+    },
+    "fbneo_names.json": {
+      "sha256": "0a7c1c003449df3136fbfeef6e99787a8300e0db95afa9695e64e0d3126179a7"
+    },
+    "fbneo_names.py": {
+      "sha256": "fda63f952720c74b8c9a3f6059d8eee7635b3a8da2c3933e4da17cb241d69a08"
+    },
+    "hbmame/hiscore.py": {
+      "sha256": "8fa80f2651ffa4b505e4d7bfb8fd2cb7bcfadb4108ec7a3da2555a932bb9eeff"
+    },
+    "hbmame/usf2-hiscore.json": {
+      "sha256": "faffd350e9c7a372575e4a14d31468cabba53536656f564db01a25b0722713be"
+    },
+    "hbmame/usf2j.zip": {
+      "members": {
+        "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+        "sfx.01": "7bebc55d24f175646f206e18ad0b7574ede4a425ea4aa5486c9d52dad49dea9a",
+        "sfx.02": "539fdfb3114de2d674e33e4c15e632f7683f7ab974bca52bca5bef80f0653073",
+        "sfx.09": "511019ba1c13ae4f5d668752d848cd600b75e8054e37a93180b10bfe5d476981",
+        "sfx.11m": "8e57c866191e3e225f720723be4d9a0a5a5e1bb3f005e3e69f4bf08265a16769",
+        "sfx.12m": "544a01615efc4ca06f4efeb3c379605830c2b5320d92ece9ccdc5b8eb3be8c60",
+        "sfx.13m": "5a513649f3d38158c93308179b294e4e837b4afc93d935ab1a963da30d1fd271",
+        "sfx.14m": "d81b13f5378aaf515e57b67168a7c9f67f785f40a3afd76b675a5cc5c3885011",
+        "sfx.15m": "c67c1c715ae561e6f9c0c1346370d160b221f0d339346aa52dc9cfa9a98ebaa0",
+        "sfx.16m": "b91d0cf51a677d726d094811379275723370e4fc370b8e74240cd97708a27007",
+        "sfx.17m": "a40935c0cce1672a34572cb735d58676dac5093c809f8c32c58a5445dfe15caa",
+        "sfx.18m": "94c92267cae29a6c2cef8326d5a39f8b24641497355418b501028cfc99fb7b8d",
+        "sfx.19m": "2a6d493c40a5cda071d9d0f7deca87b81e53c4a9b17f9d8b74cc0aae46d6e21c",
+        "sfx.20m": "00a65413147079e18efbea3493c83404c3f3ec84c06f957df67027f66dda13ee",
+        "sfx.21m": "fd37d8aff9dec3803822aa5fd2744c7f147f6d3b91871ab0d7db2904125706c4",
+        "sfx.23m": "720da42956b09f2708994494fd539b453dc063ee9f2fe59878b806d847e7ff69",
+        "sfx.25m": "cc55923f6ddb29de86e4cc618b60e2c1637745f532436e83bc8b8ec2d3b92da5",
+        "sfx.27m": "2372e5fd2c1ab687880d442e53b0c37f444b96521b4a14d3d10299f505d8e720",
+        "sfxj.03d": "17aa2c89b65d4ce52abefe9e1d6c8b47c9dc74fc48fe81f5cf7a99da47080cb5",
+        "sfxj.04a": "481814f5a3e05bcaf66f1e98552b8dc00e2f2f21c14e01e537e9c4d50fe33ba6",
+        "sfxj.05": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+        "sfxj.06b": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+        "sfxj.07a": "c29d4d765c5a7ff8fb4865aa7494b84a06efd4773d7e443791d7056a514f46b1",
+        "sfxj.08": "2e44d5bebb9cc13c427d9ef6d383e4e4b78a2623500cc1b3abe7bc04e46b480e",
+        "ssf2xj.key": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca",
+        "usf2.10": "ccaa5d00bad66c430b83650bdc9faf610a8510cdbb6739334504a83dfcd39cea",
+        "usf2.13m": "2bea7cb6158da52b174a2c61b78b1a5b35257d199406d20a7faac4ef3c6d1688",
+        "usf2.14m": "d950ddf3342cafbf4c1dc1ca94a5b432df2caf0fbec27b7d1929ba888025383b",
+        "usf2.29m": "6c26e2b0e8abbe43355d7e8a58342c650fad365226cbc6bdaad6f8be50ac714a",
+        "usf2.31m": "168cb57582980961fe5b5b317f56a4cb881023de5e5668a4e3b5d5e2de4ff52b",
+        "usf2.33m": "c20bd2b6e86f4a9bd1bf257bfa3fe6c408be06ecc2c591336e36b7b055222e38",
+        "usf2.35m": "0cd81cf45b4cdd0c5d135b081b32c5ff9495ac0e1216c429a508efd043a5f43a"
+      }
+    },
+    "hbmame/usf2u.zip": {
+      "members": {
+        "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+        "sfx.01": "a4ea1845040e043b5fc9a36cda51afe65a9379be2a49d65c11232165147de308",
+        "sfx.02": "d009c4d05918146fe6c512e28027d964a51ab3786566a4203af52935fa9baf87",
+        "sfx.09": "40b3522620fa511980c80d072f32813741ccfc0a3b24985ec00786ceed04bede",
+        "sfx.11m": "24bdb7a55d658fd0ac3e6a9d50ef5197fd68cdd1de3fa7befa26faf15a24be6e",
+        "sfx.12m": "6654681ecc94d3bdb432221965ab4d2bcd4262e8e1b4f5b8f96356fb996c0439",
+        "sfx.13m": "41757289fb6e1066c7c2cf3f75ba0f7ee3eec93c53e9697314adbe38f4b38d53",
+        "sfx.14m": "c903fc159b805ee2a8df11454d96d3fe7d310d586f98269cb389338b4ad82d63",
+        "sfx.15m": "9337929e41bfa043b568147a9aa71a92e4373731ef15b0516a36f5cdbfc68a9e",
+        "sfx.16m": "2d5dc9147a6a5f27963c8338fbbba7a6ca96cd11e0619bd410f07c04dc57a236",
+        "sfx.17m": "7eb07fb0c941f32b93137bab79c97cc47cca732af744d078b87478801d05e03a",
+        "sfx.18m": "efdc5ed0e5393d47f237b78c60ee8fd13f31f4e8989edc9ede4d3a7226b1eef8",
+        "sfx.19m": "7a29fc328cb20a4c074ec0c4b62dcf3ab3d492d8029c1f38a4d91ac4930115ec",
+        "sfx.20m": "e0f34b07194e8b8ce63c2a37a4d8b43e6e19dd8de700003d4fd10aeb92becbab",
+        "sfx.21m": "ed9d754b72725665e0b1be6e43d64836d4fc49ecd54a24777e779989b82a197d",
+        "sfx.23m": "2764fbd8c3d2037dc6d87c14426b547de82f9610fa35075f3d3c58725bcb7deb",
+        "sfx.25m": "913b093c6eb3b5aa82f41b48d32e60787b37b6f8131b033779cf4445a800e00e",
+        "sfx.27m": "ee963ffd39b51e0abfaac1a18c19ef46101729b0abb961af60938c48111d6249",
+        "sfxj.03d": "3ff8d8b08305828869c12a9805349346383ad7c362c5a6e255a94938c54c3033",
+        "sfxj.04a": "def0c40fa1f1dc8a71d34a427d58ae4c92b57a1b0668c2afb0d21f4876cb085b",
+        "sfxj.05": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+        "sfxj.06b": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+        "sfxj.07a": "0a40ae2cdd2b45b90b4f3fd7af46303b914f65d1e1d18def3d45d6e455b111e4",
+        "sfxj.08": "2e44d5bebb9cc13c427d9ef6d383e4e4b78a2623500cc1b3abe7bc04e46b480e",
+        "ssf2xj.key": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca",
+        "usf2.10": "1691c7293529e935254472bc393210db48afc69f3f3883ed5fbd47db852365f7",
+        "usf2.13m": "813e0679ba3409c28c042e22fd22847d01f583aff6ff58d29686b84c4011b17b",
+        "usf2.14m": "0c461b9beb018814d99beae880d6e67216b51afdd7e239e53161c7c8d23aa873",
+        "usf2.29m": "dcdb70f6a002a6fb769da189bdaadba26dc0d111e71268ef781892b9178670b7",
+        "usf2.31m": "a6bc4d38ff405ff3b5a7f3dc026bc289debc9ebf283dc5129fe3258dc1261ea4",
+        "usf2.33m": "ff374a30f87a8223ae39007376cc590a95e87eb4dd4b8d38b346aaba4924eb12",
+        "usf2.35m": "25f6b46196985a47f5ede966560b1c2b08590090bc34b854ca2ae2a95587a529"
+      }
+    },
+    "hiscore.py": {
+      "sha256": "8fa80f2651ffa4b505e4d7bfb8fd2cb7bcfadb4108ec7a3da2555a932bb9eeff"
+    },
+    "mame/RUN-MAME.txt": {
+      "sha256": "0499c4ab4b5dde8294a03ad0061640675c4a059c8d3d0f63b2b853b5cb6c06dc"
+    },
+    "mame/hiscore.py": {
+      "sha256": "8fa80f2651ffa4b505e4d7bfb8fd2cb7bcfadb4108ec7a3da2555a932bb9eeff"
+    },
+    "mame/hsf2.zip": {
+      "members": {
+        "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+        "hs2.01": "a4ea1845040e043b5fc9a36cda51afe65a9379be2a49d65c11232165147de308",
+        "hs2.02": "d009c4d05918146fe6c512e28027d964a51ab3786566a4203af52935fa9baf87",
+        "hs2.05": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+        "hs2.06": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+        "hs2.07": "0a40ae2cdd2b45b90b4f3fd7af46303b914f65d1e1d18def3d45d6e455b111e4",
+        "hs2.08": "2e44d5bebb9cc13c427d9ef6d383e4e4b78a2623500cc1b3abe7bc04e46b480e",
+        "hs2.09": "40b3522620fa511980c80d072f32813741ccfc0a3b24985ec00786ceed04bede",
+        "hs2.10": "1691c7293529e935254472bc393210db48afc69f3f3883ed5fbd47db852365f7",
+        "hs2.11m": "4101e946e13bd1773fd741ea4bbb99850c36589c740b92045bb4ff6b1eaddfae",
+        "hs2.13m": "7a83cc63a13ecf2e387427307c0d034af4ace3e633bfbc5553a45472b3fcccd2",
+        "hs2.15m": "f2e4a78a821d9766243a85b8faffd198d503510e5ba0fb0091a53735222a4f11",
+        "hs2.17m": "aabf370dec66ac0a5b755fce020e1cb0bb2f5a02d6fd559139276ce60902e81a",
+        "hs2.19m": "d3212178cfdeaa7a44c6b106decd8049cb407b2ad9b0b0ca1c22224cd7deaa8d",
+        "hs2u.03": "3ff8d8b08305828869c12a9805349346383ad7c362c5a6e255a94938c54c3033",
+        "hs2u.04": "def0c40fa1f1dc8a71d34a427d58ae4c92b57a1b0668c2afb0d21f4876cb085b",
+        "hsf2.key": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca"
+      }
+    },
+    "mame/hsf2j.zip": {
+      "members": {
+        "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+        "hs2.01": "7bebc55d24f175646f206e18ad0b7574ede4a425ea4aa5486c9d52dad49dea9a",
+        "hs2.02": "539fdfb3114de2d674e33e4c15e632f7683f7ab974bca52bca5bef80f0653073",
+        "hs2.11m": "efbf875f5ba89a46512757a998d4a0ba456aa580affa4b7e4bee1de2ba6c1085",
+        "hs2.13m": "7aa11286d023a3a207d67b647660c887d7185cdd99f05d545806cde67d51b8af",
+        "hs2.15m": "d4197c585601a926cee76f255dcaca6946ecb0bb93318973fe54849d1702a135",
+        "hs2.17m": "627e963a376e3147f642955a5066ecc3c994df0277f8419b80ece4f811736a40",
+        "hs2.19m": "6403bf157b3087acee0914950c2be70cf26480715542a03e16ebf432bcc6fc3a",
+        "hs2j.03c": "17aa2c89b65d4ce52abefe9e1d6c8b47c9dc74fc48fe81f5cf7a99da47080cb5",
+        "hs2j.04b": "481814f5a3e05bcaf66f1e98552b8dc00e2f2f21c14e01e537e9c4d50fe33ba6",
+        "hs2j.05": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+        "hs2j.06": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+        "hs2j.07": "c29d4d765c5a7ff8fb4865aa7494b84a06efd4773d7e443791d7056a514f46b1",
+        "hs2j.08": "2e44d5bebb9cc13c427d9ef6d383e4e4b78a2623500cc1b3abe7bc04e46b480e",
+        "hs2j.09": "511019ba1c13ae4f5d668752d848cd600b75e8054e37a93180b10bfe5d476981",
+        "hs2j.10": "ccaa5d00bad66c430b83650bdc9faf610a8510cdbb6739334504a83dfcd39cea",
+        "hsf2j.key": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca"
+      }
+    },
+    "mame/usf2-hiscore.json": {
+      "sha256": "f4eeee83dbf7279545ef0a00f8efad628de0416cad4692733289372e4ec6e99e"
+    },
+    "mister/_Arcade/_Arcade Patches/_Restorations/Ultra Street Fighter II (USA) [Backport].mra": {
+      "sha256": "5853ce8e23726c244a128b1670d9c1d5cc37ea08d5a3c215a6f7f17f6341aa04"
+    },
+    "mister/_Arcade/_Arcade Patches/_Restorations/_Japan/Ultra Street Fighter II (Japan) [Backport].mra": {
+      "sha256": "e2f6a0b1caa080310ed7773910811221128d775b5bb7d1cd7bba960af3df59c3"
+    },
+    "mister/_Arcade/cores/GPL-3.0.txt": {
+      "sha256": "589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2"
+    },
+    "mister/_Arcade/cores/SOURCE_AND_LICENSE.txt": {
+      "sha256": "16b5880c12b34e53600d6e8015e18474e6ede7b549798c5e8dd02f8b554dc939"
+    },
+    "mister/_Arcade/cores/cps2_core_release.json": {
+      "sha256": "7dadf58ca30a79f57c160862b8e612fb1abfa48015db7b66c5e32c3459f2f880"
+    },
+    "mister/_Arcade/cores/jtcps2-cpsplus_20261222.rbf": {
+      "sha256": "2f1cbb58c894b7b5639c1b9ef391fb53f2ce34cdfa691b7dd334a030db661aa3"
+    },
+    "mister/games/CPS+/usf2_arrange.zip": {
+      "members": {
+        "usf2_arrange.cpk": "1ae3145798d2d8055e51f224709fd8e1ba977751e2773157ce52d770a830cb4d"
+      }
+    },
+    "mister/games/mame/usf2j.zip": {
+      "members": {
+        "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+        "sfx.01": "7bebc55d24f175646f206e18ad0b7574ede4a425ea4aa5486c9d52dad49dea9a",
+        "sfx.02": "539fdfb3114de2d674e33e4c15e632f7683f7ab974bca52bca5bef80f0653073",
+        "sfx.09": "511019ba1c13ae4f5d668752d848cd600b75e8054e37a93180b10bfe5d476981",
+        "sfx.11m": "8e57c866191e3e225f720723be4d9a0a5a5e1bb3f005e3e69f4bf08265a16769",
+        "sfx.12m": "544a01615efc4ca06f4efeb3c379605830c2b5320d92ece9ccdc5b8eb3be8c60",
+        "sfx.13m": "5a513649f3d38158c93308179b294e4e837b4afc93d935ab1a963da30d1fd271",
+        "sfx.14m": "d81b13f5378aaf515e57b67168a7c9f67f785f40a3afd76b675a5cc5c3885011",
+        "sfx.15m": "c67c1c715ae561e6f9c0c1346370d160b221f0d339346aa52dc9cfa9a98ebaa0",
+        "sfx.16m": "b91d0cf51a677d726d094811379275723370e4fc370b8e74240cd97708a27007",
+        "sfx.17m": "a40935c0cce1672a34572cb735d58676dac5093c809f8c32c58a5445dfe15caa",
+        "sfx.18m": "94c92267cae29a6c2cef8326d5a39f8b24641497355418b501028cfc99fb7b8d",
+        "sfx.19m": "2a6d493c40a5cda071d9d0f7deca87b81e53c4a9b17f9d8b74cc0aae46d6e21c",
+        "sfx.20m": "00a65413147079e18efbea3493c83404c3f3ec84c06f957df67027f66dda13ee",
+        "sfx.21m": "fd37d8aff9dec3803822aa5fd2744c7f147f6d3b91871ab0d7db2904125706c4",
+        "sfx.23m": "720da42956b09f2708994494fd539b453dc063ee9f2fe59878b806d847e7ff69",
+        "sfx.25m": "cc55923f6ddb29de86e4cc618b60e2c1637745f532436e83bc8b8ec2d3b92da5",
+        "sfx.27m": "2372e5fd2c1ab687880d442e53b0c37f444b96521b4a14d3d10299f505d8e720",
+        "sfxj.03d": "17aa2c89b65d4ce52abefe9e1d6c8b47c9dc74fc48fe81f5cf7a99da47080cb5",
+        "sfxj.04a": "481814f5a3e05bcaf66f1e98552b8dc00e2f2f21c14e01e537e9c4d50fe33ba6",
+        "sfxj.05": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+        "sfxj.06b": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+        "sfxj.07a": "c29d4d765c5a7ff8fb4865aa7494b84a06efd4773d7e443791d7056a514f46b1",
+        "sfxj.08": "2e44d5bebb9cc13c427d9ef6d383e4e4b78a2623500cc1b3abe7bc04e46b480e",
+        "ssf2xj.key": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca",
+        "usf2.10": "ccaa5d00bad66c430b83650bdc9faf610a8510cdbb6739334504a83dfcd39cea",
+        "usf2.13m": "2bea7cb6158da52b174a2c61b78b1a5b35257d199406d20a7faac4ef3c6d1688",
+        "usf2.14m": "d950ddf3342cafbf4c1dc1ca94a5b432df2caf0fbec27b7d1929ba888025383b",
+        "usf2.29m": "6c26e2b0e8abbe43355d7e8a58342c650fad365226cbc6bdaad6f8be50ac714a",
+        "usf2.31m": "168cb57582980961fe5b5b317f56a4cb881023de5e5668a4e3b5d5e2de4ff52b",
+        "usf2.33m": "c20bd2b6e86f4a9bd1bf257bfa3fe6c408be06ecc2c591336e36b7b055222e38",
+        "usf2.35m": "0cd81cf45b4cdd0c5d135b081b32c5ff9495ac0e1216c429a508efd043a5f43a"
+      }
+    },
+    "mister/games/mame/usf2u.zip": {
+      "members": {
+        "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+        "sfx.01": "a4ea1845040e043b5fc9a36cda51afe65a9379be2a49d65c11232165147de308",
+        "sfx.02": "d009c4d05918146fe6c512e28027d964a51ab3786566a4203af52935fa9baf87",
+        "sfx.09": "40b3522620fa511980c80d072f32813741ccfc0a3b24985ec00786ceed04bede",
+        "sfx.11m": "24bdb7a55d658fd0ac3e6a9d50ef5197fd68cdd1de3fa7befa26faf15a24be6e",
+        "sfx.12m": "6654681ecc94d3bdb432221965ab4d2bcd4262e8e1b4f5b8f96356fb996c0439",
+        "sfx.13m": "41757289fb6e1066c7c2cf3f75ba0f7ee3eec93c53e9697314adbe38f4b38d53",
+        "sfx.14m": "c903fc159b805ee2a8df11454d96d3fe7d310d586f98269cb389338b4ad82d63",
+        "sfx.15m": "9337929e41bfa043b568147a9aa71a92e4373731ef15b0516a36f5cdbfc68a9e",
+        "sfx.16m": "2d5dc9147a6a5f27963c8338fbbba7a6ca96cd11e0619bd410f07c04dc57a236",
+        "sfx.17m": "7eb07fb0c941f32b93137bab79c97cc47cca732af744d078b87478801d05e03a",
+        "sfx.18m": "efdc5ed0e5393d47f237b78c60ee8fd13f31f4e8989edc9ede4d3a7226b1eef8",
+        "sfx.19m": "7a29fc328cb20a4c074ec0c4b62dcf3ab3d492d8029c1f38a4d91ac4930115ec",
+        "sfx.20m": "e0f34b07194e8b8ce63c2a37a4d8b43e6e19dd8de700003d4fd10aeb92becbab",
+        "sfx.21m": "ed9d754b72725665e0b1be6e43d64836d4fc49ecd54a24777e779989b82a197d",
+        "sfx.23m": "2764fbd8c3d2037dc6d87c14426b547de82f9610fa35075f3d3c58725bcb7deb",
+        "sfx.25m": "913b093c6eb3b5aa82f41b48d32e60787b37b6f8131b033779cf4445a800e00e",
+        "sfx.27m": "ee963ffd39b51e0abfaac1a18c19ef46101729b0abb961af60938c48111d6249",
+        "sfxj.03d": "3ff8d8b08305828869c12a9805349346383ad7c362c5a6e255a94938c54c3033",
+        "sfxj.04a": "def0c40fa1f1dc8a71d34a427d58ae4c92b57a1b0668c2afb0d21f4876cb085b",
+        "sfxj.05": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+        "sfxj.06b": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+        "sfxj.07a": "0a40ae2cdd2b45b90b4f3fd7af46303b914f65d1e1d18def3d45d6e455b111e4",
+        "sfxj.08": "2e44d5bebb9cc13c427d9ef6d383e4e4b78a2623500cc1b3abe7bc04e46b480e",
+        "ssf2xj.key": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca",
+        "usf2.10": "1691c7293529e935254472bc393210db48afc69f3f3883ed5fbd47db852365f7",
+        "usf2.13m": "813e0679ba3409c28c042e22fd22847d01f583aff6ff58d29686b84c4011b17b",
+        "usf2.14m": "0c461b9beb018814d99beae880d6e67216b51afdd7e239e53161c7c8d23aa873",
+        "usf2.29m": "dcdb70f6a002a6fb769da189bdaadba26dc0d111e71268ef781892b9178670b7",
+        "usf2.31m": "a6bc4d38ff405ff3b5a7f3dc026bc289debc9ebf283dc5129fe3258dc1261ea4",
+        "usf2.33m": "ff374a30f87a8223ae39007376cc590a95e87eb4dd4b8d38b346aaba4924eb12",
+        "usf2.35m": "25f6b46196985a47f5ede966560b1c2b08590090bc34b854ca2ae2a95587a529"
+      }
+    },
+    "mra_assembly.py": {
+      "sha256": "12e8b9d5d9ca0a1c6b66388baa29b5fc4d52297a78004811c65a529b62022cc9"
+    },
+    "nsp.py": {
+      "sha256": "dfcc4787a88b49e0ab2232f9759493706c4ac54edc142f5dd7373fbfb60c3523"
+    },
+    "payload.py": {
+      "sha256": "0ab48a5c85850ebf00f785bfc46761bb8e6d829b752293b73aa50c5c2445f7d0"
+    },
+    "policy.py": {
+      "sha256": "b5f443fdf51dfc7678278e1f463ed765396cf4a905b8b50c72198c051c851348"
+    },
+    "source-kit.json": {
+      "sha256": "fb80d25b8ae030cbeef8e83cb4d09e1e7284ad454c98f9e5b4f92bb035e80830"
+    },
+    "stock_mame.py": {
+      "sha256": "571e9bac6ada61e8f322e7bfba1dbff7cc8c5f54714e1139ee1f5dfea7f898b1"
+    },
+    "switch_source.py": {
+      "sha256": "828ad6e0a760f252a43f91b38e83228b54455729d1b892dc3e6f1e2d88813e0d"
+    },
+    "verify.py": {
+      "sha256": "a0b71fd625045c426eb6de00f3a0439369a93742b668618917b49fc611208f9b"
+    },
+    "verify_output.py": {
+      "sha256": "14e38bc195574cb87e484f04f0ff490c4dbc97f923a08a5a7663906ef677da5c"
+    }
+  },
+  "native_reports": [
+    "files.json",
+    "verification.json"
+  ],
+  "prerequisites": {
+    "game-235c8f3d1a83d81703ac": {
+      "action": "Add your own copy of the full game as an NSP or XCI file. An update alone will not work.",
+      "alternatives": [
+        {
+          "sha256": "235c8f3d1a83d81703acd7309458e8646564df982edfd271652a6e993487ab8f",
+          "size": 2931201794
+        }
+      ],
+      "content": [
+        {
+          "extensions": [
+            ".nsp",
+            ".xci"
+          ],
+          "identity": {
+            "pin": {
+              "accept": "contents",
+              "nsp_sha256": "235c8f3d1a83d81703acd7309458e8646564df982edfd271652a6e993487ab8f",
+              "program_name": "95497f167915f13705a441cc7d2bbef0.nca",
+              "program_sha256": "95497f167915f13705a441cc7d2bbef09e9f26fd0f317d9c2a1befde53103784",
+              "program_variants": [
+                {
+                  "media": "US game card",
+                  "program_name": "9f140dc9881f4140f8a4ff23a71509cf.nca",
+                  "program_sha256": "9f140dc9881f4140f8a4ff23a71509cf8b3fd3cec931d95da3cf7b7c395e9a1a",
+                  "ticket_name": null
+                }
+              ],
+              "region": "us",
+              "resource_path": "/1/nativeNXx64/app/arc_us/mess/mess_resident.arc",
+              "resource_sha256": "45b1ddec72e834ae7e3ff22be7fbbdef0b9ff58df163e560a84374a98b2dd362",
+              "ticket_name": "01007330027ee0000000000000000000.tik",
+              "title_id": "01007330027ee000"
+            },
+            "type": "switch"
+          }
+        }
+      ],
+      "formats": [
+        "NSP",
+        "XCI",
+        "7z member"
+      ],
+      "kind": "game",
+      "title": "Ultra Street Fighter II USA base game"
+    },
+    "game-3266ccd2c611bbae4f2f": {
+      "action": "Add your own copy of the full game as an NSP or XCI file. An update alone will not work.",
+      "alternatives": [
+        {
+          "sha256": "3266ccd2c611bbae4f2f3ecc7861f01501fe5bcc7c00c4c5ef935a325788d21c",
+          "size": 2927991128
+        }
+      ],
+      "content": [
+        {
+          "extensions": [
+            ".nsp",
+            ".xci"
+          ],
+          "identity": {
+            "pin": {
+              "accept": "contents",
+              "nsp_sha256": "3266ccd2c611bbae4f2f3ecc7861f01501fe5bcc7c00c4c5ef935a325788d21c",
+              "program_name": "49033e97216a506417505f77de7df54e.nca",
+              "program_sha256": "49033e97216a506417505f77de7df54e44219dee2e68504a08387735b244534c",
+              "program_variants": [
+                {
+                  "media": "JP game card",
+                  "program_name": "49033e97216a506417505f77de7df54e.nca",
+                  "program_sha256": "563c0aed19881742d855a9432d1eb380f4ad7371939997616ef65096d9229c68",
+                  "ticket_name": null
+                },
+                {
+                  "media": "JP game card, alternate",
+                  "program_name": "27d8b6b357456f6a5cca8731b8410bd2.nca",
+                  "program_sha256": "27d8b6b357456f6a5cca8731b8410bd20996f87a9b2bb90ae07c612340ffdbf7",
+                  "ticket_name": null
+                }
+              ],
+              "region": "jp",
+              "resource_path": "/1/nativeNXx64/app/arc_jp/mess/mess_resident.arc",
+              "resource_sha256": "382c1a4ea46627038c2d99b4bf421963fd932db106a89f7acc02d2c1a0673b03",
+              "ticket_name": "0100c86000b580000000000000000000.tik",
+              "title_id": "0100c86000b58000"
+            },
+            "type": "switch"
+          }
+        }
+      ],
+      "formats": [
+        "NSP",
+        "XCI",
+        "7z member"
+      ],
+      "kind": "game",
+      "title": "Ultra Street Fighter II Japan base game"
+    },
+    "rom-091ac51001654e957bc9": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "f4ff18f5",
+          "sha256": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "rom",
+      "title": "Super Street Fighter II X: sfxj.05"
+    },
+    "rom-0e41159ac6190b24db92": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "160d1424",
+          "sha256": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca",
+          "size": 20
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "rom",
+      "title": "Super Street Fighter II X: ssf2xj.key"
+    },
+    "rom-0f045013e1f0d04febe1": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "459d5c6b",
+          "sha256": "0f045013e1f0d04febe1819d518516e67d8329ae8a1a5d0127babd283e5edb7b",
+          "size": 1048576
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "rom",
+      "title": "Super Street Fighter II X: sfx.20m"
+    },
+    "rom-1863b3049553b0a10865": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "2de76f10",
+          "sha256": "1863b3049553b0a10865c24088557d4a90a2c41bdb36aaf197a197226f041582",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "rom",
+      "title": "Super Street Fighter II X: sfxj.08"
+    },
+    "rom-2197f85af99c7a2b4d61": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "a05e3aab",
+          "sha256": "2197f85af99c7a2b4d61f8d23dc7bcc4ce30faf8fb42878d5d87b95c16874ca3",
+          "size": 2097152
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "rom",
+      "title": "Super Street Fighter II X: sfx.12m"
+    },
+    "rom-2768b60c6442800b32e5": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "a18b3d83",
+          "sha256": "2768b60c6442800b32e5aa613e4b3ded30a12a1cbf71a0186cc987051f4b00fa",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "rom",
+      "title": "Super Street Fighter II X: sfxj.07a"
+    },
+    "rom-40df56cf82388684ad81": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "ffa60e0f",
+          "sha256": "40df56cf82388684ad81242f393b8311460aa24f1e05fbb0aaf6a40610079811",
+          "size": 2097152
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "rom",
+      "title": "Super Street Fighter II X: sfx.17m"
+    },
+    "rom-44b4a66645a2a982e009": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "8376ad18",
+          "sha256": "44b4a66645a2a982e00961c24789bf18c01a8332ad0914940f707b78d9fae475",
+          "size": 1048576
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "rom",
+      "title": "Super Street Fighter II X: sfx.16m"
+    },
+    "rom-45aa9b70ae78f1f29c38": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "0022633f",
+          "sha256": "45aa9b70ae78f1f29c382d2fea4bf702ef6ab982f3780e7a5c53d9d5e8c3a6f7",
+          "size": 131072
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "rom",
+      "title": "Super Street Fighter II X: sfx.02"
+    },
+    "rom-4612b2b6e64b2c3ca2d6": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "642fae3f",
+          "sha256": "4612b2b6e64b2c3ca2d6c2fd88807db87b2d39e4d5015f3d1c11ab5d0877211d",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "rom",
+      "title": "Super Street Fighter II X: sfx.09"
+    },
+    "rom-4c5a2f8b746fa5a4a7ce": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "760f2927",
+          "sha256": "4c5a2f8b746fa5a4a7ce39dde7a7e15e879cb4b36f035b79cbdf9913c3361765",
+          "size": 1048576
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "rom",
+      "title": "Super Street Fighter II X: sfx.23m"
+    },
+    "rom-524a25bcd153be24594d": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "d6cf5ef5",
+          "sha256": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+          "size": 24576
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "firmware",
+      "title": "QSound firmware"
+    },
+    "rom-54a738964d44cbdc1dac": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "cf94d275",
+          "sha256": "54a738964d44cbdc1dac3a1cb7dd400a35855bc815cb0fe02fc2db2833defc80",
+          "size": 2097152
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "rom",
+      "title": "Super Street Fighter II X: sfx.13m"
+    },
+    "rom-569e44101fa2dd0ba5b4": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "f814400f",
+          "sha256": "569e44101fa2dd0ba5b47d8c3692fe95854202c6db2d4621247a3e269e0e715a",
+          "size": 1048576
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "rom",
+      "title": "Super Street Fighter II X: sfx.27m"
+    },
+    "rom-5db3d68b3088f7596618": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "f5b1b336",
+          "sha256": "5db3d68b3088f7596618f6adb9e879067b1a94eae619e340c98696e0a39dd99a",
+          "size": 1048576
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "rom",
+      "title": "Super Street Fighter II X: sfx.18m"
+    },
+    "rom-6500f8613d48f7e880e2": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "b7cc32e7",
+          "sha256": "6500f8613d48f7e880e22afdd50d6695d9941cd782085e452d0beece9b2f9200",
+          "size": 1048576
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "rom",
+      "title": "Super Street Fighter II X: sfx.14m"
+    },
+    "rom-6666265d84da4a2b8155": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "5eb703af",
+          "sha256": "6666265d84da4a2b815545731d068736d1f4dc7fb088c23b167242adf71a48ca",
+          "size": 2097152
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "rom",
+      "title": "Super Street Fighter II X: sfx.15m"
+    },
+    "rom-6d782ac2d5a994bcf31a": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "af7767b4",
+          "sha256": "6d782ac2d5a994bcf31a087575faba0d0bf8f6fa38c863849de2d52e06d9e8b3",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "rom",
+      "title": "Super Street Fighter II X: sfxj.04a"
+    },
+    "rom-ac7a8d48543f9c526929": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "50b52b37",
+          "sha256": "ac7a8d48543f9c526929fb7e496435ad9d9acb4b8e88080b40f98b51ebcb1740",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "rom",
+      "title": "Super Street Fighter II X: sfxj.03d"
+    },
+    "rom-c90642f04d64409110c5": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "34e825c5",
+          "sha256": "c90642f04d64409110c5a69f05db64b8ecddc61c2a41940104bf229ec1d4cdfa",
+          "size": 2097152
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "rom",
+      "title": "Super Street Fighter II X: sfx.19m"
+    },
+    "rom-c981e15abcaecc4d7d73": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "413477c2",
+          "sha256": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "rom",
+      "title": "Super Street Fighter II X: sfxj.06b"
+    },
+    "rom-cbf9d809b1d5958d8898": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "9bdbd476",
+          "sha256": "cbf9d809b1d5958d88988c604530058272c39d3e8e7d00532a760f20e5ba0832",
+          "size": 2097152
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "rom",
+      "title": "Super Street Fighter II X: sfx.11m"
+    },
+    "rom-d40e6a5ad1659368cde1": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "1ee90208",
+          "sha256": "d40e6a5ad1659368cde19d052a460bc31319a4b1d24ae589b7bdcba3be3a6e30",
+          "size": 1048576
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "rom",
+      "title": "Super Street Fighter II X: sfx.25m"
+    },
+    "rom-d537d760fa86c3d77cb5": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "b47b8835",
+          "sha256": "d537d760fa86c3d77cb566f6d4345c6590ff6c061f241b574b59d2e73c88b7ab",
+          "size": 131072
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "rom",
+      "title": "Super Street Fighter II X: sfx.01"
+    },
+    "rom-eabc7eac8882a1d3600c": {
+      "action": "Add ssf2xj.zip, ssf2t.zip and qsound.zip to one of your ROM folders. Renamed files work too.",
+      "alternatives": [
+        {
+          "crc32": "e32854af",
+          "sha256": "eabc7eac8882a1d3600c8a5ddcc5a72d20dee5152af7d025e3ec0b923bf7a321",
+          "size": 1048576
+        }
+      ],
+      "formats": [
+        "MAME ZIP members",
+        "loose canonical ROMs",
+        "7z member"
+      ],
+      "kind": "rom",
+      "title": "Super Street Fighter II X: sfx.21m"
+    },
+    "switch-production-keys": {
+      "action": "Add the prod.keys file from your own Switch to one of your ROM folders. Use only one key file. Your keys stay on your computer.",
+      "formats": [
+        "UTF-8 private key map, loose or ZIP member",
+        "7z member"
+      ],
+      "kind": "keyfile",
+      "text_keys": {
+        "header_key": 64
+      },
+      "title": "Your own Nintendo Switch prod.keys"
+    }
+  },
+  "project": "usf2-backport",
+  "requires": [
+    "file-inputs-v1",
+    "locked-wheels-v1",
+    "native-bindings-v1",
+    "native-context-v1",
+    "run-cache-v1",
+    "text-keys-v1"
+  ],
+  "targets": {
+    "usf2j8-darksoft": {
+      "inputs": [
+        "game-3266ccd2c611bbae4f2f",
+        "rom-091ac51001654e957bc9",
+        "rom-0e41159ac6190b24db92",
+        "rom-0f045013e1f0d04febe1",
+        "rom-1863b3049553b0a10865",
+        "rom-2197f85af99c7a2b4d61",
+        "rom-2768b60c6442800b32e5",
+        "rom-40df56cf82388684ad81",
+        "rom-44b4a66645a2a982e009",
+        "rom-45aa9b70ae78f1f29c38",
+        "rom-4612b2b6e64b2c3ca2d6",
+        "rom-4c5a2f8b746fa5a4a7ce",
+        "rom-524a25bcd153be24594d",
+        "rom-54a738964d44cbdc1dac",
+        "rom-569e44101fa2dd0ba5b4",
+        "rom-5db3d68b3088f7596618",
+        "rom-6500f8613d48f7e880e2",
+        "rom-6666265d84da4a2b8155",
+        "rom-6d782ac2d5a994bcf31a",
+        "rom-ac7a8d48543f9c526929",
+        "rom-c90642f04d64409110c5",
+        "rom-c981e15abcaecc4d7d73",
+        "rom-cbf9d809b1d5958d8898",
+        "rom-d40e6a5ad1659368cde1",
+        "rom-d537d760fa86c3d77cb5",
+        "rom-eabc7eac8882a1d3600c",
+        "switch-production-keys"
+      ],
+      "minimum_free_bytes": 8589934592,
+      "outputs": {
+        "games/usf2_jp/NAME": {
+          "sha256": "f23fa969ab95f07580f2e9bb14fa3a9a468e4fb3d46414665394a52ac8b5b8b3"
+        },
+        "games/usf2_jp/flash.01": {
+          "sha256": "780567fff73a92b19588373429f62e9ff4627972e832c58af994d2ab831ba1fe"
+        },
+        "games/usf2_jp/flash.02": {
+          "sha256": "0adf31cf3a24c197f02f911a96e383b983cdc104a420a0b42fec60e9797a72bb"
+        },
+        "games/usf2_jp/flash.03": {
+          "sha256": "cd186873a53dc66fc9bd3e72d0968c529100e6e5121c81ae806efcffbb61a258"
+        },
+        "games/usf2_jp/flash.04": {
+          "sha256": "0a53598cac97561e866be6a89ab25fda7a2704a522bcf0562c124c40a64d20d4"
+        },
+        "games/usf2_jp/flash.05": {
+          "sha256": "03e5ba45e02a02b4b16d33183a64735c02da19ba44ca774e1f0030ce6f1ae9d0"
+        },
+        "games/usf2_jp/flash.06": {
+          "sha256": "6c26e2b0e8abbe43355d7e8a58342c650fad365226cbc6bdaad6f8be50ac714a"
+        },
+        "games/usf2_jp/flash.07": {
+          "sha256": "3215ebb4e71c889fc4815906349001b832a07b326a9e68a29373cbb0a0f6e70f"
+        },
+        "games/usf2_jp/flash.08": {
+          "sha256": "168cb57582980961fe5b5b317f56a4cb881023de5e5668a4e3b5d5e2de4ff52b"
+        },
+        "games/usf2_jp/flash.09": {
+          "sha256": "59c5aeb953c3f12980f9f47eceafd70930767f841a8ca5353af51addfe99ee9b"
+        },
+        "games/usf2_jp/flash.10": {
+          "sha256": "c20bd2b6e86f4a9bd1bf257bfa3fe6c408be06ecc2c591336e36b7b055222e38"
+        },
+        "games/usf2_jp/flash.11": {
+          "sha256": "d4f6bbbddea7cee3945ade87ae330d83ff111388dabff08b6488500f46535c5b"
+        },
+        "games/usf2_jp/flash.12": {
+          "sha256": "0cd81cf45b4cdd0c5d135b081b32c5ff9495ac0e1216c429a508efd043a5f43a"
+        },
+        "games/usf2_jp/key": {
+          "sha256": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca"
+        },
+        "receipts/usf2_jp.json": {
+          "sha256": "e04078585a96e1d439180ab2ed1454d13abe5fad7b358f768d4287d24b9d037e"
+        },
+        "support/usf2-backport/README-original.txt": {
+          "sha256": "66ad2a2a56e005db85e64d9bb74c91c4147efded7832886e3b6713678c25af5e"
+        },
+        "support/usf2-backport/verification/dl-1425.bin": {
+          "sha256": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+        }
+      },
+      "platform": "darksoft",
+      "profile": "default",
+      "region": "jp",
+      "software_notes": [
+        "An owned regional base game and valid private Switch keys are required for every build.",
+        "The pinned Switch extraction helpers are prepared automatically. Private key values are never included in reports.",
+        "HBMAME needs a build that includes the Ultra Street Fighter II sets; stock MAME uses the HSF2 layout in this edition profile."
+      ],
+      "variant": "usf2j8"
+    },
+    "usf2j8-fbneo": {
+      "destination_requirements": "The soundtrack needs a build with CPS+ 2.0. Other builds play the arcade music.",
+      "inputs": [
+        "game-3266ccd2c611bbae4f2f",
+        "rom-091ac51001654e957bc9",
+        "rom-0e41159ac6190b24db92",
+        "rom-0f045013e1f0d04febe1",
+        "rom-1863b3049553b0a10865",
+        "rom-2197f85af99c7a2b4d61",
+        "rom-2768b60c6442800b32e5",
+        "rom-40df56cf82388684ad81",
+        "rom-44b4a66645a2a982e009",
+        "rom-45aa9b70ae78f1f29c38",
+        "rom-4612b2b6e64b2c3ca2d6",
+        "rom-4c5a2f8b746fa5a4a7ce",
+        "rom-524a25bcd153be24594d",
+        "rom-54a738964d44cbdc1dac",
+        "rom-569e44101fa2dd0ba5b4",
+        "rom-5db3d68b3088f7596618",
+        "rom-6500f8613d48f7e880e2",
+        "rom-6666265d84da4a2b8155",
+        "rom-6d782ac2d5a994bcf31a",
+        "rom-ac7a8d48543f9c526929",
+        "rom-c90642f04d64409110c5",
+        "rom-c981e15abcaecc4d7d73",
+        "rom-cbf9d809b1d5958d8898",
+        "rom-d40e6a5ad1659368cde1",
+        "rom-d537d760fa86c3d77cb5",
+        "rom-eabc7eac8882a1d3600c",
+        "switch-production-keys"
+      ],
+      "minimum_free_bytes": 17179869184,
+      "outputs": {
+        "roms/qsound.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+          }
+        },
+        "roms/usf2j.zip": {
+          "members": {
+            "sfxj.05": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+            "sfxj.06b": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+            "ssf2xj.key": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca",
+            "usfx.08": "2e44d5bebb9cc13c427d9ef6d383e4e4b78a2623500cc1b3abe7bc04e46b480e",
+            "usfx.09": "511019ba1c13ae4f5d668752d848cd600b75e8054e37a93180b10bfe5d476981",
+            "usfx.14m": "d81b13f5378aaf515e57b67168a7c9f67f785f40a3afd76b675a5cc5c3885011",
+            "usfx.16m": "b91d0cf51a677d726d094811379275723370e4fc370b8e74240cd97708a27007",
+            "usfx.18m": "94c92267cae29a6c2cef8326d5a39f8b24641497355418b501028cfc99fb7b8d",
+            "usfx.20m": "00a65413147079e18efbea3493c83404c3f3ec84c06f957df67027f66dda13ee",
+            "usfxj.01": "7bebc55d24f175646f206e18ad0b7574ede4a425ea4aa5486c9d52dad49dea9a",
+            "usfxj.02": "539fdfb3114de2d674e33e4c15e632f7683f7ab974bca52bca5bef80f0653073",
+            "usfxj.03d": "17aa2c89b65d4ce52abefe9e1d6c8b47c9dc74fc48fe81f5cf7a99da47080cb5",
+            "usfxj.04a": "481814f5a3e05bcaf66f1e98552b8dc00e2f2f21c14e01e537e9c4d50fe33ba6",
+            "usfxj.07a": "c29d4d765c5a7ff8fb4865aa7494b84a06efd4773d7e443791d7056a514f46b1",
+            "usfxj.10": "ccaa5d00bad66c430b83650bdc9faf610a8510cdbb6739334504a83dfcd39cea",
+            "usfxj.11m": "8e57c866191e3e225f720723be4d9a0a5a5e1bb3f005e3e69f4bf08265a16769",
+            "usfxj.12m": "544a01615efc4ca06f4efeb3c379605830c2b5320d92ece9ccdc5b8eb3be8c60",
+            "usfxj.13m": "5a513649f3d38158c93308179b294e4e837b4afc93d935ab1a963da30d1fd271",
+            "usfxj.15m": "c67c1c715ae561e6f9c0c1346370d160b221f0d339346aa52dc9cfa9a98ebaa0",
+            "usfxj.17m": "a40935c0cce1672a34572cb735d58676dac5093c809f8c32c58a5445dfe15caa",
+            "usfxj.19m": "2a6d493c40a5cda071d9d0f7deca87b81e53c4a9b17f9d8b74cc0aae46d6e21c",
+            "usfxj.21m": "fd37d8aff9dec3803822aa5fd2744c7f147f6d3b91871ab0d7db2904125706c4",
+            "usfxj.22m": "6c26e2b0e8abbe43355d7e8a58342c650fad365226cbc6bdaad6f8be50ac714a",
+            "usfxj.23m": "720da42956b09f2708994494fd539b453dc063ee9f2fe59878b806d847e7ff69",
+            "usfxj.24m": "168cb57582980961fe5b5b317f56a4cb881023de5e5668a4e3b5d5e2de4ff52b",
+            "usfxj.25m": "cc55923f6ddb29de86e4cc618b60e2c1637745f532436e83bc8b8ec2d3b92da5",
+            "usfxj.26m": "c20bd2b6e86f4a9bd1bf257bfa3fe6c408be06ecc2c591336e36b7b055222e38",
+            "usfxj.27m": "2372e5fd2c1ab687880d442e53b0c37f444b96521b4a14d3d10299f505d8e720",
+            "usfxj.28m": "0cd81cf45b4cdd0c5d135b081b32c5ff9495ac0e1216c429a508efd043a5f43a",
+            "usfxj.q3": "2bea7cb6158da52b174a2c61b78b1a5b35257d199406d20a7faac4ef3c6d1688",
+            "usfxj.q4": "d950ddf3342cafbf4c1dc1ca94a5b432df2caf0fbec27b7d1929ba888025383b"
+          }
+        },
+        "soundtracks/usf2_arrange.cpk": {
+          "sha256": "77635f5dc242032db0871ad78dc6a39b0b1415bc5aefadf9e7428f9730cdb01b"
+        },
+        "support/usf2-backport/README-original.txt": {
+          "sha256": "66ad2a2a56e005db85e64d9bb74c91c4147efded7832886e3b6713678c25af5e"
+        },
+        "support/usf2-backport/verification/dl-1425.bin": {
+          "sha256": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+        }
+      },
+      "platform": "fbneo",
+      "profile": "default",
+      "region": "jp",
+      "software_notes": [
+        "An owned regional base game and valid private Switch keys are required for every build.",
+        "The pinned Switch extraction helpers are prepared automatically. Private key values are never included in reports.",
+        "HBMAME needs a build that includes the Ultra Street Fighter II sets; stock MAME uses the HSF2 layout in this edition profile."
+      ],
+      "variant": "usf2j8"
+    },
+    "usf2j8-hbmame": {
+      "destination_requirements": "The soundtrack needs a build with CPS+ 2.0. Other builds play the arcade music.",
+      "inputs": [
+        "game-3266ccd2c611bbae4f2f",
+        "rom-091ac51001654e957bc9",
+        "rom-0e41159ac6190b24db92",
+        "rom-0f045013e1f0d04febe1",
+        "rom-1863b3049553b0a10865",
+        "rom-2197f85af99c7a2b4d61",
+        "rom-2768b60c6442800b32e5",
+        "rom-40df56cf82388684ad81",
+        "rom-44b4a66645a2a982e009",
+        "rom-45aa9b70ae78f1f29c38",
+        "rom-4612b2b6e64b2c3ca2d6",
+        "rom-4c5a2f8b746fa5a4a7ce",
+        "rom-524a25bcd153be24594d",
+        "rom-54a738964d44cbdc1dac",
+        "rom-569e44101fa2dd0ba5b4",
+        "rom-5db3d68b3088f7596618",
+        "rom-6500f8613d48f7e880e2",
+        "rom-6666265d84da4a2b8155",
+        "rom-6d782ac2d5a994bcf31a",
+        "rom-ac7a8d48543f9c526929",
+        "rom-c90642f04d64409110c5",
+        "rom-c981e15abcaecc4d7d73",
+        "rom-cbf9d809b1d5958d8898",
+        "rom-d40e6a5ad1659368cde1",
+        "rom-d537d760fa86c3d77cb5",
+        "rom-eabc7eac8882a1d3600c",
+        "switch-production-keys"
+      ],
+      "minimum_free_bytes": 17179869184,
+      "outputs": {
+        "roms/hiscore.py": {
+          "sha256": "8fa80f2651ffa4b505e4d7bfb8fd2cb7bcfadb4108ec7a3da2555a932bb9eeff"
+        },
+        "roms/qsound.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+          }
+        },
+        "roms/usf2-hiscore.json": {
+          "sha256": "faffd350e9c7a372575e4a14d31468cabba53536656f564db01a25b0722713be"
+        },
+        "roms/usf2j.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+            "sfx.01": "7bebc55d24f175646f206e18ad0b7574ede4a425ea4aa5486c9d52dad49dea9a",
+            "sfx.02": "539fdfb3114de2d674e33e4c15e632f7683f7ab974bca52bca5bef80f0653073",
+            "sfx.09": "511019ba1c13ae4f5d668752d848cd600b75e8054e37a93180b10bfe5d476981",
+            "sfx.11m": "8e57c866191e3e225f720723be4d9a0a5a5e1bb3f005e3e69f4bf08265a16769",
+            "sfx.12m": "544a01615efc4ca06f4efeb3c379605830c2b5320d92ece9ccdc5b8eb3be8c60",
+            "sfx.13m": "5a513649f3d38158c93308179b294e4e837b4afc93d935ab1a963da30d1fd271",
+            "sfx.14m": "d81b13f5378aaf515e57b67168a7c9f67f785f40a3afd76b675a5cc5c3885011",
+            "sfx.15m": "c67c1c715ae561e6f9c0c1346370d160b221f0d339346aa52dc9cfa9a98ebaa0",
+            "sfx.16m": "b91d0cf51a677d726d094811379275723370e4fc370b8e74240cd97708a27007",
+            "sfx.17m": "a40935c0cce1672a34572cb735d58676dac5093c809f8c32c58a5445dfe15caa",
+            "sfx.18m": "94c92267cae29a6c2cef8326d5a39f8b24641497355418b501028cfc99fb7b8d",
+            "sfx.19m": "2a6d493c40a5cda071d9d0f7deca87b81e53c4a9b17f9d8b74cc0aae46d6e21c",
+            "sfx.20m": "00a65413147079e18efbea3493c83404c3f3ec84c06f957df67027f66dda13ee",
+            "sfx.21m": "fd37d8aff9dec3803822aa5fd2744c7f147f6d3b91871ab0d7db2904125706c4",
+            "sfx.23m": "720da42956b09f2708994494fd539b453dc063ee9f2fe59878b806d847e7ff69",
+            "sfx.25m": "cc55923f6ddb29de86e4cc618b60e2c1637745f532436e83bc8b8ec2d3b92da5",
+            "sfx.27m": "2372e5fd2c1ab687880d442e53b0c37f444b96521b4a14d3d10299f505d8e720",
+            "sfxj.03d": "17aa2c89b65d4ce52abefe9e1d6c8b47c9dc74fc48fe81f5cf7a99da47080cb5",
+            "sfxj.04a": "481814f5a3e05bcaf66f1e98552b8dc00e2f2f21c14e01e537e9c4d50fe33ba6",
+            "sfxj.05": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+            "sfxj.06b": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+            "sfxj.07a": "c29d4d765c5a7ff8fb4865aa7494b84a06efd4773d7e443791d7056a514f46b1",
+            "sfxj.08": "2e44d5bebb9cc13c427d9ef6d383e4e4b78a2623500cc1b3abe7bc04e46b480e",
+            "ssf2xj.key": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca",
+            "usf2.10": "ccaa5d00bad66c430b83650bdc9faf610a8510cdbb6739334504a83dfcd39cea",
+            "usf2.13m": "2bea7cb6158da52b174a2c61b78b1a5b35257d199406d20a7faac4ef3c6d1688",
+            "usf2.14m": "d950ddf3342cafbf4c1dc1ca94a5b432df2caf0fbec27b7d1929ba888025383b",
+            "usf2.29m": "6c26e2b0e8abbe43355d7e8a58342c650fad365226cbc6bdaad6f8be50ac714a",
+            "usf2.31m": "168cb57582980961fe5b5b317f56a4cb881023de5e5668a4e3b5d5e2de4ff52b",
+            "usf2.33m": "c20bd2b6e86f4a9bd1bf257bfa3fe6c408be06ecc2c591336e36b7b055222e38",
+            "usf2.35m": "0cd81cf45b4cdd0c5d135b081b32c5ff9495ac0e1216c429a508efd043a5f43a"
+          }
+        },
+        "soundtracks/usf2_arrange.cpk": {
+          "sha256": "77635f5dc242032db0871ad78dc6a39b0b1415bc5aefadf9e7428f9730cdb01b"
+        },
+        "support/usf2-backport/README-original.txt": {
+          "sha256": "66ad2a2a56e005db85e64d9bb74c91c4147efded7832886e3b6713678c25af5e"
+        }
+      },
+      "platform": "hbmame",
+      "profile": "default",
+      "region": "jp",
+      "software_notes": [
+        "An owned regional base game and valid private Switch keys are required for every build.",
+        "The pinned Switch extraction helpers are prepared automatically. Private key values are never included in reports.",
+        "HBMAME needs a build that includes the Ultra Street Fighter II sets; stock MAME uses the HSF2 layout in this edition profile."
+      ],
+      "variant": "usf2j8"
+    },
+    "usf2j8-mame": {
+      "inputs": [
+        "game-3266ccd2c611bbae4f2f",
+        "rom-091ac51001654e957bc9",
+        "rom-0e41159ac6190b24db92",
+        "rom-0f045013e1f0d04febe1",
+        "rom-1863b3049553b0a10865",
+        "rom-2197f85af99c7a2b4d61",
+        "rom-2768b60c6442800b32e5",
+        "rom-40df56cf82388684ad81",
+        "rom-44b4a66645a2a982e009",
+        "rom-45aa9b70ae78f1f29c38",
+        "rom-4612b2b6e64b2c3ca2d6",
+        "rom-4c5a2f8b746fa5a4a7ce",
+        "rom-524a25bcd153be24594d",
+        "rom-54a738964d44cbdc1dac",
+        "rom-569e44101fa2dd0ba5b4",
+        "rom-5db3d68b3088f7596618",
+        "rom-6500f8613d48f7e880e2",
+        "rom-6666265d84da4a2b8155",
+        "rom-6d782ac2d5a994bcf31a",
+        "rom-ac7a8d48543f9c526929",
+        "rom-c90642f04d64409110c5",
+        "rom-c981e15abcaecc4d7d73",
+        "rom-cbf9d809b1d5958d8898",
+        "rom-d40e6a5ad1659368cde1",
+        "rom-d537d760fa86c3d77cb5",
+        "rom-eabc7eac8882a1d3600c",
+        "switch-production-keys"
+      ],
+      "minimum_free_bytes": 8589934592,
+      "outputs": {
+        "roms/hiscore.py": {
+          "sha256": "8fa80f2651ffa4b505e4d7bfb8fd2cb7bcfadb4108ec7a3da2555a932bb9eeff"
+        },
+        "roms/hsf2j.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+            "hs2.01": "7bebc55d24f175646f206e18ad0b7574ede4a425ea4aa5486c9d52dad49dea9a",
+            "hs2.02": "539fdfb3114de2d674e33e4c15e632f7683f7ab974bca52bca5bef80f0653073",
+            "hs2.11m": "efbf875f5ba89a46512757a998d4a0ba456aa580affa4b7e4bee1de2ba6c1085",
+            "hs2.13m": "7aa11286d023a3a207d67b647660c887d7185cdd99f05d545806cde67d51b8af",
+            "hs2.15m": "d4197c585601a926cee76f255dcaca6946ecb0bb93318973fe54849d1702a135",
+            "hs2.17m": "627e963a376e3147f642955a5066ecc3c994df0277f8419b80ece4f811736a40",
+            "hs2.19m": "6403bf157b3087acee0914950c2be70cf26480715542a03e16ebf432bcc6fc3a",
+            "hs2j.03c": "17aa2c89b65d4ce52abefe9e1d6c8b47c9dc74fc48fe81f5cf7a99da47080cb5",
+            "hs2j.04b": "481814f5a3e05bcaf66f1e98552b8dc00e2f2f21c14e01e537e9c4d50fe33ba6",
+            "hs2j.05": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+            "hs2j.06": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+            "hs2j.07": "c29d4d765c5a7ff8fb4865aa7494b84a06efd4773d7e443791d7056a514f46b1",
+            "hs2j.08": "2e44d5bebb9cc13c427d9ef6d383e4e4b78a2623500cc1b3abe7bc04e46b480e",
+            "hs2j.09": "511019ba1c13ae4f5d668752d848cd600b75e8054e37a93180b10bfe5d476981",
+            "hs2j.10": "ccaa5d00bad66c430b83650bdc9faf610a8510cdbb6739334504a83dfcd39cea",
+            "hsf2j.key": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca"
+          }
+        },
+        "roms/qsound.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+          }
+        },
+        "roms/usf2-hiscore.json": {
+          "sha256": "f4eeee83dbf7279545ef0a00f8efad628de0416cad4692733289372e4ec6e99e"
+        },
+        "support/usf2-backport/README-original.txt": {
+          "sha256": "66ad2a2a56e005db85e64d9bb74c91c4147efded7832886e3b6713678c25af5e"
+        }
+      },
+      "platform": "mame",
+      "profile": "usf2-backport-jp",
+      "region": "jp",
+      "software_notes": [
+        "An owned regional base game and valid private Switch keys are required for every build.",
+        "The pinned Switch extraction helpers are prepared automatically. Private key values are never included in reports.",
+        "HBMAME needs a build that includes the Ultra Street Fighter II sets; stock MAME uses the HSF2 layout in this edition profile."
+      ],
+      "variant": "usf2j8"
+    },
+    "usf2j8-mister": {
+      "destination_requirements": "The soundtrack needs MiSTer Main 20261203 or later.",
+      "inputs": [
+        "game-3266ccd2c611bbae4f2f",
+        "rom-091ac51001654e957bc9",
+        "rom-0e41159ac6190b24db92",
+        "rom-0f045013e1f0d04febe1",
+        "rom-1863b3049553b0a10865",
+        "rom-2197f85af99c7a2b4d61",
+        "rom-2768b60c6442800b32e5",
+        "rom-40df56cf82388684ad81",
+        "rom-44b4a66645a2a982e009",
+        "rom-45aa9b70ae78f1f29c38",
+        "rom-4612b2b6e64b2c3ca2d6",
+        "rom-4c5a2f8b746fa5a4a7ce",
+        "rom-524a25bcd153be24594d",
+        "rom-54a738964d44cbdc1dac",
+        "rom-569e44101fa2dd0ba5b4",
+        "rom-5db3d68b3088f7596618",
+        "rom-6500f8613d48f7e880e2",
+        "rom-6666265d84da4a2b8155",
+        "rom-6d782ac2d5a994bcf31a",
+        "rom-ac7a8d48543f9c526929",
+        "rom-c90642f04d64409110c5",
+        "rom-c981e15abcaecc4d7d73",
+        "rom-cbf9d809b1d5958d8898",
+        "rom-d40e6a5ad1659368cde1",
+        "rom-d537d760fa86c3d77cb5",
+        "rom-eabc7eac8882a1d3600c",
+        "switch-production-keys"
+      ],
+      "minimum_free_bytes": 17179869184,
+      "outputs": {
+        "_Arcade/_Arcade Patches/_Restorations/_Japan/Ultra Street Fighter II (Japan) [Backport].mra": {
+          "sha256": "b5ffb3a78514e6da9d85b52cac2df2608fd3a6d320dbff8297d31ebb9358bf81"
+        },
+        "_Arcade/cores/jtcps2-cpsplus_20261222.rbf": {
+          "sha256": "2f1cbb58c894b7b5639c1b9ef391fb53f2ce34cdfa691b7dd334a030db661aa3"
+        },
+        "_Arcade/cores/licenses/jtcps2-cpsplus_20261222.rbf/usf2-backport/GPL-3.0.txt": {
+          "sha256": "589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2"
+        },
+        "_Arcade/cores/licenses/jtcps2-cpsplus_20261222.rbf/usf2-backport/SOURCE_AND_LICENSE.txt": {
+          "sha256": "16b5880c12b34e53600d6e8015e18474e6ede7b549798c5e8dd02f8b554dc939"
+        },
+        "_Arcade/cores/licenses/jtcps2-cpsplus_20261222.rbf/usf2-backport/cps2_core_release.json": {
+          "sha256": "7dadf58ca30a79f57c160862b8e612fb1abfa48015db7b66c5e32c3459f2f880"
+        },
+        "games/mame/usf2j.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+            "sfx.01": "7bebc55d24f175646f206e18ad0b7574ede4a425ea4aa5486c9d52dad49dea9a",
+            "sfx.02": "539fdfb3114de2d674e33e4c15e632f7683f7ab974bca52bca5bef80f0653073",
+            "sfx.09": "511019ba1c13ae4f5d668752d848cd600b75e8054e37a93180b10bfe5d476981",
+            "sfx.11m": "8e57c866191e3e225f720723be4d9a0a5a5e1bb3f005e3e69f4bf08265a16769",
+            "sfx.12m": "544a01615efc4ca06f4efeb3c379605830c2b5320d92ece9ccdc5b8eb3be8c60",
+            "sfx.13m": "5a513649f3d38158c93308179b294e4e837b4afc93d935ab1a963da30d1fd271",
+            "sfx.14m": "d81b13f5378aaf515e57b67168a7c9f67f785f40a3afd76b675a5cc5c3885011",
+            "sfx.15m": "c67c1c715ae561e6f9c0c1346370d160b221f0d339346aa52dc9cfa9a98ebaa0",
+            "sfx.16m": "b91d0cf51a677d726d094811379275723370e4fc370b8e74240cd97708a27007",
+            "sfx.17m": "a40935c0cce1672a34572cb735d58676dac5093c809f8c32c58a5445dfe15caa",
+            "sfx.18m": "94c92267cae29a6c2cef8326d5a39f8b24641497355418b501028cfc99fb7b8d",
+            "sfx.19m": "2a6d493c40a5cda071d9d0f7deca87b81e53c4a9b17f9d8b74cc0aae46d6e21c",
+            "sfx.20m": "00a65413147079e18efbea3493c83404c3f3ec84c06f957df67027f66dda13ee",
+            "sfx.21m": "fd37d8aff9dec3803822aa5fd2744c7f147f6d3b91871ab0d7db2904125706c4",
+            "sfx.23m": "720da42956b09f2708994494fd539b453dc063ee9f2fe59878b806d847e7ff69",
+            "sfx.25m": "cc55923f6ddb29de86e4cc618b60e2c1637745f532436e83bc8b8ec2d3b92da5",
+            "sfx.27m": "2372e5fd2c1ab687880d442e53b0c37f444b96521b4a14d3d10299f505d8e720",
+            "sfxj.03d": "17aa2c89b65d4ce52abefe9e1d6c8b47c9dc74fc48fe81f5cf7a99da47080cb5",
+            "sfxj.04a": "481814f5a3e05bcaf66f1e98552b8dc00e2f2f21c14e01e537e9c4d50fe33ba6",
+            "sfxj.05": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+            "sfxj.06b": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+            "sfxj.07a": "c29d4d765c5a7ff8fb4865aa7494b84a06efd4773d7e443791d7056a514f46b1",
+            "sfxj.08": "2e44d5bebb9cc13c427d9ef6d383e4e4b78a2623500cc1b3abe7bc04e46b480e",
+            "ssf2xj.key": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca",
+            "usf2.10": "ccaa5d00bad66c430b83650bdc9faf610a8510cdbb6739334504a83dfcd39cea",
+            "usf2.13m": "2bea7cb6158da52b174a2c61b78b1a5b35257d199406d20a7faac4ef3c6d1688",
+            "usf2.14m": "d950ddf3342cafbf4c1dc1ca94a5b432df2caf0fbec27b7d1929ba888025383b",
+            "usf2.29m": "6c26e2b0e8abbe43355d7e8a58342c650fad365226cbc6bdaad6f8be50ac714a",
+            "usf2.31m": "168cb57582980961fe5b5b317f56a4cb881023de5e5668a4e3b5d5e2de4ff52b",
+            "usf2.33m": "c20bd2b6e86f4a9bd1bf257bfa3fe6c408be06ecc2c591336e36b7b055222e38",
+            "usf2.35m": "0cd81cf45b4cdd0c5d135b081b32c5ff9495ac0e1216c429a508efd043a5f43a"
+          }
+        },
+        "games/soundtracks/usf2_arrange.cpk": {
+          "sha256": "77635f5dc242032db0871ad78dc6a39b0b1415bc5aefadf9e7428f9730cdb01b"
+        },
+        "support/usf2-backport/README-original.txt": {
+          "sha256": "66ad2a2a56e005db85e64d9bb74c91c4147efded7832886e3b6713678c25af5e"
+        }
+      },
+      "platform": "mister",
+      "profile": "default",
+      "region": "jp",
+      "software_notes": [
+        "An owned regional base game and valid private Switch keys are required for every build.",
+        "The pinned Switch extraction helpers are prepared automatically. Private key values are never included in reports.",
+        "HBMAME needs a build that includes the Ultra Street Fighter II sets; stock MAME uses the HSF2 layout in this edition profile."
+      ],
+      "variant": "usf2j8"
+    },
+    "usf2t8-darksoft": {
+      "inputs": [
+        "game-235c8f3d1a83d81703ac",
+        "rom-091ac51001654e957bc9",
+        "rom-0e41159ac6190b24db92",
+        "rom-0f045013e1f0d04febe1",
+        "rom-1863b3049553b0a10865",
+        "rom-2197f85af99c7a2b4d61",
+        "rom-2768b60c6442800b32e5",
+        "rom-40df56cf82388684ad81",
+        "rom-44b4a66645a2a982e009",
+        "rom-45aa9b70ae78f1f29c38",
+        "rom-4612b2b6e64b2c3ca2d6",
+        "rom-4c5a2f8b746fa5a4a7ce",
+        "rom-524a25bcd153be24594d",
+        "rom-54a738964d44cbdc1dac",
+        "rom-569e44101fa2dd0ba5b4",
+        "rom-5db3d68b3088f7596618",
+        "rom-6500f8613d48f7e880e2",
+        "rom-6666265d84da4a2b8155",
+        "rom-6d782ac2d5a994bcf31a",
+        "rom-ac7a8d48543f9c526929",
+        "rom-c90642f04d64409110c5",
+        "rom-c981e15abcaecc4d7d73",
+        "rom-cbf9d809b1d5958d8898",
+        "rom-d40e6a5ad1659368cde1",
+        "rom-d537d760fa86c3d77cb5",
+        "rom-eabc7eac8882a1d3600c",
+        "switch-production-keys"
+      ],
+      "minimum_free_bytes": 8589934592,
+      "outputs": {
+        "games/usf2_us/NAME": {
+          "sha256": "a697f7666544731bfbf6b8b3ad4268e2fd0cad6600355985c00ee89ba926336c"
+        },
+        "games/usf2_us/flash.01": {
+          "sha256": "ad6c348d2ae83f2bfd6e91b3d8ab2ca9df16349a568bb81891d2e0d304cfc407"
+        },
+        "games/usf2_us/flash.02": {
+          "sha256": "a6e3054be94f5586ecb994eacb226da8c41e6fa7b7ba52dface2252710e3ba73"
+        },
+        "games/usf2_us/flash.03": {
+          "sha256": "923175213090652460e58d831504b832820691ca3670c5b8bf2877f3380775f8"
+        },
+        "games/usf2_us/flash.04": {
+          "sha256": "bae1b0b001077425dbf145390c8231479364ae6d21330bbfc93efd60172b2fed"
+        },
+        "games/usf2_us/flash.05": {
+          "sha256": "7396f8f5c3d32e8a70201e36c07ff16b529b72b952d12e8e64e1d4fc66fdab30"
+        },
+        "games/usf2_us/flash.06": {
+          "sha256": "dcdb70f6a002a6fb769da189bdaadba26dc0d111e71268ef781892b9178670b7"
+        },
+        "games/usf2_us/flash.07": {
+          "sha256": "dc7c84558c8c8a78058ad04bc3dfeee843a181b818eb3d2989eef3137bbfa1b1"
+        },
+        "games/usf2_us/flash.08": {
+          "sha256": "a6bc4d38ff405ff3b5a7f3dc026bc289debc9ebf283dc5129fe3258dc1261ea4"
+        },
+        "games/usf2_us/flash.09": {
+          "sha256": "b8e4cada1e77e1364792821b14c041fcf2e9684fa261da2dcff7262493771bff"
+        },
+        "games/usf2_us/flash.10": {
+          "sha256": "ff374a30f87a8223ae39007376cc590a95e87eb4dd4b8d38b346aaba4924eb12"
+        },
+        "games/usf2_us/flash.11": {
+          "sha256": "e3f551d5f153ed12f703388199eb00e7024b4a7228d309b46eee42b15edf5bd2"
+        },
+        "games/usf2_us/flash.12": {
+          "sha256": "25f6b46196985a47f5ede966560b1c2b08590090bc34b854ca2ae2a95587a529"
+        },
+        "games/usf2_us/key": {
+          "sha256": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca"
+        },
+        "receipts/usf2_us.json": {
+          "sha256": "4d8f188498692be414a3824b004cf72112801efff5d5521a1195720dc0a7b011"
+        },
+        "support/usf2-backport/README-original.txt": {
+          "sha256": "66ad2a2a56e005db85e64d9bb74c91c4147efded7832886e3b6713678c25af5e"
+        },
+        "support/usf2-backport/verification/dl-1425.bin": {
+          "sha256": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+        }
+      },
+      "platform": "darksoft",
+      "profile": "default",
+      "region": "us",
+      "software_notes": [
+        "An owned regional base game and valid private Switch keys are required for every build.",
+        "The pinned Switch extraction helpers are prepared automatically. Private key values are never included in reports.",
+        "HBMAME needs a build that includes the Ultra Street Fighter II sets; stock MAME uses the HSF2 layout in this edition profile."
+      ],
+      "variant": "usf2t8"
+    },
+    "usf2t8-fbneo": {
+      "destination_requirements": "The soundtrack needs a build with CPS+ 2.0. Other builds play the arcade music.",
+      "inputs": [
+        "game-235c8f3d1a83d81703ac",
+        "rom-091ac51001654e957bc9",
+        "rom-0e41159ac6190b24db92",
+        "rom-0f045013e1f0d04febe1",
+        "rom-1863b3049553b0a10865",
+        "rom-2197f85af99c7a2b4d61",
+        "rom-2768b60c6442800b32e5",
+        "rom-40df56cf82388684ad81",
+        "rom-44b4a66645a2a982e009",
+        "rom-45aa9b70ae78f1f29c38",
+        "rom-4612b2b6e64b2c3ca2d6",
+        "rom-4c5a2f8b746fa5a4a7ce",
+        "rom-524a25bcd153be24594d",
+        "rom-54a738964d44cbdc1dac",
+        "rom-569e44101fa2dd0ba5b4",
+        "rom-5db3d68b3088f7596618",
+        "rom-6500f8613d48f7e880e2",
+        "rom-6666265d84da4a2b8155",
+        "rom-6d782ac2d5a994bcf31a",
+        "rom-ac7a8d48543f9c526929",
+        "rom-c90642f04d64409110c5",
+        "rom-c981e15abcaecc4d7d73",
+        "rom-cbf9d809b1d5958d8898",
+        "rom-d40e6a5ad1659368cde1",
+        "rom-d537d760fa86c3d77cb5",
+        "rom-eabc7eac8882a1d3600c",
+        "switch-production-keys"
+      ],
+      "minimum_free_bytes": 17179869184,
+      "outputs": {
+        "roms/qsound.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+          }
+        },
+        "roms/usf2u.zip": {
+          "members": {
+            "sfxj.05": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+            "sfxj.06b": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+            "ssf2xj.key": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca",
+            "usfx.01": "a4ea1845040e043b5fc9a36cda51afe65a9379be2a49d65c11232165147de308",
+            "usfx.02": "d009c4d05918146fe6c512e28027d964a51ab3786566a4203af52935fa9baf87",
+            "usfx.03d": "3ff8d8b08305828869c12a9805349346383ad7c362c5a6e255a94938c54c3033",
+            "usfx.04a": "def0c40fa1f1dc8a71d34a427d58ae4c92b57a1b0668c2afb0d21f4876cb085b",
+            "usfx.07a": "0a40ae2cdd2b45b90b4f3fd7af46303b914f65d1e1d18def3d45d6e455b111e4",
+            "usfx.08": "2e44d5bebb9cc13c427d9ef6d383e4e4b78a2623500cc1b3abe7bc04e46b480e",
+            "usfx.09": "40b3522620fa511980c80d072f32813741ccfc0a3b24985ec00786ceed04bede",
+            "usfx.10": "1691c7293529e935254472bc393210db48afc69f3f3883ed5fbd47db852365f7",
+            "usfx.11m": "24bdb7a55d658fd0ac3e6a9d50ef5197fd68cdd1de3fa7befa26faf15a24be6e",
+            "usfx.12m": "6654681ecc94d3bdb432221965ab4d2bcd4262e8e1b4f5b8f96356fb996c0439",
+            "usfx.13m": "41757289fb6e1066c7c2cf3f75ba0f7ee3eec93c53e9697314adbe38f4b38d53",
+            "usfx.14m": "c903fc159b805ee2a8df11454d96d3fe7d310d586f98269cb389338b4ad82d63",
+            "usfx.15m": "9337929e41bfa043b568147a9aa71a92e4373731ef15b0516a36f5cdbfc68a9e",
+            "usfx.16m": "2d5dc9147a6a5f27963c8338fbbba7a6ca96cd11e0619bd410f07c04dc57a236",
+            "usfx.17m": "7eb07fb0c941f32b93137bab79c97cc47cca732af744d078b87478801d05e03a",
+            "usfx.18m": "efdc5ed0e5393d47f237b78c60ee8fd13f31f4e8989edc9ede4d3a7226b1eef8",
+            "usfx.19m": "7a29fc328cb20a4c074ec0c4b62dcf3ab3d492d8029c1f38a4d91ac4930115ec",
+            "usfx.20m": "e0f34b07194e8b8ce63c2a37a4d8b43e6e19dd8de700003d4fd10aeb92becbab",
+            "usfx.21m": "ed9d754b72725665e0b1be6e43d64836d4fc49ecd54a24777e779989b82a197d",
+            "usfx.22m": "dcdb70f6a002a6fb769da189bdaadba26dc0d111e71268ef781892b9178670b7",
+            "usfx.23m": "2764fbd8c3d2037dc6d87c14426b547de82f9610fa35075f3d3c58725bcb7deb",
+            "usfx.24m": "a6bc4d38ff405ff3b5a7f3dc026bc289debc9ebf283dc5129fe3258dc1261ea4",
+            "usfx.25m": "913b093c6eb3b5aa82f41b48d32e60787b37b6f8131b033779cf4445a800e00e",
+            "usfx.26m": "ff374a30f87a8223ae39007376cc590a95e87eb4dd4b8d38b346aaba4924eb12",
+            "usfx.27m": "ee963ffd39b51e0abfaac1a18c19ef46101729b0abb961af60938c48111d6249",
+            "usfx.28m": "25f6b46196985a47f5ede966560b1c2b08590090bc34b854ca2ae2a95587a529",
+            "usfx.q3": "813e0679ba3409c28c042e22fd22847d01f583aff6ff58d29686b84c4011b17b",
+            "usfx.q4": "0c461b9beb018814d99beae880d6e67216b51afdd7e239e53161c7c8d23aa873"
+          }
+        },
+        "soundtracks/usf2_arrange.cpk": {
+          "sha256": "77635f5dc242032db0871ad78dc6a39b0b1415bc5aefadf9e7428f9730cdb01b"
+        },
+        "support/usf2-backport/README-original.txt": {
+          "sha256": "66ad2a2a56e005db85e64d9bb74c91c4147efded7832886e3b6713678c25af5e"
+        },
+        "support/usf2-backport/verification/dl-1425.bin": {
+          "sha256": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+        }
+      },
+      "platform": "fbneo",
+      "profile": "default",
+      "region": "us",
+      "software_notes": [
+        "An owned regional base game and valid private Switch keys are required for every build.",
+        "The pinned Switch extraction helpers are prepared automatically. Private key values are never included in reports.",
+        "HBMAME needs a build that includes the Ultra Street Fighter II sets; stock MAME uses the HSF2 layout in this edition profile."
+      ],
+      "variant": "usf2t8"
+    },
+    "usf2t8-hbmame": {
+      "destination_requirements": "The soundtrack needs a build with CPS+ 2.0. Other builds play the arcade music.",
+      "inputs": [
+        "game-235c8f3d1a83d81703ac",
+        "rom-091ac51001654e957bc9",
+        "rom-0e41159ac6190b24db92",
+        "rom-0f045013e1f0d04febe1",
+        "rom-1863b3049553b0a10865",
+        "rom-2197f85af99c7a2b4d61",
+        "rom-2768b60c6442800b32e5",
+        "rom-40df56cf82388684ad81",
+        "rom-44b4a66645a2a982e009",
+        "rom-45aa9b70ae78f1f29c38",
+        "rom-4612b2b6e64b2c3ca2d6",
+        "rom-4c5a2f8b746fa5a4a7ce",
+        "rom-524a25bcd153be24594d",
+        "rom-54a738964d44cbdc1dac",
+        "rom-569e44101fa2dd0ba5b4",
+        "rom-5db3d68b3088f7596618",
+        "rom-6500f8613d48f7e880e2",
+        "rom-6666265d84da4a2b8155",
+        "rom-6d782ac2d5a994bcf31a",
+        "rom-ac7a8d48543f9c526929",
+        "rom-c90642f04d64409110c5",
+        "rom-c981e15abcaecc4d7d73",
+        "rom-cbf9d809b1d5958d8898",
+        "rom-d40e6a5ad1659368cde1",
+        "rom-d537d760fa86c3d77cb5",
+        "rom-eabc7eac8882a1d3600c",
+        "switch-production-keys"
+      ],
+      "minimum_free_bytes": 17179869184,
+      "outputs": {
+        "roms/hiscore.py": {
+          "sha256": "8fa80f2651ffa4b505e4d7bfb8fd2cb7bcfadb4108ec7a3da2555a932bb9eeff"
+        },
+        "roms/qsound.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+          }
+        },
+        "roms/usf2-hiscore.json": {
+          "sha256": "faffd350e9c7a372575e4a14d31468cabba53536656f564db01a25b0722713be"
+        },
+        "roms/usf2u.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+            "sfx.01": "a4ea1845040e043b5fc9a36cda51afe65a9379be2a49d65c11232165147de308",
+            "sfx.02": "d009c4d05918146fe6c512e28027d964a51ab3786566a4203af52935fa9baf87",
+            "sfx.09": "40b3522620fa511980c80d072f32813741ccfc0a3b24985ec00786ceed04bede",
+            "sfx.11m": "24bdb7a55d658fd0ac3e6a9d50ef5197fd68cdd1de3fa7befa26faf15a24be6e",
+            "sfx.12m": "6654681ecc94d3bdb432221965ab4d2bcd4262e8e1b4f5b8f96356fb996c0439",
+            "sfx.13m": "41757289fb6e1066c7c2cf3f75ba0f7ee3eec93c53e9697314adbe38f4b38d53",
+            "sfx.14m": "c903fc159b805ee2a8df11454d96d3fe7d310d586f98269cb389338b4ad82d63",
+            "sfx.15m": "9337929e41bfa043b568147a9aa71a92e4373731ef15b0516a36f5cdbfc68a9e",
+            "sfx.16m": "2d5dc9147a6a5f27963c8338fbbba7a6ca96cd11e0619bd410f07c04dc57a236",
+            "sfx.17m": "7eb07fb0c941f32b93137bab79c97cc47cca732af744d078b87478801d05e03a",
+            "sfx.18m": "efdc5ed0e5393d47f237b78c60ee8fd13f31f4e8989edc9ede4d3a7226b1eef8",
+            "sfx.19m": "7a29fc328cb20a4c074ec0c4b62dcf3ab3d492d8029c1f38a4d91ac4930115ec",
+            "sfx.20m": "e0f34b07194e8b8ce63c2a37a4d8b43e6e19dd8de700003d4fd10aeb92becbab",
+            "sfx.21m": "ed9d754b72725665e0b1be6e43d64836d4fc49ecd54a24777e779989b82a197d",
+            "sfx.23m": "2764fbd8c3d2037dc6d87c14426b547de82f9610fa35075f3d3c58725bcb7deb",
+            "sfx.25m": "913b093c6eb3b5aa82f41b48d32e60787b37b6f8131b033779cf4445a800e00e",
+            "sfx.27m": "ee963ffd39b51e0abfaac1a18c19ef46101729b0abb961af60938c48111d6249",
+            "sfxj.03d": "3ff8d8b08305828869c12a9805349346383ad7c362c5a6e255a94938c54c3033",
+            "sfxj.04a": "def0c40fa1f1dc8a71d34a427d58ae4c92b57a1b0668c2afb0d21f4876cb085b",
+            "sfxj.05": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+            "sfxj.06b": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+            "sfxj.07a": "0a40ae2cdd2b45b90b4f3fd7af46303b914f65d1e1d18def3d45d6e455b111e4",
+            "sfxj.08": "2e44d5bebb9cc13c427d9ef6d383e4e4b78a2623500cc1b3abe7bc04e46b480e",
+            "ssf2xj.key": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca",
+            "usf2.10": "1691c7293529e935254472bc393210db48afc69f3f3883ed5fbd47db852365f7",
+            "usf2.13m": "813e0679ba3409c28c042e22fd22847d01f583aff6ff58d29686b84c4011b17b",
+            "usf2.14m": "0c461b9beb018814d99beae880d6e67216b51afdd7e239e53161c7c8d23aa873",
+            "usf2.29m": "dcdb70f6a002a6fb769da189bdaadba26dc0d111e71268ef781892b9178670b7",
+            "usf2.31m": "a6bc4d38ff405ff3b5a7f3dc026bc289debc9ebf283dc5129fe3258dc1261ea4",
+            "usf2.33m": "ff374a30f87a8223ae39007376cc590a95e87eb4dd4b8d38b346aaba4924eb12",
+            "usf2.35m": "25f6b46196985a47f5ede966560b1c2b08590090bc34b854ca2ae2a95587a529"
+          }
+        },
+        "soundtracks/usf2_arrange.cpk": {
+          "sha256": "77635f5dc242032db0871ad78dc6a39b0b1415bc5aefadf9e7428f9730cdb01b"
+        },
+        "support/usf2-backport/README-original.txt": {
+          "sha256": "66ad2a2a56e005db85e64d9bb74c91c4147efded7832886e3b6713678c25af5e"
+        }
+      },
+      "platform": "hbmame",
+      "profile": "default",
+      "region": "us",
+      "software_notes": [
+        "An owned regional base game and valid private Switch keys are required for every build.",
+        "The pinned Switch extraction helpers are prepared automatically. Private key values are never included in reports.",
+        "HBMAME needs a build that includes the Ultra Street Fighter II sets; stock MAME uses the HSF2 layout in this edition profile."
+      ],
+      "variant": "usf2t8"
+    },
+    "usf2t8-mame": {
+      "inputs": [
+        "game-235c8f3d1a83d81703ac",
+        "rom-091ac51001654e957bc9",
+        "rom-0e41159ac6190b24db92",
+        "rom-0f045013e1f0d04febe1",
+        "rom-1863b3049553b0a10865",
+        "rom-2197f85af99c7a2b4d61",
+        "rom-2768b60c6442800b32e5",
+        "rom-40df56cf82388684ad81",
+        "rom-44b4a66645a2a982e009",
+        "rom-45aa9b70ae78f1f29c38",
+        "rom-4612b2b6e64b2c3ca2d6",
+        "rom-4c5a2f8b746fa5a4a7ce",
+        "rom-524a25bcd153be24594d",
+        "rom-54a738964d44cbdc1dac",
+        "rom-569e44101fa2dd0ba5b4",
+        "rom-5db3d68b3088f7596618",
+        "rom-6500f8613d48f7e880e2",
+        "rom-6666265d84da4a2b8155",
+        "rom-6d782ac2d5a994bcf31a",
+        "rom-ac7a8d48543f9c526929",
+        "rom-c90642f04d64409110c5",
+        "rom-c981e15abcaecc4d7d73",
+        "rom-cbf9d809b1d5958d8898",
+        "rom-d40e6a5ad1659368cde1",
+        "rom-d537d760fa86c3d77cb5",
+        "rom-eabc7eac8882a1d3600c",
+        "switch-production-keys"
+      ],
+      "minimum_free_bytes": 8589934592,
+      "outputs": {
+        "roms/hiscore.py": {
+          "sha256": "8fa80f2651ffa4b505e4d7bfb8fd2cb7bcfadb4108ec7a3da2555a932bb9eeff"
+        },
+        "roms/hsf2.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+            "hs2.01": "a4ea1845040e043b5fc9a36cda51afe65a9379be2a49d65c11232165147de308",
+            "hs2.02": "d009c4d05918146fe6c512e28027d964a51ab3786566a4203af52935fa9baf87",
+            "hs2.05": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+            "hs2.06": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+            "hs2.07": "0a40ae2cdd2b45b90b4f3fd7af46303b914f65d1e1d18def3d45d6e455b111e4",
+            "hs2.08": "2e44d5bebb9cc13c427d9ef6d383e4e4b78a2623500cc1b3abe7bc04e46b480e",
+            "hs2.09": "40b3522620fa511980c80d072f32813741ccfc0a3b24985ec00786ceed04bede",
+            "hs2.10": "1691c7293529e935254472bc393210db48afc69f3f3883ed5fbd47db852365f7",
+            "hs2.11m": "4101e946e13bd1773fd741ea4bbb99850c36589c740b92045bb4ff6b1eaddfae",
+            "hs2.13m": "7a83cc63a13ecf2e387427307c0d034af4ace3e633bfbc5553a45472b3fcccd2",
+            "hs2.15m": "f2e4a78a821d9766243a85b8faffd198d503510e5ba0fb0091a53735222a4f11",
+            "hs2.17m": "aabf370dec66ac0a5b755fce020e1cb0bb2f5a02d6fd559139276ce60902e81a",
+            "hs2.19m": "d3212178cfdeaa7a44c6b106decd8049cb407b2ad9b0b0ca1c22224cd7deaa8d",
+            "hs2u.03": "3ff8d8b08305828869c12a9805349346383ad7c362c5a6e255a94938c54c3033",
+            "hs2u.04": "def0c40fa1f1dc8a71d34a427d58ae4c92b57a1b0668c2afb0d21f4876cb085b",
+            "hsf2.key": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca"
+          }
+        },
+        "roms/qsound.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+          }
+        },
+        "roms/usf2-hiscore.json": {
+          "sha256": "f4eeee83dbf7279545ef0a00f8efad628de0416cad4692733289372e4ec6e99e"
+        },
+        "support/usf2-backport/README-original.txt": {
+          "sha256": "66ad2a2a56e005db85e64d9bb74c91c4147efded7832886e3b6713678c25af5e"
+        }
+      },
+      "platform": "mame",
+      "profile": "usf2-backport-us",
+      "region": "us",
+      "software_notes": [
+        "An owned regional base game and valid private Switch keys are required for every build.",
+        "The pinned Switch extraction helpers are prepared automatically. Private key values are never included in reports.",
+        "HBMAME needs a build that includes the Ultra Street Fighter II sets; stock MAME uses the HSF2 layout in this edition profile."
+      ],
+      "variant": "usf2t8"
+    },
+    "usf2t8-mister": {
+      "destination_requirements": "The soundtrack needs MiSTer Main 20261203 or later.",
+      "inputs": [
+        "game-235c8f3d1a83d81703ac",
+        "rom-091ac51001654e957bc9",
+        "rom-0e41159ac6190b24db92",
+        "rom-0f045013e1f0d04febe1",
+        "rom-1863b3049553b0a10865",
+        "rom-2197f85af99c7a2b4d61",
+        "rom-2768b60c6442800b32e5",
+        "rom-40df56cf82388684ad81",
+        "rom-44b4a66645a2a982e009",
+        "rom-45aa9b70ae78f1f29c38",
+        "rom-4612b2b6e64b2c3ca2d6",
+        "rom-4c5a2f8b746fa5a4a7ce",
+        "rom-524a25bcd153be24594d",
+        "rom-54a738964d44cbdc1dac",
+        "rom-569e44101fa2dd0ba5b4",
+        "rom-5db3d68b3088f7596618",
+        "rom-6500f8613d48f7e880e2",
+        "rom-6666265d84da4a2b8155",
+        "rom-6d782ac2d5a994bcf31a",
+        "rom-ac7a8d48543f9c526929",
+        "rom-c90642f04d64409110c5",
+        "rom-c981e15abcaecc4d7d73",
+        "rom-cbf9d809b1d5958d8898",
+        "rom-d40e6a5ad1659368cde1",
+        "rom-d537d760fa86c3d77cb5",
+        "rom-eabc7eac8882a1d3600c",
+        "switch-production-keys"
+      ],
+      "minimum_free_bytes": 17179869184,
+      "outputs": {
+        "_Arcade/_Arcade Patches/_Restorations/Ultra Street Fighter II (USA) [Backport].mra": {
+          "sha256": "1ebdf333bfcedbd7f8f995264bd4b19a185612d73429a962b908965258a7368e"
+        },
+        "_Arcade/cores/jtcps2-cpsplus_20261222.rbf": {
+          "sha256": "2f1cbb58c894b7b5639c1b9ef391fb53f2ce34cdfa691b7dd334a030db661aa3"
+        },
+        "_Arcade/cores/licenses/jtcps2-cpsplus_20261222.rbf/usf2-backport/GPL-3.0.txt": {
+          "sha256": "589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2"
+        },
+        "_Arcade/cores/licenses/jtcps2-cpsplus_20261222.rbf/usf2-backport/SOURCE_AND_LICENSE.txt": {
+          "sha256": "16b5880c12b34e53600d6e8015e18474e6ede7b549798c5e8dd02f8b554dc939"
+        },
+        "_Arcade/cores/licenses/jtcps2-cpsplus_20261222.rbf/usf2-backport/cps2_core_release.json": {
+          "sha256": "7dadf58ca30a79f57c160862b8e612fb1abfa48015db7b66c5e32c3459f2f880"
+        },
+        "games/mame/usf2u.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+            "sfx.01": "a4ea1845040e043b5fc9a36cda51afe65a9379be2a49d65c11232165147de308",
+            "sfx.02": "d009c4d05918146fe6c512e28027d964a51ab3786566a4203af52935fa9baf87",
+            "sfx.09": "40b3522620fa511980c80d072f32813741ccfc0a3b24985ec00786ceed04bede",
+            "sfx.11m": "24bdb7a55d658fd0ac3e6a9d50ef5197fd68cdd1de3fa7befa26faf15a24be6e",
+            "sfx.12m": "6654681ecc94d3bdb432221965ab4d2bcd4262e8e1b4f5b8f96356fb996c0439",
+            "sfx.13m": "41757289fb6e1066c7c2cf3f75ba0f7ee3eec93c53e9697314adbe38f4b38d53",
+            "sfx.14m": "c903fc159b805ee2a8df11454d96d3fe7d310d586f98269cb389338b4ad82d63",
+            "sfx.15m": "9337929e41bfa043b568147a9aa71a92e4373731ef15b0516a36f5cdbfc68a9e",
+            "sfx.16m": "2d5dc9147a6a5f27963c8338fbbba7a6ca96cd11e0619bd410f07c04dc57a236",
+            "sfx.17m": "7eb07fb0c941f32b93137bab79c97cc47cca732af744d078b87478801d05e03a",
+            "sfx.18m": "efdc5ed0e5393d47f237b78c60ee8fd13f31f4e8989edc9ede4d3a7226b1eef8",
+            "sfx.19m": "7a29fc328cb20a4c074ec0c4b62dcf3ab3d492d8029c1f38a4d91ac4930115ec",
+            "sfx.20m": "e0f34b07194e8b8ce63c2a37a4d8b43e6e19dd8de700003d4fd10aeb92becbab",
+            "sfx.21m": "ed9d754b72725665e0b1be6e43d64836d4fc49ecd54a24777e779989b82a197d",
+            "sfx.23m": "2764fbd8c3d2037dc6d87c14426b547de82f9610fa35075f3d3c58725bcb7deb",
+            "sfx.25m": "913b093c6eb3b5aa82f41b48d32e60787b37b6f8131b033779cf4445a800e00e",
+            "sfx.27m": "ee963ffd39b51e0abfaac1a18c19ef46101729b0abb961af60938c48111d6249",
+            "sfxj.03d": "3ff8d8b08305828869c12a9805349346383ad7c362c5a6e255a94938c54c3033",
+            "sfxj.04a": "def0c40fa1f1dc8a71d34a427d58ae4c92b57a1b0668c2afb0d21f4876cb085b",
+            "sfxj.05": "091ac51001654e957bc9fd655190d40bf4353dcde12accff62f8b4bfa7c754df",
+            "sfxj.06b": "c981e15abcaecc4d7d7350c589dbe6a0f285500214e2ff9f5692c1521b0d4320",
+            "sfxj.07a": "0a40ae2cdd2b45b90b4f3fd7af46303b914f65d1e1d18def3d45d6e455b111e4",
+            "sfxj.08": "2e44d5bebb9cc13c427d9ef6d383e4e4b78a2623500cc1b3abe7bc04e46b480e",
+            "ssf2xj.key": "0e41159ac6190b24db9265e840351b3a98b11221d8620d2253b54fb390c991ca",
+            "usf2.10": "1691c7293529e935254472bc393210db48afc69f3f3883ed5fbd47db852365f7",
+            "usf2.13m": "813e0679ba3409c28c042e22fd22847d01f583aff6ff58d29686b84c4011b17b",
+            "usf2.14m": "0c461b9beb018814d99beae880d6e67216b51afdd7e239e53161c7c8d23aa873",
+            "usf2.29m": "dcdb70f6a002a6fb769da189bdaadba26dc0d111e71268ef781892b9178670b7",
+            "usf2.31m": "a6bc4d38ff405ff3b5a7f3dc026bc289debc9ebf283dc5129fe3258dc1261ea4",
+            "usf2.33m": "ff374a30f87a8223ae39007376cc590a95e87eb4dd4b8d38b346aaba4924eb12",
+            "usf2.35m": "25f6b46196985a47f5ede966560b1c2b08590090bc34b854ca2ae2a95587a529"
+          }
+        },
+        "games/soundtracks/usf2_arrange.cpk": {
+          "sha256": "77635f5dc242032db0871ad78dc6a39b0b1415bc5aefadf9e7428f9730cdb01b"
+        },
+        "support/usf2-backport/README-original.txt": {
+          "sha256": "66ad2a2a56e005db85e64d9bb74c91c4147efded7832886e3b6713678c25af5e"
+        }
+      },
+      "platform": "mister",
+      "profile": "default",
+      "region": "us",
+      "software_notes": [
+        "An owned regional base game and valid private Switch keys are required for every build.",
+        "The pinned Switch extraction helpers are prepared automatically. Private key values are never included in reports.",
+        "HBMAME needs a build that includes the Ultra Street Fighter II sets; stock MAME uses the HSF2 layout in this edition profile."
+      ],
+      "variant": "usf2t8"
+    }
+  }
+}
