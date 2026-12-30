@@ -49,8 +49,8 @@
 <a class="back" href="../">&larr; All patches</a>
 <h1>Street Fighter Alpha 3 Upper (CPS-2)</h1>
 <p class="subtitle">Arcade backport</p>
-<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc8</span><span class="badge plain">Capcom CPS-2 with the CPS+ core</span></div>
-<dl class="meta"><dt>Game</dt><dd>Street Fighter Alpha / Zero 3 Upper</dd><dt>Hardware</dt><dd>Capcom CPS-2 with the CPS+ core</dd><dt>MAME set</dt><dd>sfa3up / sfz3up</dd><dt>Version</dt><dd>rc8</dd><dt>Updated</dt><dd>2026-12-27</dd></dl>
+<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc9</span><span class="badge plain">Capcom CPS-2 with the CPS+ core</span></div>
+<dl class="meta"><dt>Game</dt><dd>Street Fighter Alpha / Zero 3 Upper</dd><dt>Hardware</dt><dd>Capcom CPS-2 with the CPS+ core</dd><dt>MAME set</dt><dd>sfa3up / sfz3up</dd><dt>Version</dt><dd>rc9</dd><dt>Updated</dt><dd>2026-12-29</dd></dl>
 <h2>Screenshots</h2>
 <figure class="shot"><div class="pair"><div><p class="label">Japan</p><img src="../img/sfa3-upper-cps2/00_before.png?v=17b2838b3c" alt="Japan: The Japanese and USA title screens."></div><div><p class="label">USA</p><img src="../img/sfa3-upper-cps2/00_after.png?v=27e52e9a04" alt="USA: The Japanese and USA title screens."></div></div><figcaption>The Japanese and USA title screens.</figcaption></figure>
 <figure class="shot single"><img src="../img/sfa3-upper-cps2/01_single.png?v=1df8513514" alt="Choose from the expanded Upper roster."><figcaption>Choose from the expanded Upper roster.</figcaption></figure>
@@ -68,14 +68,14 @@
 <li>USA (English) and Japan versions</li>
 </ul>
 <h2>Download</h2>
-<p>Tools updated 2026-12-29. Game version unchanged.</p>
+
 
 
 <div class="download">
   <div class="kind">Reconstruction kit, rebuilds from your own disc + romset</div>
-  <div class="file"><a href="../downloads/sfa3-upper-cps2-rc8-kit.zip?v=89be9b9375">sfa3-upper-cps2-rc8-kit.zip</a>
+  <div class="file"><a href="../downloads/sfa3-upper-cps2-rc9-kit.zip?v=d2889a97b9">sfa3-upper-cps2-rc9-kit.zip</a>
   (5.6 MB)</div>
-  <div class="hash">SHA-256: 89be9b93753ff95c9fba5d125f380dbb80bdeb9adb823135a1528e7180aac1c8</div>
+  <div class="hash">SHA-256: d2889a97b958d23c4a471011db920dd8151a60a3dbbf22d713f170d68bdcfd09</div>
 </div>
 <p>The kit is our reconstruction code and a short list of byte patches.
 Everything else is rebuilt on your machine from files you already own.</p>
@@ -97,12 +97,16 @@ python3 apply.py</code></pre></li>
 </ol>
 <p>Building more than one game? The <a href="../arcadepatches/">ArcadePatches Builder</a> makes and updates them all from one menu.</p>
 <details><summary>Advanced command-line reference</summary><h2>How to build</h2>
-<pre><code>unzip sfa3-upper-cps2-rc8-kit.zip -d sfa3-upper-cps2
+<pre><code>unzip sfa3-upper-cps2-rc9-kit.zip -d sfa3-upper-cps2
 cd sfa3-upper-cps2
 python3 apply.py --rompath /path/to/roms --ps2-us /path/to/us.chd --ps2-jp /path/to/jp.chd --naomi-chd /path/to/gdl-0002.chd --naomi-pic /path/to/sfz3ugd.zip --chdman /path/to/chdman --work /external/fresh-work --out-dir /external/fresh-output</code></pre>
 </details>
 
 <h2 id="history">Release history</h2>
+<h3>rc9 (2026-12-29)</h3><ul>
+<li>The X, A and V in the boxes beside the super meters are complete and easy to read again, in the NAOMI version’s letter shapes. Parts of the letters had faded into the box, and the V was too dark.</li>
+<li>The plate behind A-ISM (Z-ISM in the Japan version) no longer flashes orange beside the super meter.</li>
+</ul>
 <h3>rc8 (2026-12-27)</h3><ul>
 <li>Fixed endings flashing broken backgrounds or wrong colors between scenes and around the final picture. Vega’s was the most visible.</li>
 <li>In Survival, your next opponent’s life bar now starts full instead of as short as yours.</li>

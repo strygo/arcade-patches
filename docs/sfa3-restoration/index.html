@@ -49,8 +49,8 @@
 <a class="back" href="../">&larr; All patches</a>
 <h1>Street Fighter Alpha 3</h1>
 <p class="subtitle">English restoration</p>
-<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc9</span><span class="badge plain">Capcom CPS-2</span></div>
-<dl class="meta"><dt>Game</dt><dd>Street Fighter Zero 3 (Japan 980904)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>MAME set</dt><dd>sfz3j</dd><dt>Version</dt><dd>rc9</dd><dt>Updated</dt><dd>2026-12-27</dd></dl>
+<div class="badges"><span class="badge release-candidate">Release candidate</span><span class="badge plain">rc10</span><span class="badge plain">Capcom CPS-2</span></div>
+<dl class="meta"><dt>Game</dt><dd>Street Fighter Zero 3 (Japan 980904)</dd><dt>Hardware</dt><dd>Capcom CPS-2</dd><dt>MAME set</dt><dd>sfz3j</dd><dt>Version</dt><dd>rc10</dd><dt>Updated</dt><dd>2026-12-29</dd></dl>
 <h2>Screenshots</h2>
 <figure class="shot single"><img src="../img/sfa3-restoration/title.png?v=c36aeeceeb" alt="Title screen."><figcaption>Title screen.</figcaption></figure>
 <figure class="shot single"><img src="../img/sfa3-restoration/00_single.png?v=7021faea24" alt="An opponent-specific win quote."><figcaption>An opponent-specific win quote.</figcaption></figure>
@@ -79,18 +79,18 @@
 something this one still doesn't, whether a line of text, a scene, a screen or a small detail,
 please <a href="https://www.arcade-projects.com/forums/strygo-conversions.125/">let us know</a>. Anything you find goes into the next release.</p>
 <h2>Downloads</h2>
-<p>Tools updated 2026-12-29. Game version unchanged.</p>
+
 <div class="download">
   <div class="kind">Patch kit for MAME, HBMAME, FBNeo, MiSTer and original hardware, all 2 builds</div>
-  <div class="file"><a href="../downloads/sfa3-restoration-rc9-ips.zip?v=fd9f8f4afc">sfa3-restoration-rc9-ips.zip</a>
-  (695 KB)</div>
-  <div class="hash">SHA-256: fd9f8f4afc3174755cc76ae59ed71e82c9fee84e72e90721882c947769a43aaf</div>
+  <div class="file"><a href="../downloads/sfa3-restoration-rc10-ips.zip?v=92fa59e363">sfa3-restoration-rc10-ips.zip</a>
+  (697 KB)</div>
+  <div class="hash">SHA-256: 92fa59e363d83fdcd3c90a96809d9404d30e7fff0bc8ae79a8fcf8fb90bbe0aa</div>
 </div>
 <div class="download">
   <div class="kind">MiSTer MRAs only, all 2 builds</div>
-  <div class="file"><a href="../downloads/sfa3-restoration-rc9-mra.zip?v=10d31ce9fc">sfa3-restoration-rc9-mra.zip</a>
-  (311 KB)</div>
-  <div class="hash">SHA-256: 10d31ce9fc8f37611e05ae4f2923eae61068ba0c3fcbcb575c95c959b42bc012</div>
+  <div class="file"><a href="../downloads/sfa3-restoration-rc10-mra.zip?v=3cdefdb4f8">sfa3-restoration-rc10-mra.zip</a>
+  (299 KB)</div>
+  <div class="hash">SHA-256: 3cdefdb4f85a9f4b88ff914148facd08cba3c4e7afdc05135318429341c15cda</div>
 </div>
 <p>You need your own dump of <strong>Street Fighter Zero 3 (Japan 980904)</strong> as the MAME
 set <code>sfz3j.zip</code>. Every build is made from that one set.
@@ -116,7 +116,7 @@ python3 apply.py</code></pre></li>
 </ol>
 <p>Building more than one game? The <a href="../arcadepatches/">ArcadePatches Builder</a> makes and updates them all from one menu.</p>
 <p>For MiSTer only, the separate MRA download can be used with your stock ROMs. The guided kit builds complete platform folders.</p><details><summary>Advanced command-line reference</summary><h2>How to apply</h2>
-<pre><code>unzip sfa3-restoration-rc9-ips.zip -d sfz3j-patch
+<pre><code>unzip sfa3-restoration-rc10-ips.zip -d sfz3j-patch
 cd sfz3j-patch
 python3 apply.py /path/to/sfz3j.zip --out-dir out</code></pre>
 <p>The script checks every file against the checksums below, applies the patches,
@@ -221,18 +221,22 @@ The MiSTer-only download holds the same MRAs, ready to copy.</p>
 <p><code>sz3j.03c</code> (512 KB, original CRC32 <code>cadf4a51</code>) differs per build:</p>
 <table>
 <tr><th>Build</th><th>Patched CRC32</th></tr>
-<tr><td>English restoration</td><td class="mono">33de0069</td></tr>
-<tr><td>Japanese restoration</td><td class="mono">c452baa9</td></tr>
+<tr><td>English restoration</td><td class="mono">fcce66a9</td></tr>
+<tr><td>Japanese restoration</td><td class="mono">6ea1e39f</td></tr>
 </table>
 <p><code>sz3j.04c</code> (512 KB, original CRC32 <code>fcb31228</code>) differs per build:</p>
 <table>
 <tr><th>Build</th><th>Patched CRC32</th></tr>
-<tr><td>English restoration</td><td class="mono">9e919e7c</td></tr>
-<tr><td>Japanese restoration</td><td class="mono">44c06332</td></tr>
+<tr><td>English restoration</td><td class="mono">3250ebaa</td></tr>
+<tr><td>Japanese restoration</td><td class="mono">e116377f</td></tr>
 </table></details>
 <h3>Darksoft CPS-2</h3>
 <p>The kit can build Darksoft CPS-2 flash files. Build them with <code>--platform darksoft --out-dir out</code>, then copy the selected game folder from <code>out/darksoft/games/</code> to the card's <code>games/</code> folder. Keep its flash files, key and NAME together. Follow the kit readme for build choices.</p>
 <h2 id="history">Release history</h2>
+<h3>rc10 (2026-12-29)</h3><ul>
+<li>In Survival, your next opponent’s life bar now starts full instead of as short as yours.</li>
+<li>Survival’s stage count now uses matching lettering for the number and its ending, as in 2nd and 3rd, lined up with the score.</li>
+</ul>
 <h3>rc9 (2026-12-27)</h3><ul>
 <li>The English edition now shows the correct place numbers throughout Survival, including 21st, 22nd and 23rd.</li>
 <li>Custom Combo finishes now use the English banner, and Japanese location-test text no longer appears in the English edition.</li>
