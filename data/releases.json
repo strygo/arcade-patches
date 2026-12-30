@@ -118,14 +118,14 @@
       "current": "rc2",
       "versions": {
         "rc2": {
-          "current_revision": 4,
+          "current_revision": 5,
           "date": "2026-12-29",
           "files": {
             "kit": {
-              "archive": "archive/0f6bafccc7ad78f786d8ab1ec29e7713d03fdcfd1233253415435e1ab3834534/cybots-ex-rc2-kit.zip",
+              "archive": "archive/13fca7767f50e18383dc3b28c3d32fa66ef179649f6e45c7a38795f4ef12f71d/cybots-ex-rc2-kit.zip",
               "name": "cybots-ex-rc2-kit.zip",
-              "sha256": "0f6bafccc7ad78f786d8ab1ec29e7713d03fdcfd1233253415435e1ab3834534",
-              "size": 81679015
+              "sha256": "13fca7767f50e18383dc3b28c3d32fa66ef179649f6e45c7a38795f4ef12f71d",
+              "size": 81679030
             }
           },
           "game_contract_sha256": "e072b6b5332495ac3d8370d4b3835a02b384f15a06bed13fc5c6fe7ee589a5c0",
@@ -149,6 +149,11 @@
               "date": "2026-12-29",
               "reason": "tooling update",
               "revision": 4
+            },
+            {
+              "date": "2026-12-29",
+              "reason": "tooling update",
+              "revision": 5
             }
           ],
           "revisions": {
@@ -198,6 +203,19 @@
                   "name": "cybots-ex-rc2-kit.zip",
                   "sha256": "0f6bafccc7ad78f786d8ab1ec29e7713d03fdcfd1233253415435e1ab3834534",
                   "size": 81679015
+                }
+              },
+              "game_contract_sha256": "e072b6b5332495ac3d8370d4b3835a02b384f15a06bed13fc5c6fe7ee589a5c0",
+              "kind": "kit"
+            },
+            "5": {
+              "date": "2026-12-29",
+              "files": {
+                "kit": {
+                  "archive": "archive/13fca7767f50e18383dc3b28c3d32fa66ef179649f6e45c7a38795f4ef12f71d/cybots-ex-rc2-kit.zip",
+                  "name": "cybots-ex-rc2-kit.zip",
+                  "sha256": "13fca7767f50e18383dc3b28c3d32fa66ef179649f6e45c7a38795f4ef12f71d",
+                  "size": 81679030
                 }
               },
               "game_contract_sha256": "e072b6b5332495ac3d8370d4b3835a02b384f15a06bed13fc5c6fe7ee589a5c0",
