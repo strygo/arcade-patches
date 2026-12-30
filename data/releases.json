@@ -4087,14 +4087,14 @@
       "current": "rc10",
       "versions": {
         "rc10": {
-          "current_revision": 3,
-          "date": "2026-12-29",
+          "current_revision": 4,
+          "date": "2026-12-30",
           "files": {
             "kit": {
-              "archive": "archive/899f56b279536f4f4d87c24ea267dc0f88fde2a5448fb2db20200b95b9acade9/usf2-backport-rc10-kit.zip",
+              "archive": "archive/0463c585669fcf8deab0cde53318ad042c0fa6faf13c7abf586f79a10cd710e7/usf2-backport-rc10-kit.zip",
               "name": "usf2-backport-rc10-kit.zip",
-              "sha256": "899f56b279536f4f4d87c24ea267dc0f88fde2a5448fb2db20200b95b9acade9",
-              "size": 26099241
+              "sha256": "0463c585669fcf8deab0cde53318ad042c0fa6faf13c7abf586f79a10cd710e7",
+              "size": 26105120
             }
           },
           "game_contract_sha256": "301ebbf0bd090869a362abdae25c21219b160e869bbb689d0a6612a95fb2a4b6",
@@ -4113,6 +4113,11 @@
               "date": "2026-12-29",
               "reason": "tooling update",
               "revision": 3
+            },
+            {
+              "date": "2026-12-30",
+              "reason": "tooling update",
+              "revision": 4
             }
           ],
           "revisions": {
@@ -4149,6 +4154,19 @@
                   "name": "usf2-backport-rc10-kit.zip",
                   "sha256": "899f56b279536f4f4d87c24ea267dc0f88fde2a5448fb2db20200b95b9acade9",
                   "size": 26099241
+                }
+              },
+              "game_contract_sha256": "301ebbf0bd090869a362abdae25c21219b160e869bbb689d0a6612a95fb2a4b6",
+              "kind": "kit"
+            },
+            "4": {
+              "date": "2026-12-30",
+              "files": {
+                "kit": {
+                  "archive": "archive/0463c585669fcf8deab0cde53318ad042c0fa6faf13c7abf586f79a10cd710e7/usf2-backport-rc10-kit.zip",
+                  "name": "usf2-backport-rc10-kit.zip",
+                  "sha256": "0463c585669fcf8deab0cde53318ad042c0fa6faf13c7abf586f79a10cd710e7",
+                  "size": 26105120
                 }
               },
               "game_contract_sha256": "301ebbf0bd090869a362abdae25c21219b160e869bbb689d0a6612a95fb2a4b6",
