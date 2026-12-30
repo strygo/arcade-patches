@@ -215,6 +215,11 @@
       "size": 4713435,
       "url": "https://arcadepatches.com/downloads/archive/28c7da45094bd22fbcd5eeb84cef5eb98e2ab142bd49abe7f0e7b679fe1d35a8/vsav-arrange-rc8-kit.zip"
     },
+    "vsav-ex-kit": {
+      "sha256": "8ae5bbf2da7f59123ddbc937a3a8dfb231446dace9d2d6229233a3db22867364",
+      "size": 3239662,
+      "url": "https://arcadepatches.com/downloads/archive/8ae5bbf2da7f59123ddbc937a3a8dfb231446dace9d2d6229233a3db22867364/vsav-ex-rc1-kit.zip"
+    },
     "vsav-restoration-kit": {
       "sha256": "46c6c44eb7a8ac978d0be45e4cc77ccee3e004e0f836aea9cb1f8a03426d104d",
       "size": 243103,
@@ -503,7 +508,7 @@
       "url": "https://arcadepatches.com/downloads/archive/713bc1e4629b5ccfbe27ad9ab220f02d2af4af2dd455014371df6b528896b27c/xmvsf-restoration-rc1-ips.zip"
     }
   },
-  "generation": 538,
+  "generation": 539,
   "launcher": {
     "implementation": {
       "minimum_bootstrap": "0.2.0",
@@ -675,6 +680,10 @@
     "vsav-arrange": {
       "current": "vsav-arrange-rc8-r3",
       "title": "Vampire Savior Arrange"
+    },
+    "vsav-ex": {
+      "current": "vsav-ex-rc1-r1",
+      "title": "Vampire Savior EX"
     },
     "vsav-restoration": {
       "current": "vsav-restoration-rc3-r5",
@@ -1135,6 +1144,17 @@
       "kit": "vsav-arrange-kit",
       "kit_revision": 3
     },
+    "vsav-ex-rc1-r1": {
+      "definition": {
+        "kind": "native-kit-v1",
+        "sha256": "7587e7a059698833a340ce80e0eefc16f0446db5b2f9f7de889be27f564149d7",
+        "size": 141688,
+        "url": "https://arcadepatches.com/catalog/v1/definitions/7587e7a059698833a340ce80e0eefc16f0446db5b2f9f7de889be27f564149d7.json"
+      },
+      "game_version": "rc1",
+      "kit": "vsav-ex-kit",
+      "kit_revision": 1
+    },
     "vsav-restoration-rc3-r5": {
       "definition": {
         "kind": "native-kit-v1",
@@ -1215,7 +1235,7 @@
   },
   "schema": 2,
   "signature": {
-    "ed25519": "d6a69197e3415f8f0912e8f478289b0337bbef25c3932ae464ec6ad5b9a03ad9f527d40b4d5e73fec58cd8b5340ffb718cbc042a30b323adf4840603d9128b08",
+    "ed25519": "d65ac9e00e1df24e406faab9528620d3a410eb4cf5c216a02f387a02ed6d629d003c87818dfd7a567de60eae5275f013630a4eb99eed3a6bf8738aed82742200",
     "key": "7ecee7f5598ddd41"
   },
   "source_helpers": {
