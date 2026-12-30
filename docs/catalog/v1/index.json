@@ -125,6 +125,11 @@
       "size": 16058613,
       "url": "https://arcadepatches.com/downloads/archive/14b8adc281d1c6ece7c499cb2c100c7057225168aa04d6dd5344a413de0e7d7b/sfa3-double-upper-cps2-rc6-kit.zip"
     },
+    "sfa3-ex-kit": {
+      "sha256": "8533cd5bd6e047c00882f5fd6df04e7c6ef1af6aff4d738eff1d997d7c1061a7",
+      "size": 16237388,
+      "url": "https://arcadepatches.com/downloads/archive/8533cd5bd6e047c00882f5fd6df04e7c6ef1af6aff4d738eff1d997d7c1061a7/sfa3-ex-rc1-kit.zip"
+    },
     "sfa3-restoration-kit": {
       "sha256": "92fa59e363d83fdcd3c90a96809d9404d30e7fff0bc8ae79a8fcf8fb90bbe0aa",
       "size": 714010,
@@ -508,7 +513,7 @@
       "url": "https://arcadepatches.com/downloads/archive/713bc1e4629b5ccfbe27ad9ab220f02d2af4af2dd455014371df6b528896b27c/xmvsf-restoration-rc1-ips.zip"
     }
   },
-  "generation": 539,
+  "generation": 540,
   "launcher": {
     "implementation": {
       "minimum_bootstrap": "0.2.0",
@@ -624,6 +629,10 @@
     "sfa3-double-upper-cps2": {
       "current": "sfa3-double-upper-cps2-rc6-r1",
       "title": "Street Fighter Alpha 3 MAX (CPS-2)"
+    },
+    "sfa3-ex": {
+      "current": "sfa3-ex-rc1-r1",
+      "title": "Street Fighter Alpha 3 EX"
     },
     "sfa3-restoration": {
       "current": "sfa3-restoration-rc10-r1",
@@ -990,6 +999,17 @@
       "kit": "sfa3-double-upper-cps2-kit",
       "kit_revision": 1
     },
+    "sfa3-ex-rc1-r1": {
+      "definition": {
+        "kind": "native-kit-v1",
+        "sha256": "be3b41d8a155d25197af5262eb2de4cdfc8543c5076d372287b2fa3c06435506",
+        "size": 130544,
+        "url": "https://arcadepatches.com/catalog/v1/definitions/be3b41d8a155d25197af5262eb2de4cdfc8543c5076d372287b2fa3c06435506.json"
+      },
+      "game_version": "rc1",
+      "kit": "sfa3-ex-kit",
+      "kit_revision": 1
+    },
     "sfa3-restoration-rc10-r1": {
       "definition": {
         "kind": "native-kit-v1",
@@ -1235,7 +1255,7 @@
   },
   "schema": 2,
   "signature": {
-    "ed25519": "d65ac9e00e1df24e406faab9528620d3a410eb4cf5c216a02f387a02ed6d629d003c87818dfd7a567de60eae5275f013630a4eb99eed3a6bf8738aed82742200",
+    "ed25519": "8cc04a21b94d4eb44518b82cb4de781c1805eb9def37c2bb9337d22b5fcaddf01b9e0b2336717e6b57c44cc34de38cf98b6c344e72318e8936ea2ee11cd3790e",
     "key": "7ecee7f5598ddd41"
   },
   "source_helpers": {

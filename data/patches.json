@@ -6037,6 +6037,70 @@
     {
       "artifact": null,
       "changes": [
+        "Console mode from the title screen: Arcade, Versus, Survival, Dramatic Battle, Final Battle, Training and Options, with no coins and nothing to unlock.",
+        "Versus against a friend or the computer, with a choice of starting life, speed and stage. It keeps each side\u2019s record, shows a page of results and goes straight back to player select for a rematch.",
+        "Training without a time limit: set the opponent\u2019s action, guard and gauges, and see attack and combo data as you fight.",
+        "Pause during player select and fights, with Continue and Quit.",
+        "Options for difficulty, time limit, turbo speed, damage and sound, saved for next time.",
+        "M. Bison\u2019s far standing Hard Kick hits every standing fighter. In the arcade game it passes over about half of them.",
+        "Includes everything in Street Fighter Alpha 3 MAX (CPS-2), with Eagle, Maki, Yun and Ingrid.",
+        "An ARCADE setting in the service menu brings back coins and the arcade game\u2019s own menus.",
+        "USA (English) and Japan versions."
+      ],
+      "date": "2026-12-29",
+      "description": [
+        "Street Fighter Alpha 3 EX brings the features of the home versions to the arcade game. It adds a Console mode with Arcade, Versus, Survival, Dramatic Battle, Final Battle, Training and Options to Street Fighter Alpha 3 MAX (CPS-2).",
+        "Every mode is on the title screen from the start. Fight a friend or the computer in Versus, practice in Training, or go straight to your fighter\u2019s last battle in Final Battle.",
+        "On MiSTer the game starts in Console. In an emulator, open the service menu, then EX, and set GAME MODE to CONSOLE.",
+        "The USA version is in English. The Japan version, Street Fighter Zero 3 EX, keeps the Japanese text and names. World Tour is not included.",
+        "On MiSTer, it requires the included CPS+ core and 128 MB SDRAM. Computer play requires an HBMAME or FBNeo build that includes the Alpha 3 EX sets. This is a release candidate."
+      ],
+      "game": "Street Fighter Alpha 3",
+      "hardware": "Capcom CPS-2 with the CPS+ core",
+      "mister_hbmame": true,
+      "mra": {
+        "category": "Fighting",
+        "catver": "Fighter / Versus",
+        "filename": "Street Fighter Alpha 3 EX (USA).mra",
+        "mraauthor": "jotego,strygo",
+        "name": "Street Fighter Alpha 3 EX (USA)",
+        "platform": "CPS-2",
+        "region": "USA",
+        "setname": "sfa3ex",
+        "zip_dir": "_Arcade/_Arcade Patches/_Enhanced Versions"
+      },
+      "related": [
+        {
+          "label": "Street Fighter Alpha 3 MAX (CPS-2)",
+          "note": "The game this edition builds on",
+          "url": "../sfa3-double-upper-cps2/"
+        }
+      ],
+      "release_history": [
+        {
+          "date": "2026-12-29",
+          "items": [
+            "First release candidate: Street Fighter Alpha 3 MAX with Console mode, Versus, Survival, Dramatic Battle, Final Battle, Training and Options, in USA and Japan versions."
+          ],
+          "version": "rc1"
+        }
+      ],
+      "requirements": {
+        "text": "Reconstruction requires your own Alpha 3 / Zero 3 arcade ROMs, the Zero 3 Upper NAOMI GD-ROM and PIC, and two disc images for each version you build: Alpha Anthology (PS2) and Alpha 3 MAX (PSP) for the USA version, or Zero: Fighter\u2019s Generation (PS2) and Zero 3 Double Upper (PSP) for the Japan version. MiSTer play requires the CPS+ core and 128 MB SDRAM."
+      },
+      "section": "enhanced",
+      "set": "sfa3ex / sfz3exj",
+      "slug": "sfa3-ex",
+      "sort_title": "Street Fighter Alpha 3 EX",
+      "status": "release-candidate",
+      "subtitle": "Enhanced version",
+      "summary": "Street Fighter Alpha 3 MAX with Console mode: Versus, Survival, Dramatic Battle, Final Battle, Training and Options from the title screen. USA and Japan versions.",
+      "title": "Street Fighter Alpha 3 EX",
+      "version": "rc1"
+    },
+    {
+      "artifact": null,
+      "changes": [
         "Eagle, Maki, Yun and Ingrid join the playable roster, with their own moves, win quotes, story scenes and arcade endings",
         "Includes everything in Street Fighter Alpha 3 Upper (CPS-2)",
         "Optional Mode Select for Normal, Mazi, Saikyo and Classic",
