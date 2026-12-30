@@ -6847,6 +6847,90 @@
       "version": "rc1"
     },
     {
+      "artifact": {
+        "parents": [
+          "sgemf"
+        ]
+      },
+      "changes": [
+        "All 144 rival win quotes in English: every fighter has a line for each of the twelve opponents. The USA version never showed them.",
+        "The story, the general win quotes and the Continue tips follow the Japanese script. Lines Capcom's English already got right are kept.",
+        "Dialogue in natural letter spacing, with lines that break at sensible places.",
+        "The Japanese game's difficulty, timer and one-coin credits, with the USA names, title, voices and menus.",
+        "The Japanese version's hidden credits song: hold Special as the credits start.",
+        "Five on-screen messages about joining a game, which existed only in Japanese."
+      ],
+      "date": "2026-12-29",
+      "description": [
+        "In Japan, Pocket Fighter gives every fighter a win quote for each opponent. The USA version, Super Gem Fighter Mini Mix, dropped all 144 of them and strayed from the Japanese story along the way.",
+        "This restoration puts the quotes into English and brings the whole script closer to the Japanese. Hsien-Ko asks Chun-Li if the police ever hire part-timers, and Eliza mistakes \"misunderstanding\" for another woman's name.",
+        "Names, title art, voices and menus are the USA version's, so Lei-Lei, Tabasa and Gouki are Hsien-Ko, Tessa and Akuma. The fighting, difficulty and coin settings are the Japanese arcade game's.",
+        "It runs on Darksoft CPS-2 hardware, on MiSTer, and in MAME. HBMAME and FBNeo outputs use the same game data.",
+        "This is a release candidate."
+      ],
+      "feedback": true,
+      "game": "Pocket Fighter (Japan 970904)",
+      "hardware": "Capcom CPS-2",
+      "hbmame": {
+        "complete": true,
+        "renames": {
+          "pcf.01": "pcf.01",
+          "pcf.02": "pcf.02",
+          "pcf.04": "pcfre.04",
+          "pcf.05": "pcf.05",
+          "pcf.06": "pcf.06",
+          "pcf.07": "pcfre.07",
+          "pcf.11m": "pcf.11m",
+          "pcf.12m": "pcf.12m",
+          "pcf.13m": "pcfre.13m",
+          "pcf.14m": "pcf.14m",
+          "pcf.15m": "pcfre.15m",
+          "pcf.16m": "pcf.16m",
+          "pcf.17m": "pcfre.17m",
+          "pcf.18m": "pcf.18m",
+          "pcf.19m": "pcfre.19m",
+          "pcf.20m": "pcf.20m",
+          "pcfj.03": "pcfre.03",
+          "pfghtj.key": "pfghtj.key"
+        },
+        "setname": "sgemfre"
+      },
+      "mra": {
+        "category": "Fighting",
+        "catver": "Fighter / Versus",
+        "filename": "Super Gem Fighter Mini Mix (USA) [Restoration].mra",
+        "mraauthor": "jotego,strygo",
+        "name": "Super Gem Fighter Mini Mix (USA) [Restoration]",
+        "platform": "CPS-2",
+        "region": "USA",
+        "setname": "sgemfre",
+        "zip_dir": "_Arcade/_Arcade Patches/_Restorations"
+      },
+      "notes": [
+        "Supply your own canonical Pocket Fighter Japan 970904 arcade ROMs (pfghtj and its sgemf parent) and QSound firmware. No console disc is needed.",
+        "The versus ranking still shortens Hsien-Ko and Tessa to LEI and TBS, as every arcade version does."
+      ],
+      "patch_kind": "English restoration patch",
+      "patch_noun": "restoration",
+      "release_history": [
+        {
+          "date": "2026-12-29",
+          "items": [
+            "First release candidate: the Japanese arcade game in English, with its rival win quotes, story and tips."
+          ],
+          "version": "rc1"
+        }
+      ],
+      "section": "restorations",
+      "set": "pfghtj",
+      "slug": "sgemf-restoration",
+      "status": "release-candidate",
+      "subtitle": "English restoration",
+      "summary": "The Japanese arcade game in English, with all 144 rival win quotes and a story that follows the Japanese script.",
+      "title": "Super Gem Fighter Mini Mix",
+      "version": "rc1"
+    },
+    {
       "artifact": null,
       "changes": [
         "The definitive Cyberbots: the arcade game with everything the Saturn and PlayStation versions added, in USA (English) and Japan versions.",

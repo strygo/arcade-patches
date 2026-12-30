@@ -145,6 +145,11 @@
       "size": 170313,
       "url": "https://arcadepatches.com/downloads/archive/0ab65a870c3b271583e2c35db9241304927fddaf60e66be9a58ed456418aca31/sfz3ugd-multiregion-1.0-chd.zip"
     },
+    "sgemf-restoration-kit": {
+      "sha256": "c01aab9bcb422e98b588bb3944095f39a36ab0d613b9a7a04edaa5bd673652a5",
+      "size": 246058,
+      "url": "https://arcadepatches.com/downloads/archive/c01aab9bcb422e98b588bb3944095f39a36ab0d613b9a7a04edaa5bd673652a5/sgemf-restoration-rc1-ips.zip"
+    },
     "source-sevenzip-linux-arm64": {
       "sha256": "6f67134d30695c61129839833c87e173d03e133e5b986e780e346578eb67fad3",
       "size": 1196603,
@@ -498,7 +503,7 @@
       "url": "https://arcadepatches.com/downloads/archive/713bc1e4629b5ccfbe27ad9ab220f02d2af4af2dd455014371df6b528896b27c/xmvsf-restoration-rc1-ips.zip"
     }
   },
-  "generation": 534,
+  "generation": 535,
   "launcher": {
     "implementation": {
       "minimum_bootstrap": "0.2.0",
@@ -630,6 +635,10 @@
     "sfz3ugd-multiregion": {
       "current": "sfz3ugd-multiregion-1-0-r10",
       "title": "Street Fighter Alpha 3 Upper"
+    },
+    "sgemf-restoration": {
+      "current": "sgemf-restoration-rc1-r1",
+      "title": "Super Gem Fighter Mini Mix \u00b7 English restoration"
     },
     "ssf2-ex": {
       "current": "ssf2-ex-rc17-r4",
@@ -1016,6 +1025,17 @@
       "kit": "sfz3ugd-multiregion-kit",
       "kit_revision": 10
     },
+    "sgemf-restoration-rc1-r1": {
+      "definition": {
+        "kind": "native-kit-v1",
+        "sha256": "1df934526b2cca0cd960124d8b21f60e8a722765c1d16a0bca3a9ed8db2788c8",
+        "size": 34507,
+        "url": "https://arcadepatches.com/catalog/v1/definitions/1df934526b2cca0cd960124d8b21f60e8a722765c1d16a0bca3a9ed8db2788c8.json"
+      },
+      "game_version": "rc1",
+      "kit": "sgemf-restoration-kit",
+      "kit_revision": 1
+    },
     "ssf2-ex-rc17-r4": {
       "definition": {
         "kind": "native-kit-v1",
@@ -1195,7 +1215,7 @@
   },
   "schema": 2,
   "signature": {
-    "ed25519": "35ca287550c3fb46460385c3171fd2751e788915d8d54556ef44f9f73cee20f133ee48bcc705ae38f8384128a73150eb99b2dd8319aa3e5323cbec2813d10202",
+    "ed25519": "35244787872784438fb2f47222410efd068c057b02f97bcecbebb9cc05e825bd0d731c76fbe8e34449b922b123afb34fdea3c74f7a15c83a06135835e0f63d06",
     "key": "7ecee7f5598ddd41"
   },
   "source_helpers": {

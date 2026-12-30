@@ -1,0 +1,904 @@
+{
+  "api": 1,
+  "game_version": "rc1",
+  "kit_revision": 1,
+  "manifest_sha256": "5d4c5e1cac827733a6adc954de710912a8ccc38152a5a1ad7465912eabfd35dd",
+  "native_outputs": {
+    "darksoft/games/sgemf-restoration/NAME": {
+      "sha256": "1b2006de055dab9ef6073b3f0018528012f558367fb024c680bf5d5ef726d6f4"
+    },
+    "darksoft/games/sgemf-restoration/flash.01": {
+      "sha256": "890955c1073e0b8304fc5f186d36c97342cb0f3fdd4b6c4c62aedbd5d5bd1505"
+    },
+    "darksoft/games/sgemf-restoration/flash.02": {
+      "sha256": "97f6f0e2dee913e70443b82e7d8347386098727ec581e0a2dcde2372b2d162be"
+    },
+    "darksoft/games/sgemf-restoration/flash.03": {
+      "sha256": "6abbe474c3e16b8eccac8168943a6f5a1a76dfa7cd72ba84faaccdd8e391d324"
+    },
+    "darksoft/games/sgemf-restoration/flash.04": {
+      "sha256": "bc6f8e87fdebea0a445adb42323fef0cad26f0575199a8a8c1d2c5228a35310d"
+    },
+    "darksoft/games/sgemf-restoration/flash.05": {
+      "sha256": "a05f5debd9b5451aca5781643631e2831ed255e1ab7923743e2120260fb93afc"
+    },
+    "darksoft/games/sgemf-restoration/flash.06": {
+      "sha256": "e6ff2787b5b4a0334c04fd13c572eb44375651306b015d6a28f3a43a866350e0"
+    },
+    "darksoft/games/sgemf-restoration/flash.07": {
+      "sha256": "4b20ebf77b0874d93470ed1f0fc6d3bea306ef61b80bedee67b704e7543e9a34"
+    },
+    "darksoft/games/sgemf-restoration/flash.08": {
+      "sha256": "be3b7a10548cd2780dbea1e952486391e97920b6a72451b89b56fc41c386ee5b"
+    },
+    "darksoft/games/sgemf-restoration/flash.09": {
+      "sha256": "0a6cb7e1ab72325b741ab56b79efe11aa3a5b75d03d19260fc495af41da2dcf1"
+    },
+    "darksoft/games/sgemf-restoration/flash.10": {
+      "sha256": "98e5faceac8c23e49d8563e6ee3c9e0654959a4689d55be5165585a699985b25"
+    },
+    "darksoft/games/sgemf-restoration/flash.11": {
+      "sha256": "2198d7bc493cdad9e83a938f85b72aeb8e8ef47d685d06089ba73ac5ce284440"
+    },
+    "darksoft/games/sgemf-restoration/flash.12": {
+      "sha256": "588cf2ea5b8a5acc9cc8bb5f218484e7875df101c4cacef31820268f374aa326"
+    },
+    "darksoft/games/sgemf-restoration/key": {
+      "sha256": "be7f58ebf220405bfd5b4ac74ad91a01879fff8fd7367b8d1727c38a45b8131b"
+    },
+    "darksoft/receipts/sgemf-restoration.json": {
+      "sha256": "ea82bcb80830f632f11f7d46ca1f7f996393e17a975a703e11c0f2430238a393"
+    },
+    "fbneo/sgemfre.zip": {
+      "members": {
+        "pcf.01": "a4ce056202d4f3d7f63a67d9fb0ecc80af8e8c7010b7cd88154fc628f67a04d3",
+        "pcf.02": "bf3612c3e24179d9a063146a4893eb1fe86a9902a294470fcff1880e4ddf33a4",
+        "pcf.05": "aa3d9f33dd8d887602ec0edc3c138f8f44a153227988cad519cca2f6b035d0b5",
+        "pcf.06": "510fc4e3e758d7131a1d23e6d3c59d259454e7b34c290fc06dd66eed89f98b20",
+        "pcf.11m": "6abbe474c3e16b8eccac8168943a6f5a1a76dfa7cd72ba84faaccdd8e391d324",
+        "pcf.12m": "bc6f8e87fdebea0a445adb42323fef0cad26f0575199a8a8c1d2c5228a35310d",
+        "pcf.14m": "f1ff6ee71350576103efe39df8d389c119f0922299ebe8537fffbeb5b33a2625",
+        "pcf.16m": "ab61c9386bd0a9371c34155e18e006a187482386f32d788a6e81269a51d00862",
+        "pcf.18m": "8d2755870e3a5b076175671b4579dc5020b7c4ed84a6e28427dd05a39b4fc7da",
+        "pcf.20m": "e1a21ef190c51a6487913933c3893de881a73c9bc27ad8956bba88d274f24484",
+        "pcfre.03": "c891fd3633bfd580045b67199518c9228b5421e4c9d97ac18b27690e0f114693",
+        "pcfre.04": "7c778ae8800cdc8faae53edd27a705ff29bf6b6a224a979e749be4d318e74025",
+        "pcfre.07": "52554a5ae7a909a9e7ee1484b4c2793f0cd3b38585fe0b14f7e28bcd4fd34f3e",
+        "pcfre.13m": "a05f5debd9b5451aca5781643631e2831ed255e1ab7923743e2120260fb93afc",
+        "pcfre.15m": "4b20ebf77b0874d93470ed1f0fc6d3bea306ef61b80bedee67b704e7543e9a34",
+        "pcfre.17m": "0a6cb7e1ab72325b741ab56b79efe11aa3a5b75d03d19260fc495af41da2dcf1",
+        "pcfre.19m": "2198d7bc493cdad9e83a938f85b72aeb8e8ef47d685d06089ba73ac5ce284440",
+        "pfghtj.key": "be7f58ebf220405bfd5b4ac74ad91a01879fff8fd7367b8d1727c38a45b8131b"
+      }
+    },
+    "hbmame/sgemfre.zip": {
+      "members": {
+        "pcf.01": "a4ce056202d4f3d7f63a67d9fb0ecc80af8e8c7010b7cd88154fc628f67a04d3",
+        "pcf.02": "bf3612c3e24179d9a063146a4893eb1fe86a9902a294470fcff1880e4ddf33a4",
+        "pcf.05": "aa3d9f33dd8d887602ec0edc3c138f8f44a153227988cad519cca2f6b035d0b5",
+        "pcf.06": "510fc4e3e758d7131a1d23e6d3c59d259454e7b34c290fc06dd66eed89f98b20",
+        "pcf.11m": "6abbe474c3e16b8eccac8168943a6f5a1a76dfa7cd72ba84faaccdd8e391d324",
+        "pcf.12m": "bc6f8e87fdebea0a445adb42323fef0cad26f0575199a8a8c1d2c5228a35310d",
+        "pcf.14m": "f1ff6ee71350576103efe39df8d389c119f0922299ebe8537fffbeb5b33a2625",
+        "pcf.16m": "ab61c9386bd0a9371c34155e18e006a187482386f32d788a6e81269a51d00862",
+        "pcf.18m": "8d2755870e3a5b076175671b4579dc5020b7c4ed84a6e28427dd05a39b4fc7da",
+        "pcf.20m": "e1a21ef190c51a6487913933c3893de881a73c9bc27ad8956bba88d274f24484",
+        "pcfre.03": "c891fd3633bfd580045b67199518c9228b5421e4c9d97ac18b27690e0f114693",
+        "pcfre.04": "7c778ae8800cdc8faae53edd27a705ff29bf6b6a224a979e749be4d318e74025",
+        "pcfre.07": "52554a5ae7a909a9e7ee1484b4c2793f0cd3b38585fe0b14f7e28bcd4fd34f3e",
+        "pcfre.13m": "a05f5debd9b5451aca5781643631e2831ed255e1ab7923743e2120260fb93afc",
+        "pcfre.15m": "4b20ebf77b0874d93470ed1f0fc6d3bea306ef61b80bedee67b704e7543e9a34",
+        "pcfre.17m": "0a6cb7e1ab72325b741ab56b79efe11aa3a5b75d03d19260fc495af41da2dcf1",
+        "pcfre.19m": "2198d7bc493cdad9e83a938f85b72aeb8e8ef47d685d06089ba73ac5ce284440",
+        "pfghtj.key": "be7f58ebf220405bfd5b4ac74ad91a01879fff8fd7367b8d1727c38a45b8131b"
+      }
+    },
+    "mame/pfghtj.zip": {
+      "members": {
+        "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+        "pcf.01": "a4ce056202d4f3d7f63a67d9fb0ecc80af8e8c7010b7cd88154fc628f67a04d3",
+        "pcf.02": "bf3612c3e24179d9a063146a4893eb1fe86a9902a294470fcff1880e4ddf33a4",
+        "pcf.04": "7c778ae8800cdc8faae53edd27a705ff29bf6b6a224a979e749be4d318e74025",
+        "pcf.05": "aa3d9f33dd8d887602ec0edc3c138f8f44a153227988cad519cca2f6b035d0b5",
+        "pcf.06": "510fc4e3e758d7131a1d23e6d3c59d259454e7b34c290fc06dd66eed89f98b20",
+        "pcf.07": "52554a5ae7a909a9e7ee1484b4c2793f0cd3b38585fe0b14f7e28bcd4fd34f3e",
+        "pcf.11m": "6abbe474c3e16b8eccac8168943a6f5a1a76dfa7cd72ba84faaccdd8e391d324",
+        "pcf.12m": "bc6f8e87fdebea0a445adb42323fef0cad26f0575199a8a8c1d2c5228a35310d",
+        "pcf.13m": "a05f5debd9b5451aca5781643631e2831ed255e1ab7923743e2120260fb93afc",
+        "pcf.14m": "f1ff6ee71350576103efe39df8d389c119f0922299ebe8537fffbeb5b33a2625",
+        "pcf.15m": "4b20ebf77b0874d93470ed1f0fc6d3bea306ef61b80bedee67b704e7543e9a34",
+        "pcf.16m": "ab61c9386bd0a9371c34155e18e006a187482386f32d788a6e81269a51d00862",
+        "pcf.17m": "0a6cb7e1ab72325b741ab56b79efe11aa3a5b75d03d19260fc495af41da2dcf1",
+        "pcf.18m": "8d2755870e3a5b076175671b4579dc5020b7c4ed84a6e28427dd05a39b4fc7da",
+        "pcf.19m": "2198d7bc493cdad9e83a938f85b72aeb8e8ef47d685d06089ba73ac5ce284440",
+        "pcf.20m": "e1a21ef190c51a6487913933c3893de881a73c9bc27ad8956bba88d274f24484",
+        "pcfj.03": "c891fd3633bfd580045b67199518c9228b5421e4c9d97ac18b27690e0f114693",
+        "pfghtj.key": "be7f58ebf220405bfd5b4ac74ad91a01879fff8fd7367b8d1727c38a45b8131b"
+      }
+    },
+    "mister/_Arcade/_Arcade Patches/_Restorations/Super Gem Fighter Mini Mix (USA) [Restoration].mra": {
+      "sha256": "f5e2b71635598983a1a66b1d9dd77b3b2df6355dc9cbfeb505a1b2275ffcd38a"
+    }
+  },
+  "prerequisites": {
+    "source-35c5c91b88858fafe61e": {
+      "action": "Add the canonical pfghtj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "22d72ab9",
+          "sha256": "35c5c91b88858fafe61ebbec31bcf05ba178eaba7c9afd86c6884bb2ae33ca44",
+          "size": 4194304
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "pcf.13m",
+        "pfghtj",
+        "pfghtj.zip",
+        "pfghtj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "pcf.13m"
+    },
+    "source-510fc4e3e758d7131a1d": {
+      "action": "Add the canonical pfghtj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "ea6f13ea",
+          "sha256": "510fc4e3e758d7131a1d23e6d3c59d259454e7b34c290fc06dd66eed89f98b20",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "pcf.06",
+        "pfghtj",
+        "pfghtj.zip",
+        "pfghtj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "pcf.06"
+    },
+    "source-524a25bcd153be24594d": {
+      "action": "Add the canonical pfghtj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "d6cf5ef5",
+          "sha256": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+          "size": 24576
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "device",
+      "search_names": [
+        "dl-1425.bin",
+        "pfghtj",
+        "pfghtj.zip",
+        "pfghtj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "dl-1425.bin"
+    },
+    "source-6abbe474c3e16b8eccac": {
+      "action": "Add the canonical pfghtj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "a5dea005",
+          "sha256": "6abbe474c3e16b8eccac8168943a6f5a1a76dfa7cd72ba84faaccdd8e391d324",
+          "size": 4194304
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "pcf.11m",
+        "pfghtj",
+        "pfghtj.zip",
+        "pfghtj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "pcf.11m"
+    },
+    "source-75646182c139e4dc911c": {
+      "action": "Add the canonical pfghtj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "5ac6d5ea",
+          "sha256": "75646182c139e4dc911c2fb9b16974a13e1c34886535dc7961986fb9e47100f6",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "pcf.07",
+        "pfghtj",
+        "pfghtj.zip",
+        "pfghtj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "pcf.07"
+    },
+    "source-7602f771e92cf9ee0828": {
+      "action": "Add the canonical pfghtj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "16a4813c",
+          "sha256": "7602f771e92cf9ee08289488b9c7c0af71a33b3c63b499900ab492886911fef9",
+          "size": 4194304
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "pcf.15m",
+        "pfghtj",
+        "pfghtj.zip",
+        "pfghtj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "pcf.15m"
+    },
+    "source-809628236a366161d1e6": {
+      "action": "Add the canonical pfghtj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "1097e035",
+          "sha256": "809628236a366161d1e6665c10683cffa69b71b970242e694abdaa7882e9a64e",
+          "size": 4194304
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "pcf.17m",
+        "pfghtj",
+        "pfghtj.zip",
+        "pfghtj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "pcf.17m"
+    },
+    "source-8c6818f2334c89b1a171": {
+      "action": "Add the canonical pfghtj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "d362d874",
+          "sha256": "8c6818f2334c89b1a171db0d52cd6ec6a3ee6960319bb21456c370280df2c47e",
+          "size": 4194304
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "pcf.19m",
+        "pfghtj",
+        "pfghtj.zip",
+        "pfghtj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "pcf.19m"
+    },
+    "source-8d2755870e3a5b076175": {
+      "action": "Add the canonical pfghtj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "756c3754",
+          "sha256": "8d2755870e3a5b076175671b4579dc5020b7c4ed84a6e28427dd05a39b4fc7da",
+          "size": 1048576
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "pcf.18m",
+        "pfghtj",
+        "pfghtj.zip",
+        "pfghtj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "pcf.18m"
+    },
+    "source-a4ce056202d4f3d7f63a": {
+      "action": "Add the canonical pfghtj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "254e5f33",
+          "sha256": "a4ce056202d4f3d7f63a67d9fb0ecc80af8e8c7010b7cd88154fc628f67a04d3",
+          "size": 131072
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "pcf.01",
+        "pfghtj",
+        "pfghtj.zip",
+        "pfghtj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "pcf.01"
+    },
+    "source-a891e1cbacfd8bafe0e1": {
+      "action": "Add the canonical pfghtj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "681da43e",
+          "sha256": "a891e1cbacfd8bafe0e113ddcd1ec14f3b127c8c28866e2aefdd8fa394b67cd4",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "pcfj.03",
+        "pfghtj",
+        "pfghtj.zip",
+        "pfghtj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "pcfj.03"
+    },
+    "source-aa3d9f33dd8d887602ec": {
+      "action": "Add the canonical pfghtj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "215655f6",
+          "sha256": "aa3d9f33dd8d887602ec0edc3c138f8f44a153227988cad519cca2f6b035d0b5",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "pcf.05",
+        "pfghtj",
+        "pfghtj.zip",
+        "pfghtj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "pcf.05"
+    },
+    "source-ab61c9386bd0a9371c34": {
+      "action": "Add the canonical pfghtj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "76f91084",
+          "sha256": "ab61c9386bd0a9371c34155e18e006a187482386f32d788a6e81269a51d00862",
+          "size": 1048576
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "pcf.16m",
+        "pfghtj",
+        "pfghtj.zip",
+        "pfghtj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "pcf.16m"
+    },
+    "source-bc6f8e87fdebea0a445a": {
+      "action": "Add the canonical pfghtj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "4ce235fe",
+          "sha256": "bc6f8e87fdebea0a445adb42323fef0cad26f0575199a8a8c1d2c5228a35310d",
+          "size": 4194304
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "pcf.12m",
+        "pfghtj",
+        "pfghtj.zip",
+        "pfghtj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "pcf.12m"
+    },
+    "source-be7f58ebf220405bfd5b": {
+      "action": "Add the canonical pfghtj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "62297638",
+          "sha256": "be7f58ebf220405bfd5b4ac74ad91a01879fff8fd7367b8d1727c38a45b8131b",
+          "size": 20
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "pfghtj.key",
+        "pfghtj",
+        "pfghtj.zip",
+        "pfghtj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "pfghtj.key"
+    },
+    "source-bf3612c3e24179d9a063": {
+      "action": "Add the canonical pfghtj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "6902f4f9",
+          "sha256": "bf3612c3e24179d9a063146a4893eb1fe86a9902a294470fcff1880e4ddf33a4",
+          "size": 131072
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "pcf.02",
+        "pfghtj",
+        "pfghtj.zip",
+        "pfghtj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "pcf.02"
+    },
+    "source-e1a21ef190c51a648791": {
+      "action": "Add the canonical pfghtj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "9ec9277d",
+          "sha256": "e1a21ef190c51a6487913933c3893de881a73c9bc27ad8956bba88d274f24484",
+          "size": 1048576
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "pcf.20m",
+        "pfghtj",
+        "pfghtj.zip",
+        "pfghtj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "pcf.20m"
+    },
+    "source-f1ff6ee71350576103ef": {
+      "action": "Add the canonical pfghtj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "0383897c",
+          "sha256": "f1ff6ee71350576103efe39df8d389c119f0922299ebe8537fffbeb5b33a2625",
+          "size": 1048576
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "pcf.14m",
+        "pfghtj",
+        "pfghtj.zip",
+        "pfghtj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "pcf.14m"
+    },
+    "source-fa306c322f7551402238": {
+      "action": "Add the canonical pfghtj arcade set and QSound firmware to a media folder.",
+      "alternatives": [
+        {
+          "crc32": "f4314c96",
+          "sha256": "fa306c322f7551402238e2bca9f061a2e510134bf712524a338541ada36de12c",
+          "size": 524288
+        }
+      ],
+      "formats": [
+        "loose file",
+        "ZIP member",
+        "7z member"
+      ],
+      "kind": "rom",
+      "search_names": [
+        "pcf.04",
+        "pfghtj",
+        "pfghtj.zip",
+        "pfghtj.7z",
+        "qsound.zip",
+        "qsound_hle.zip"
+      ],
+      "title": "pcf.04"
+    }
+  },
+  "project": "sgemf-restoration",
+  "targets": {
+    "default-darksoft": {
+      "destination_requirements": "Use the Darksoft hardware and layout described in this kit's readme.",
+      "inputs": [
+        "source-35c5c91b88858fafe61e",
+        "source-510fc4e3e758d7131a1d",
+        "source-6abbe474c3e16b8eccac",
+        "source-75646182c139e4dc911c",
+        "source-7602f771e92cf9ee0828",
+        "source-809628236a366161d1e6",
+        "source-8c6818f2334c89b1a171",
+        "source-8d2755870e3a5b076175",
+        "source-a4ce056202d4f3d7f63a",
+        "source-a891e1cbacfd8bafe0e1",
+        "source-aa3d9f33dd8d887602ec",
+        "source-ab61c9386bd0a9371c34",
+        "source-bc6f8e87fdebea0a445a",
+        "source-be7f58ebf220405bfd5b",
+        "source-bf3612c3e24179d9a063",
+        "source-e1a21ef190c51a648791",
+        "source-f1ff6ee71350576103ef",
+        "source-fa306c322f7551402238"
+      ],
+      "native_variant": null,
+      "outputs": {
+        "games/sgemf-restoration/NAME": {
+          "sha256": "1b2006de055dab9ef6073b3f0018528012f558367fb024c680bf5d5ef726d6f4"
+        },
+        "games/sgemf-restoration/flash.01": {
+          "sha256": "890955c1073e0b8304fc5f186d36c97342cb0f3fdd4b6c4c62aedbd5d5bd1505"
+        },
+        "games/sgemf-restoration/flash.02": {
+          "sha256": "97f6f0e2dee913e70443b82e7d8347386098727ec581e0a2dcde2372b2d162be"
+        },
+        "games/sgemf-restoration/flash.03": {
+          "sha256": "6abbe474c3e16b8eccac8168943a6f5a1a76dfa7cd72ba84faaccdd8e391d324"
+        },
+        "games/sgemf-restoration/flash.04": {
+          "sha256": "bc6f8e87fdebea0a445adb42323fef0cad26f0575199a8a8c1d2c5228a35310d"
+        },
+        "games/sgemf-restoration/flash.05": {
+          "sha256": "a05f5debd9b5451aca5781643631e2831ed255e1ab7923743e2120260fb93afc"
+        },
+        "games/sgemf-restoration/flash.06": {
+          "sha256": "e6ff2787b5b4a0334c04fd13c572eb44375651306b015d6a28f3a43a866350e0"
+        },
+        "games/sgemf-restoration/flash.07": {
+          "sha256": "4b20ebf77b0874d93470ed1f0fc6d3bea306ef61b80bedee67b704e7543e9a34"
+        },
+        "games/sgemf-restoration/flash.08": {
+          "sha256": "be3b7a10548cd2780dbea1e952486391e97920b6a72451b89b56fc41c386ee5b"
+        },
+        "games/sgemf-restoration/flash.09": {
+          "sha256": "0a6cb7e1ab72325b741ab56b79efe11aa3a5b75d03d19260fc495af41da2dcf1"
+        },
+        "games/sgemf-restoration/flash.10": {
+          "sha256": "98e5faceac8c23e49d8563e6ee3c9e0654959a4689d55be5165585a699985b25"
+        },
+        "games/sgemf-restoration/flash.11": {
+          "sha256": "2198d7bc493cdad9e83a938f85b72aeb8e8ef47d685d06089ba73ac5ce284440"
+        },
+        "games/sgemf-restoration/flash.12": {
+          "sha256": "588cf2ea5b8a5acc9cc8bb5f218484e7875df101c4cacef31820268f374aa326"
+        },
+        "games/sgemf-restoration/key": {
+          "sha256": "be7f58ebf220405bfd5b4ac74ad91a01879fff8fd7367b8d1727c38a45b8131b"
+        },
+        "receipts/sgemf-restoration.json": {
+          "sha256": "ea82bcb80830f632f11f7d46ca1f7f996393e17a975a703e11c0f2430238a393"
+        }
+      },
+      "platform": "darksoft",
+      "profile": "default",
+      "region": "us",
+      "variant": "default"
+    },
+    "default-fbneo": {
+      "destination_requirements": "Use emulator definitions matching this release.",
+      "inputs": [
+        "source-35c5c91b88858fafe61e",
+        "source-510fc4e3e758d7131a1d",
+        "source-6abbe474c3e16b8eccac",
+        "source-75646182c139e4dc911c",
+        "source-7602f771e92cf9ee0828",
+        "source-809628236a366161d1e6",
+        "source-8c6818f2334c89b1a171",
+        "source-8d2755870e3a5b076175",
+        "source-a4ce056202d4f3d7f63a",
+        "source-a891e1cbacfd8bafe0e1",
+        "source-aa3d9f33dd8d887602ec",
+        "source-ab61c9386bd0a9371c34",
+        "source-bc6f8e87fdebea0a445a",
+        "source-be7f58ebf220405bfd5b",
+        "source-bf3612c3e24179d9a063",
+        "source-e1a21ef190c51a648791",
+        "source-f1ff6ee71350576103ef",
+        "source-fa306c322f7551402238"
+      ],
+      "native_variant": null,
+      "outputs": {
+        "roms/sgemfre.zip": {
+          "members": {
+            "pcf.01": "a4ce056202d4f3d7f63a67d9fb0ecc80af8e8c7010b7cd88154fc628f67a04d3",
+            "pcf.02": "bf3612c3e24179d9a063146a4893eb1fe86a9902a294470fcff1880e4ddf33a4",
+            "pcf.05": "aa3d9f33dd8d887602ec0edc3c138f8f44a153227988cad519cca2f6b035d0b5",
+            "pcf.06": "510fc4e3e758d7131a1d23e6d3c59d259454e7b34c290fc06dd66eed89f98b20",
+            "pcf.11m": "6abbe474c3e16b8eccac8168943a6f5a1a76dfa7cd72ba84faaccdd8e391d324",
+            "pcf.12m": "bc6f8e87fdebea0a445adb42323fef0cad26f0575199a8a8c1d2c5228a35310d",
+            "pcf.14m": "f1ff6ee71350576103efe39df8d389c119f0922299ebe8537fffbeb5b33a2625",
+            "pcf.16m": "ab61c9386bd0a9371c34155e18e006a187482386f32d788a6e81269a51d00862",
+            "pcf.18m": "8d2755870e3a5b076175671b4579dc5020b7c4ed84a6e28427dd05a39b4fc7da",
+            "pcf.20m": "e1a21ef190c51a6487913933c3893de881a73c9bc27ad8956bba88d274f24484",
+            "pcfre.03": "c891fd3633bfd580045b67199518c9228b5421e4c9d97ac18b27690e0f114693",
+            "pcfre.04": "7c778ae8800cdc8faae53edd27a705ff29bf6b6a224a979e749be4d318e74025",
+            "pcfre.07": "52554a5ae7a909a9e7ee1484b4c2793f0cd3b38585fe0b14f7e28bcd4fd34f3e",
+            "pcfre.13m": "a05f5debd9b5451aca5781643631e2831ed255e1ab7923743e2120260fb93afc",
+            "pcfre.15m": "4b20ebf77b0874d93470ed1f0fc6d3bea306ef61b80bedee67b704e7543e9a34",
+            "pcfre.17m": "0a6cb7e1ab72325b741ab56b79efe11aa3a5b75d03d19260fc495af41da2dcf1",
+            "pcfre.19m": "2198d7bc493cdad9e83a938f85b72aeb8e8ef47d685d06089ba73ac5ce284440",
+            "pfghtj.key": "be7f58ebf220405bfd5b4ac74ad91a01879fff8fd7367b8d1727c38a45b8131b"
+          }
+        }
+      },
+      "platform": "fbneo",
+      "profile": "default",
+      "region": "us",
+      "variant": "default"
+    },
+    "default-hbmame": {
+      "destination_requirements": "Use emulator definitions matching this release.",
+      "inputs": [
+        "source-35c5c91b88858fafe61e",
+        "source-510fc4e3e758d7131a1d",
+        "source-524a25bcd153be24594d",
+        "source-6abbe474c3e16b8eccac",
+        "source-75646182c139e4dc911c",
+        "source-7602f771e92cf9ee0828",
+        "source-809628236a366161d1e6",
+        "source-8c6818f2334c89b1a171",
+        "source-8d2755870e3a5b076175",
+        "source-a4ce056202d4f3d7f63a",
+        "source-a891e1cbacfd8bafe0e1",
+        "source-aa3d9f33dd8d887602ec",
+        "source-ab61c9386bd0a9371c34",
+        "source-bc6f8e87fdebea0a445a",
+        "source-be7f58ebf220405bfd5b",
+        "source-bf3612c3e24179d9a063",
+        "source-e1a21ef190c51a648791",
+        "source-f1ff6ee71350576103ef",
+        "source-fa306c322f7551402238"
+      ],
+      "native_variant": null,
+      "outputs": {
+        "roms/qsound.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+          }
+        },
+        "roms/sgemfre.zip": {
+          "members": {
+            "pcf.01": "a4ce056202d4f3d7f63a67d9fb0ecc80af8e8c7010b7cd88154fc628f67a04d3",
+            "pcf.02": "bf3612c3e24179d9a063146a4893eb1fe86a9902a294470fcff1880e4ddf33a4",
+            "pcf.05": "aa3d9f33dd8d887602ec0edc3c138f8f44a153227988cad519cca2f6b035d0b5",
+            "pcf.06": "510fc4e3e758d7131a1d23e6d3c59d259454e7b34c290fc06dd66eed89f98b20",
+            "pcf.11m": "6abbe474c3e16b8eccac8168943a6f5a1a76dfa7cd72ba84faaccdd8e391d324",
+            "pcf.12m": "bc6f8e87fdebea0a445adb42323fef0cad26f0575199a8a8c1d2c5228a35310d",
+            "pcf.14m": "f1ff6ee71350576103efe39df8d389c119f0922299ebe8537fffbeb5b33a2625",
+            "pcf.16m": "ab61c9386bd0a9371c34155e18e006a187482386f32d788a6e81269a51d00862",
+            "pcf.18m": "8d2755870e3a5b076175671b4579dc5020b7c4ed84a6e28427dd05a39b4fc7da",
+            "pcf.20m": "e1a21ef190c51a6487913933c3893de881a73c9bc27ad8956bba88d274f24484",
+            "pcfre.03": "c891fd3633bfd580045b67199518c9228b5421e4c9d97ac18b27690e0f114693",
+            "pcfre.04": "7c778ae8800cdc8faae53edd27a705ff29bf6b6a224a979e749be4d318e74025",
+            "pcfre.07": "52554a5ae7a909a9e7ee1484b4c2793f0cd3b38585fe0b14f7e28bcd4fd34f3e",
+            "pcfre.13m": "a05f5debd9b5451aca5781643631e2831ed255e1ab7923743e2120260fb93afc",
+            "pcfre.15m": "4b20ebf77b0874d93470ed1f0fc6d3bea306ef61b80bedee67b704e7543e9a34",
+            "pcfre.17m": "0a6cb7e1ab72325b741ab56b79efe11aa3a5b75d03d19260fc495af41da2dcf1",
+            "pcfre.19m": "2198d7bc493cdad9e83a938f85b72aeb8e8ef47d685d06089ba73ac5ce284440",
+            "pfghtj.key": "be7f58ebf220405bfd5b4ac74ad91a01879fff8fd7367b8d1727c38a45b8131b"
+          }
+        }
+      },
+      "platform": "hbmame",
+      "profile": "default",
+      "region": "us",
+      "variant": "default"
+    },
+    "default-mame": {
+      "destination_requirements": "Use emulator definitions matching this release.",
+      "inputs": [
+        "source-35c5c91b88858fafe61e",
+        "source-510fc4e3e758d7131a1d",
+        "source-524a25bcd153be24594d",
+        "source-6abbe474c3e16b8eccac",
+        "source-75646182c139e4dc911c",
+        "source-7602f771e92cf9ee0828",
+        "source-809628236a366161d1e6",
+        "source-8c6818f2334c89b1a171",
+        "source-8d2755870e3a5b076175",
+        "source-a4ce056202d4f3d7f63a",
+        "source-a891e1cbacfd8bafe0e1",
+        "source-aa3d9f33dd8d887602ec",
+        "source-ab61c9386bd0a9371c34",
+        "source-bc6f8e87fdebea0a445a",
+        "source-be7f58ebf220405bfd5b",
+        "source-bf3612c3e24179d9a063",
+        "source-e1a21ef190c51a648791",
+        "source-f1ff6ee71350576103ef",
+        "source-fa306c322f7551402238"
+      ],
+      "native_variant": null,
+      "outputs": {
+        "roms/pfghtj.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+            "pcf.01": "a4ce056202d4f3d7f63a67d9fb0ecc80af8e8c7010b7cd88154fc628f67a04d3",
+            "pcf.02": "bf3612c3e24179d9a063146a4893eb1fe86a9902a294470fcff1880e4ddf33a4",
+            "pcf.04": "7c778ae8800cdc8faae53edd27a705ff29bf6b6a224a979e749be4d318e74025",
+            "pcf.05": "aa3d9f33dd8d887602ec0edc3c138f8f44a153227988cad519cca2f6b035d0b5",
+            "pcf.06": "510fc4e3e758d7131a1d23e6d3c59d259454e7b34c290fc06dd66eed89f98b20",
+            "pcf.07": "52554a5ae7a909a9e7ee1484b4c2793f0cd3b38585fe0b14f7e28bcd4fd34f3e",
+            "pcf.11m": "6abbe474c3e16b8eccac8168943a6f5a1a76dfa7cd72ba84faaccdd8e391d324",
+            "pcf.12m": "bc6f8e87fdebea0a445adb42323fef0cad26f0575199a8a8c1d2c5228a35310d",
+            "pcf.13m": "a05f5debd9b5451aca5781643631e2831ed255e1ab7923743e2120260fb93afc",
+            "pcf.14m": "f1ff6ee71350576103efe39df8d389c119f0922299ebe8537fffbeb5b33a2625",
+            "pcf.15m": "4b20ebf77b0874d93470ed1f0fc6d3bea306ef61b80bedee67b704e7543e9a34",
+            "pcf.16m": "ab61c9386bd0a9371c34155e18e006a187482386f32d788a6e81269a51d00862",
+            "pcf.17m": "0a6cb7e1ab72325b741ab56b79efe11aa3a5b75d03d19260fc495af41da2dcf1",
+            "pcf.18m": "8d2755870e3a5b076175671b4579dc5020b7c4ed84a6e28427dd05a39b4fc7da",
+            "pcf.19m": "2198d7bc493cdad9e83a938f85b72aeb8e8ef47d685d06089ba73ac5ce284440",
+            "pcf.20m": "e1a21ef190c51a6487913933c3893de881a73c9bc27ad8956bba88d274f24484",
+            "pcfj.03": "c891fd3633bfd580045b67199518c9228b5421e4c9d97ac18b27690e0f114693",
+            "pfghtj.key": "be7f58ebf220405bfd5b4ac74ad91a01879fff8fd7367b8d1727c38a45b8131b"
+          }
+        },
+        "roms/qsound.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18"
+          }
+        }
+      },
+      "platform": "mame",
+      "profile": "sgemf-restoration-default",
+      "region": "us",
+      "variant": "default"
+    },
+    "default-mister": {
+      "destination_requirements": "Use the MiSTer core named by the included MRA.",
+      "inputs": [
+        "source-35c5c91b88858fafe61e",
+        "source-510fc4e3e758d7131a1d",
+        "source-524a25bcd153be24594d",
+        "source-6abbe474c3e16b8eccac",
+        "source-75646182c139e4dc911c",
+        "source-7602f771e92cf9ee0828",
+        "source-809628236a366161d1e6",
+        "source-8c6818f2334c89b1a171",
+        "source-8d2755870e3a5b076175",
+        "source-a4ce056202d4f3d7f63a",
+        "source-a891e1cbacfd8bafe0e1",
+        "source-aa3d9f33dd8d887602ec",
+        "source-ab61c9386bd0a9371c34",
+        "source-bc6f8e87fdebea0a445a",
+        "source-be7f58ebf220405bfd5b",
+        "source-bf3612c3e24179d9a063",
+        "source-e1a21ef190c51a648791",
+        "source-f1ff6ee71350576103ef",
+        "source-fa306c322f7551402238"
+      ],
+      "native_variant": null,
+      "outputs": {
+        "_Arcade/_Arcade Patches/_Restorations/Super Gem Fighter Mini Mix (USA) [Restoration].mra": {
+          "sha256": "f5e2b71635598983a1a66b1d9dd77b3b2df6355dc9cbfeb505a1b2275ffcd38a"
+        },
+        "games/mame/pfghtj.zip": {
+          "members": {
+            "dl-1425.bin": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+            "pcf.01": "a4ce056202d4f3d7f63a67d9fb0ecc80af8e8c7010b7cd88154fc628f67a04d3",
+            "pcf.02": "bf3612c3e24179d9a063146a4893eb1fe86a9902a294470fcff1880e4ddf33a4",
+            "pcf.04": "fa306c322f7551402238e2bca9f061a2e510134bf712524a338541ada36de12c",
+            "pcf.05": "aa3d9f33dd8d887602ec0edc3c138f8f44a153227988cad519cca2f6b035d0b5",
+            "pcf.06": "510fc4e3e758d7131a1d23e6d3c59d259454e7b34c290fc06dd66eed89f98b20",
+            "pcf.07": "75646182c139e4dc911c2fb9b16974a13e1c34886535dc7961986fb9e47100f6",
+            "pcf.11m": "6abbe474c3e16b8eccac8168943a6f5a1a76dfa7cd72ba84faaccdd8e391d324",
+            "pcf.12m": "bc6f8e87fdebea0a445adb42323fef0cad26f0575199a8a8c1d2c5228a35310d",
+            "pcf.13m": "35c5c91b88858fafe61ebbec31bcf05ba178eaba7c9afd86c6884bb2ae33ca44",
+            "pcf.14m": "f1ff6ee71350576103efe39df8d389c119f0922299ebe8537fffbeb5b33a2625",
+            "pcf.15m": "7602f771e92cf9ee08289488b9c7c0af71a33b3c63b499900ab492886911fef9",
+            "pcf.16m": "ab61c9386bd0a9371c34155e18e006a187482386f32d788a6e81269a51d00862",
+            "pcf.17m": "809628236a366161d1e6665c10683cffa69b71b970242e694abdaa7882e9a64e",
+            "pcf.18m": "8d2755870e3a5b076175671b4579dc5020b7c4ed84a6e28427dd05a39b4fc7da",
+            "pcf.19m": "8c6818f2334c89b1a171db0d52cd6ec6a3ee6960319bb21456c370280df2c47e",
+            "pcf.20m": "e1a21ef190c51a6487913933c3893de881a73c9bc27ad8956bba88d274f24484",
+            "pcfj.03": "a891e1cbacfd8bafe0e113ddcd1ec14f3b127c8c28866e2aefdd8fa394b67cd4",
+            "pfghtj.key": "be7f58ebf220405bfd5b4ac74ad91a01879fff8fd7367b8d1727c38a45b8131b"
+          }
+        }
+      },
+      "platform": "mister",
+      "profile": "default",
+      "region": "us",
+      "variant": "default"
+    }
+  }
+}

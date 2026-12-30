@@ -3314,6 +3314,56 @@
         }
       }
     },
+    "sgemf-restoration": {
+      "current": "rc1",
+      "versions": {
+        "rc1": {
+          "current_revision": 1,
+          "date": "2026-12-29",
+          "files": {
+            "ips": {
+              "archive": "archive/c01aab9bcb422e98b588bb3944095f39a36ab0d613b9a7a04edaa5bd673652a5/sgemf-restoration-rc1-ips.zip",
+              "name": "sgemf-restoration-rc1-ips.zip",
+              "sha256": "c01aab9bcb422e98b588bb3944095f39a36ab0d613b9a7a04edaa5bd673652a5",
+              "size": 246058
+            },
+            "mra": {
+              "archive": "archive/a951a9818ee984bbd5849303ad9ab8bd9ed87636b51e992cabb07c53d7576586/sgemf-restoration-rc1-mra.zip",
+              "name": "sgemf-restoration-rc1-mra.zip",
+              "sha256": "a951a9818ee984bbd5849303ad9ab8bd9ed87636b51e992cabb07c53d7576586",
+              "size": 35797
+            }
+          },
+          "kind": "rom",
+          "promotions": [
+            {
+              "reason": "migration",
+              "revision": 1
+            }
+          ],
+          "revisions": {
+            "1": {
+              "date": "2026-12-29",
+              "files": {
+                "ips": {
+                  "archive": "archive/c01aab9bcb422e98b588bb3944095f39a36ab0d613b9a7a04edaa5bd673652a5/sgemf-restoration-rc1-ips.zip",
+                  "name": "sgemf-restoration-rc1-ips.zip",
+                  "sha256": "c01aab9bcb422e98b588bb3944095f39a36ab0d613b9a7a04edaa5bd673652a5",
+                  "size": 246058
+                },
+                "mra": {
+                  "archive": "archive/a951a9818ee984bbd5849303ad9ab8bd9ed87636b51e992cabb07c53d7576586/sgemf-restoration-rc1-mra.zip",
+                  "name": "sgemf-restoration-rc1-mra.zip",
+                  "sha256": "a951a9818ee984bbd5849303ad9ab8bd9ed87636b51e992cabb07c53d7576586",
+                  "size": 35797
+                }
+              },
+              "kind": "rom"
+            }
+          }
+        }
+      }
+    },
     "ssf2-ex": {
       "current": "rc17",
       "versions": {
