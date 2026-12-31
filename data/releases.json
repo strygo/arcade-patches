@@ -4027,14 +4027,14 @@
       "current": "rc1",
       "versions": {
         "rc1": {
-          "current_revision": 18,
-          "date": "2026-12-29",
+          "current_revision": 19,
+          "date": "2026-12-30",
           "files": {
             "kit": {
-              "archive": "archive/8044bec0629282bb97551ce678354555e4e34d7e5cf8a36000df269dad3acba6/strider-ex-rc1-kit.zip",
+              "archive": "archive/e1828c7182113db0a4616d55a8c4e02636a2d91698f4d306a59bd45173475fcd/strider-ex-rc1-kit.zip",
               "name": "strider-ex-rc1-kit.zip",
-              "sha256": "8044bec0629282bb97551ce678354555e4e34d7e5cf8a36000df269dad3acba6",
-              "size": 15581612
+              "sha256": "e1828c7182113db0a4616d55a8c4e02636a2d91698f4d306a59bd45173475fcd",
+              "size": 15635787
             }
           },
           "game_contract_sha256": "518b47bd42ed6e83ebbe9a87c6bc793c3631d08cb41a45464a00f576fd6f8662",
@@ -4049,6 +4049,11 @@
               "date": "2026-12-29",
               "reason": "tooling update",
               "revision": 18
+            },
+            {
+              "date": "2026-12-30",
+              "reason": "tooling update",
+              "revision": 19
             }
           ],
           "removed_output": "definitions",
@@ -4074,6 +4079,19 @@
                   "name": "strider-ex-rc1-kit.zip",
                   "sha256": "8044bec0629282bb97551ce678354555e4e34d7e5cf8a36000df269dad3acba6",
                   "size": 15581612
+                }
+              },
+              "game_contract_sha256": "518b47bd42ed6e83ebbe9a87c6bc793c3631d08cb41a45464a00f576fd6f8662",
+              "kind": "kit"
+            },
+            "19": {
+              "date": "2026-12-30",
+              "files": {
+                "kit": {
+                  "archive": "archive/e1828c7182113db0a4616d55a8c4e02636a2d91698f4d306a59bd45173475fcd/strider-ex-rc1-kit.zip",
+                  "name": "strider-ex-rc1-kit.zip",
+                  "sha256": "e1828c7182113db0a4616d55a8c4e02636a2d91698f4d306a59bd45173475fcd",
+                  "size": 15635787
                 }
               },
               "game_contract_sha256": "518b47bd42ed6e83ebbe9a87c6bc793c3631d08cb41a45464a00f576fd6f8662",

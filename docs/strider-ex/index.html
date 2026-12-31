@@ -59,8 +59,8 @@
 
 <p>Strider EX brings the PC Engine CD version’s opening, mission briefings, boss dialogue and extended ending to the arcade game, alongside its additional desert stage. Cutscenes and boss portraits retain their original pixel width.</p>
 <p>USA and Japanese builds include a hidden stage select, revised stage transitions and corrections to desert ledges, poles and camera movement. The USA build includes English boss voices through the original arcade sound hardware, with a new native FM score during the cinematics.</p>
-<p>On MiSTer, the CPS+ Arrange launchers add the PC Engine soundtrack and voiced cinematics, with English and Japanese voice options and new full-quality English boss recordings. The required Strider EX CPS+ core is included.</p>
-<p>Supply your own arcade ROMs, PC Engine CD and X68000 System disk. It runs in HBMAME and on MiSTer. This is a release candidate.</p>
+<p>On MiSTer, the CPS+ Arrange launchers add the PC Engine soundtrack and voiced cinematics, with English and Japanese voice options and new full-quality English boss recordings. The required CPS+ core is included.</p>
+<p>Supply your own arcade ROMs, PC Engine CD and X68000 System disk. It runs in HBMAME and FBNeo and on MiSTer. This is a release candidate.</p>
 <h2>What's changed</h2><ul>
 <li>PC Engine CD opening, mission briefings and extended ending, with English or Japanese captions</li>
 <li>The extra Kyzylkum Desert stage, including its enemies and bosses</li>
@@ -73,19 +73,19 @@
 <li>Longer reading time for cinematic captions and a pause after high-score initials</li>
 </ul>
 <h2>Download</h2>
-<p>Tools updated 2026-12-29. Game version unchanged.</p>
+<p>Tools updated 2026-12-30. Game version unchanged.</p>
 
 
 <div class="download">
   <div class="kind">Reconstruction kit, rebuilds from your own disc + romset</div>
-  <div class="file"><a href="../downloads/strider-ex-rc1-kit.zip?v=8044bec062">strider-ex-rc1-kit.zip</a>
+  <div class="file"><a href="../downloads/strider-ex-rc1-kit.zip?v=e1828c7182">strider-ex-rc1-kit.zip</a>
   (14.9 MB)</div>
-  <div class="hash">SHA-256: 8044bec0629282bb97551ce678354555e4e34d7e5cf8a36000df269dad3acba6</div>
+  <div class="hash">SHA-256: e1828c7182113db0a4616d55a8c4e02636a2d91698f4d306a59bd45173475fcd</div>
 </div>
 <p>The kit is our reconstruction code and a short list of byte patches.
 Everything else is rebuilt on your machine from files you already own.</p>
 <h3>What you supply</h3>
-<ul><li>your own canonical MAME USA (striderua) and Japan (striderjr) arcade ROMs (ZIP, 7z or loose files); split sets also need the shared files in their strider parent archive</li><li>your own complete Strider Hiryuu (Japan) PC Engine CD, as matching split or merged CUE/BIN tracks or a supported ZIP/7z archive; filenames may differ</li><li>Python on a supported system; guided setup prepares required NumPy, SciPy and verified media helpers privately</li><li>your own matching Strider Hiryuu X68000 System disk, as a loose image or ZIP</li><li>Python 3.12 or newer</li><li>MAME, the PC Engine System Card BIOS, Pillow and an assembler are not required</li></ul>
+<ul><li>your own canonical MAME USA (striderua) and Japan (striderjr) arcade ROMs (ZIP, 7z or loose files); split sets also need the shared files in their strider parent archive</li><li>your own complete Strider Hiryuu (Japan) PC Engine CD, as CUE/BIN (split or merged tracks) or CHD, loose or in a ZIP or 7z; filenames may differ</li><li>your own Strider Hiryuu X68000 Disk 1 of 3 (System), as a DIM, XDF or HDM image, loose or in a ZIP or 7z; the other two disks aren&#x27;t used</li><li>Python 3.12 or newer</li></ul>
 <h2>Build or update</h2>
 <p>New to this? <a href="../how-to-build/">How to build a kit</a> goes through every step with pictures.</p>
 <ol>
@@ -113,8 +113,8 @@ python3 apply.py</code></pre>
 </ul>
 <h2>Related projects</h2><ul><li><a href="../cps-plus/">CPS+</a>, CPS+ plays the arranged soundtrack and voiced scenes on MiSTer</li></ul>
 <h2>Notes</h2><ul class="notes">
-<li>All MiSTer launchers require the included Strider EX CPS+ core for the expanded graphics mapper. Its separate filename preserves an installed generic CPS+ core.</li>
-<li>HBMAME uses native audio. Stock MAME does not run the enhanced arcade sets.</li>
+<li>All MiSTer launchers need the included CPS+ core for CPS-1, jtcps1-cpsplus. Our other CPS-1 games use the same core.</li>
+<li>HBMAME and FBNeo play the arcade audio. The PC Engine soundtrack and voices are for MiSTer. Stock MAME does not run the enhanced arcade sets.</li>
 <li>This is an unofficial fan project, unaffiliated with Capcom or NEC. Original game media is not included.</li>
 </ul>
 </main>
